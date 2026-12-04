@@ -2,11 +2,13 @@
 
 [English](README.md) | **简体中文**
 
+[项目首页](../../README_zh-CN.md) · [资产制作规范](../../requirement_zh-CN.md) · [参考图](../../references/references/)
+
 [Param3DBench](https://www.param3dbench.com/) 用于评估参数化三维资产生成。本包为 **200 项任务各提供 15 条公开 Rubric 样例，共 3,000 条规则**。每项任务覆盖七类，每类一至三条。
 
 这些内容是评审依据的样例，不是完整计分规则，不能据此复算任务的完整 Rubric 分数或组合最终分。正式评测采用平台为每项任务绑定的完整规则集。
 
-参考图由仓库中的 `references.zip` 单独提供：其 `references/` 目录为每项任务提供一张图，按文件名开头的三位任务编号与 Rubric 对应。通用资产制作规范位于仓库中的 `requirement.md`。规则涉及任务要求或参考图时，请结合这些材料理解。
+仓库中的 [references/references/](../../references/references/) 为每项任务提供一张参考图，按文件名开头的三位任务编号与 Rubric 对应。通用资产制作规范见 [requirement_zh-CN.md](../../requirement_zh-CN.md)。规则涉及任务要求或参考图时，请结合这些材料理解。
 
 ## 内容
 

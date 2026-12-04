@@ -1,300 +1,304 @@
-# 参考图驱动的程序化 Blender 资产生成规范
+# Reference-Driven Procedural Blender Asset Specification
 
-## 阅读说明
+**English** | [简体中文](requirement_zh-CN.md)
 
-本文分为三层：执行摘要、规范条款、查阅附录。摘要帮助安排工作，完整要求以规范条款及其引用的附录 A、B 为准。附录 C 提供参数文档示例。条款编号用于本文内部引用。
+[Project README](README.md) · [Reference images](references/references/) · [Public rubric examples](param3dbench-rubrics/rubrics/README.md) · [Submission checker](submission-checker/README.md)
 
-## 第一层：执行摘要
+## How to read this document
 
-### 任务目标与交付物
+This document has three layers: an execution summary, normative requirements, and reference appendices. The summary helps with planning; the normative requirements and the referenced Appendices A and B define the full requirements. Appendix C gives an example parameter document. Requirement IDs are used for cross-references within this document.
 
-根据参考图制作可编辑、可参数化重建的 Blender 三维资产，完成建模、渲染、验证与修复后提交。每件资产独立构建和验证，每次提交一件资产的 ZIP。
+## Layer 1: Execution Summary
 
-| 交付对象 | 核心内容 | 完整条款 |
+### Objective and deliverables
+
+Create an editable, parametrically rebuildable Blender asset from the reference image, then submit it after modeling, rendering, validation, and correction. Build and validate each asset independently. Each submission contains one asset ZIP.
+
+| Deliverable | Core contents | Full requirements |
 | --- | --- | --- |
-| 生成器与参数 | 单文件 `generator.py`、参数文件、几何重建、`full` 与 `geometry` 接口 | GEN-01～GEN-06、PAR-01～PAR-05 |
-| 模型、贴图与工程 | 主 GLB，至少一种 FBX/OBJ；实际使用的 PBR PNG；可编辑的唯一主工程 | PKG-02、ASSET-01、ASSET-02 |
-| 描述与展示 | 英文描述、八张标准渲染和至少一张特写、环绕视频、Three.js 网页 | ASSET-03、VIEW-01～VIEW-04 |
-| 验证与说明 | README、实际自测的参数与命令、证据与日志、报告、SHA-256 清单 | GEN-06、VAL-01～VAL-06、REPORT-01、REPORT-02 |
-| 提交 ZIP | 对应 `delivery/asset_<id>/` 的资产目录，满足条目、体积及路径等限制 | SUBMIT-01 |
+| Generator and parameters | Single-file `generator.py`, parameter document, geometry rebuild, `full` and `geometry` interfaces | GEN-01 to GEN-06, PAR-01 to PAR-05 |
+| Models, textures, and project | Primary GLB, at least one FBX/OBJ, actually used PBR PNGs, one editable primary project | PKG-02, ASSET-01, ASSET-02 |
+| Description and presentation | English description, eight standard renders and at least one close-up, turntable video, Three.js webpage | ASSET-03, VIEW-01 to VIEW-04 |
+| Validation and documentation | README, actually run parameter/command tests, evidence and logs, report, SHA-256 manifest | GEN-06, VAL-01 to VAL-06, REPORT-01, REPORT-02 |
+| Submission ZIP | The corresponding `delivery/asset_<id>/` directory, within entry, size, and path limits | SUBMIT-01 |
 
-完整目录见附录 A；带条件的文件只在条件成立时交付。
+See Appendix A for the complete tree. Conditional files are delivered only when the relevant condition applies.
 
-### 建议执行顺序
+### Recommended sequence
 
-1. **确认输入和环境**：确定参考图、名称、ID 与建模边界；核对运行工具，记录实际版本。
-2. **实现可重建资产**：建立几何、材质与参数，定义合法取值域、联合约束及随机性控制。
-3. **验证重建接口**：完成默认配置和最少五组合法非默认配置的 geometry 自测，分别归档证据；自测边界与非法输入等情况，另行验证 full。
-4. **检查交付质量**：核对模型、工程、贴图、八视图、视频、描述与网页；执行适用的随机性及历史清理验证。
-5. **报告与打包**：记录结论、执行状态、未完成项和限制，核对 token、校验清单和 ZIP 限制，在时限内提交。
+1. **Confirm inputs and environment:** identify the reference image, name, ID, and modeling boundary; verify the tools and record their actual versions.
+2. **Implement a rebuildable asset:** create the geometry, materials, and parameters; define legal domains, joint constraints, and randomness controls.
+3. **Validate the rebuild interface:** run geometry self-tests for the default configuration and at least five legal non-default configurations, archiving evidence for each; also test boundaries and invalid inputs, and validate `full` separately.
+4. **Check delivery quality:** inspect the model, project, textures, eight views, video, description, and webpage; perform applicable randomness and historical-cleanup validation.
+5. **Report and package:** record conclusions, execution status, incomplete items, and limitations; check the token budget, manifest, and ZIP limits before submission.
 
-以上是执行建议，不规定固定执行次序。
+The sequence is a recommendation and does not prescribe a fixed order.
 
-## 第二层：规范条款
+## Layer 2: Normative Requirements
 
-### 1. 任务与环境
+### 1. Task and environment
 
-#### TASK-01 · 任务目标
+#### TASK-01 · Task objective
 
-根据任务参考图，制作可编辑、可参数化重建的 Blender 资产，并交付下述独立资产包。完成建模、渲染、验证和修复后再提交。
+Create an editable, parametrically rebuildable Blender asset from the task reference image and deliver the independent asset package described below. Submit only after modeling, rendering, validation, and correction are complete.
 
-#### TASK-02 · 参考图、ID 与建模范围
+#### TASK-02 · Reference image, ID, and modeling scope
 
-- 使用任务指定的参考图；未指定路径时读取工作目录中的 `reference.png`。名称与资产 ID 优先采用任务元信息；未提供时自行确定，ID 仅含英文字母、数字和下划线，并在批次内唯一。
-- 按任务指定范围建模。未指定时，将图中明确边界（底座、展示台、地块或剖面底板）及其内部全部内容作为资产；没有边界时，保留主体及相连或直接承托它的部件。
-- 不把边界外地面、背景、摄影棚布景、文字、水印、界面、投影、光斑或反射建成几何。透过开口看到的远景可用材质或简化背板表现。范围有歧义时保留更完整结构，在英文描述中说明依据。
-- 保留主体比例、部件、材质、颜色和结构特征，合理补全不可见结构，采用真实尺度并注明推定尺寸。不得用贴有参考图的平面代替三维资产。
+- Use the reference image specified by the task. If no path is specified, read `reference.png` in the working directory. Prefer the task metadata for the name and asset ID; if absent, choose them. The ID may contain only ASCII letters, digits, and underscores, and must be unique within the batch.
+- Follow the modeling scope specified by the task. If none is specified, treat any explicit boundary in the image (base, display platform, plot, or section slab) and everything inside it as the asset. Without a boundary, retain the main subject and parts connected to or directly supporting it.
+- Do not model ground outside the boundary, background, studio set, text, watermark, interface, projection, light spot, or reflection as geometry. A distant view through an opening may be represented by a material or simplified backboard. When scope is ambiguous, retain the more complete structure and explain the basis in the English description.
+- Preserve the proportions, parts, materials, colors, and structural features of the subject. Reasonably complete hidden structure, use real-world scale, and identify inferred dimensions. Do not replace a 3D asset with a plane carrying the reference image.
 
-#### ENV-01 · 运行版本、工具与缺失处理
+#### ENV-01 · Versions, tools, and missing tools
 
-目标运行版本为 Blender 5.2.5 LTS。使用环境提供的 Blender、Python、`bpy`、`bmesh`、`mathutils`、`numpy` 和视频编码工具。读取参考图，运行后台构建，查看渲染图，并用支持 WebGL 的浏览器验证网页。记录实际版本和依赖；缺少工具时记录失败原因，不得声称检查通过。
+The target runtime is Blender 5.2.5 LTS. Use the provided Blender, Python, `bpy`, `bmesh`, `mathutils`, `numpy`, and video encoding tools. Read the reference image, run the build in background mode, inspect renders, and validate the webpage in a WebGL-capable browser. Record actual versions and dependencies. If a tool is missing, record the failure and do not claim that the check passed.
 
-### 2. 交付组织与命名
+### 2. Package organization and naming
 
-#### PKG-01 · 资产根目录与输出根目录
+#### PKG-01 · Asset root and output root
 
-完整目录树见附录 A。
+See Appendix A for the complete tree.
 
-在工作目录生成以下结构，每件资产独立存放，不覆盖其他资产。可选文件只在实际使用时交付。
+Create the structure below in the working directory. Keep each asset independent and do not overwrite another asset. Deliver optional files only when they are actually used.
 
-下文的资产内相对路径均以 `delivery/asset_<id>/` 为根。调用生成器时，`--output` 指定本次资产根目录，直接在其中生成 `mesh/`、`source/` 等内容，不再嵌套 `delivery/asset_<id>/`。
+All asset-relative paths below are rooted at `delivery/asset_<id>/`. When invoking the generator, `--output` names the asset root for that run; write `mesh/`, `source/`, and other contents directly there rather than nesting another `delivery/asset_<id>/` directory.
 
-#### PKG-02 · 路径、文件名与材料归属
+#### PKG-02 · Paths, names, and resource ownership
 
-- 路径区分大小写。裸 ID 为 `<id>`，目录、主模型和主工程使用 `asset_<id>`；参数文件与报告中的资产 ID 保持一致。
-- 主 GLB 固定为 `mesh/asset_<id>.glb`，主工程固定为 `source/blender/asset_<id>.blend`，两者均须完整有效。同一次配置的主工程只保存一份，不在资产根目录或其他子目录另存同名副本。确有独立用途的附加模型或工程使用不同名称，并在 README 说明用途。次级格式至少交付 FBX、OBJ 之一；OBJ 必须附 MTL。
-- 标准渲染固定命名，至少包含 `detail_feature.png`；额外特写命名为 `detail_<name>.png`，`<name>` 仅含小写字母、数字和下划线。
-- 单套 PNG 贴图命名为 `asset_<id>_<channel>.png`，多套为 `asset_<id>_<set>_<channel>.png`；`<set>` 仅含小写字母、数字和下划线。通道使用 `basecolor`、`normal`、`roughness`、`metalness`、`emission`、`metallicRoughness_packed`、`orm`、`ao`、`opacity`，仅交付实际使用项。
-- 证据和日志分别放入 `validation/evidence/`、`validation/logs/` 下的 `build/source/cleanup/package`，按实际需要建子目录，不在 validation 顶层另设替代目录。参数与随机性证据归 build，网页、贴图与视频证据归 package，历史代码基线归 cleanup。
-- 第三方网页依赖统一放入 `source/threejs/vendor/`，保持其内部文件名与引用有效。
+- Paths are case-sensitive. The bare ID is `<id>`; the directory, primary model, and primary project use `asset_<id>`. The asset ID must match in the parameter document and report.
+- The primary GLB is exactly `mesh/asset_<id>.glb`; the primary project is exactly `source/blender/asset_<id>.blend`; both must be complete and valid. Store only one primary project for a given configuration; do not save a same-named copy at the asset root or elsewhere. Additional models or projects with independent purposes must use different names and explain their purpose in README. Deliver at least one of FBX or OBJ; an OBJ must include its MTL.
+- Standard renders use fixed names and must include `detail_feature.png`. Additional close-ups use `detail_<name>.png`, where `<name>` contains only lowercase letters, digits, and underscores.
+- A single PNG texture set uses `asset_<id>_<channel>.png`; multiple sets use `asset_<id>_<set>_<channel>.png`, with `<set>` limited to lowercase letters, digits, and underscores. Channels are `basecolor`, `normal`, `roughness`, `metalness`, `emission`, `metallicRoughness_packed`, `orm`, `ao`, and `opacity`; deliver only channels actually used.
+- Put evidence and logs under `validation/evidence/` and `validation/logs/`, using `build/source/cleanup/package` subdirectories as needed. Do not create substitute top-level validation directories. Parameter and randomness evidence belongs in `build`, webpage/texture/video evidence in `package`, and historical code baselines in `cleanup`.
+- Put third-party webpage dependencies under `source/threejs/vendor/`; preserve their internal filenames and valid references.
 
-### 3. 生成器与命令行接口
+### 3. Generator and command-line interface
 
-#### GEN-01 · 单文件生成逻辑与验证工具边界
+#### GEN-01 · Single-file generation and validation-tool boundary
 
-将参数读取、校验、几何、贴图、导出和入口全部实现于 `generator.py`。不得将生成逻辑拆入其他 Python 文件、`.blend` 文本块或验证工具。验证工具统一放在 `validation/tools/`，只引用包内证据和运行时新建目录，不依赖其他资产或原机器临时文件。
+Implement parameter reading, validation, geometry, textures, export, and the entry point in `generator.py`. Do not split generation logic into other Python files, `.blend` text blocks, or validation tools. Put validation tools under `validation/tools/`; they may use package evidence and directories created at runtime, but must not depend on another asset or an original machine temporary path.
 
-#### GEN-02 · 参数化构建能力
+#### GEN-02 · Parametric construction
 
-提供 `build(params)`，根据参数重新构建资产，不得仅加载交付成品。参数须实际控制其描述的结果；相机、灯光、材质和纯姿态参数不能代替建模参数。内部函数名不限。
+Provide `build(params)` and rebuild the asset from parameters; do not merely load a delivered finished asset. Each parameter must actually control the result it describes. Camera, lighting, material-only, and pure pose parameters cannot substitute for modeling parameters. Internal function names are unrestricted.
 
-#### GEN-03 · 依赖与导入行为
+#### GEN-03 · Dependencies and import behavior
 
-生成器自包含，仅使用标准库、Blender 提供的库和包内资源，不依赖项目级 assetlib 或包外脚本。导入模块时不创建或修改场景；相机、灯光、输出目录和渲染设置由流程代码管理。
+The generator is self-contained and may use only the standard library, Blender-provided libraries, and package resources. It must not depend on a project-level `assetlib` or scripts outside the package. Importing the module must not create or modify the scene; the workflow controls cameras, lights, output directories, and render settings.
 
-#### GEN-04 · 运行隔离条件与输出边界
+#### GEN-04 · Isolation and output boundary
 
-生成器须能在输入目录只读且无网络的环境中运行，读取传入的包外参数路径。全部新产物（包括贴图）保存在 `--output` 指定目录内，不写死原路径或写回输入；临时文件与目录在退出前清理，不在指定输出目录外遗留新增文件或目录。输出父目录可以存在，最终目录尚不存在，由生成器创建，不生成符号链接。
+The generator must run with the input directory read-only and without network access, while reading a parameter path supplied from outside the package. All new products, including textures, must stay under the `--output` directory. Do not hard-code an original path or write back into the input. Remove temporary files and directories before exit and leave no new files or directories outside the specified output. The output parent may already exist, but the final output directory must not already exist and must be created by the generator. Do not generate symbolic links.
 
-#### GEN-05 · 唯一主工程及统一保存路径
+#### GEN-05 · Single primary project and common save path
 
-`full` 和 `geometry` 均将本次配置的唯一主工程保存为 `<output>/source/blender/asset_<id>.blend`。其中 `<output>` 是 `--output` 的实际参数值。两种模式使用相同资产 ID 和相同的资产内相对路径，不在输出根目录再保存一份 `.blend`。
+Both `full` and `geometry` must save the single primary project for the configuration at `<output>/source/blender/asset_<id>.blend`, where `<output>` is the actual `--output` argument. Both modes use the same asset ID and asset-relative path. Do not save another copy of the same configuration's `.blend` at the output root.
 
-#### GEN-06 · 运行模式、命令与 README
+#### GEN-06 · Modes, commands, and README
 
-必须支持的命令行接口见附录 B。
+The required command-line interface is in Appendix B.
 
-`full` 在该资产根目录生成完整交付内容；`geometry` 至少生成主工程及其所需的包内资源，无需完整模型导出、八视图或视频，必要材质处理由实现决定。README 写明参数读取、命令、依赖和 `No project-level shared library is required`。
+`full` creates the complete delivery under the asset root. `geometry` creates at least the primary project and package resources it needs; it need not create complete model exports, eight views, or video. Material processing is implementation-dependent. README must describe parameter reading, commands, dependencies, and `No project-level shared library is required`.
 
-### 4. 参数定义与合法取值域
+### 4. Parameter definitions and legal domains
 
-#### PAR-01 · 参数文档结构与默认配置
+#### PAR-01 · Parameter document and defaults
 
-编写严格 JSON `parameters.json`，禁止重复键、NaN、Infinity。
+Write strict JSON in `parameters.json`; duplicate keys, NaN, and Infinity are forbidden.
 
-- `spec`：非空参数定义对象；也接受定义列表，列表项须有唯一 `name` 或 `key`，两者同时提供时必须一致。
-- `values`：非空完整对象，参数名与 spec 一一对应；原始交付值须等于对应 `default`。嵌套值递归比较，布尔值不等于数字，浮点参数的 `1` 与 `1.0` 数值相等。
-- 每项定义必须含 `type` 和显式 `default`；默认值和全部 choices 选项满足类型及所有单项约束。
-- `constraints`：联合约束数组，无约束填 `[]`。所有约束同时成立；生成器也须校验并拒绝非法输入。
-- `description/unit` 建议填写；可在每项参数定义内用可选的 `provenance` 说明来源或推定依据（建议使用字符串）。`provenance/title/notes/comment/examples/affects/role/effect_note` 均为说明字段，不定义合法取值域。不得将普通说明写入约束字段。
+- `spec` is a non-empty parameter-definition object. A definition list is also accepted; each item must have a unique `name` or `key`, and both fields, when present, must agree.
+- `values` is a complete, non-empty object whose names match `spec` one-to-one. The original delivered values must equal the corresponding `default`. Compare nested values recursively; booleans are not numbers, while numeric `1` and `1.0` are equal for floating-point parameters.
+- Every definition must contain `type` and an explicit `default`. The default and every `choices` value must satisfy the type and all single-parameter constraints.
+- `constraints` is an array of joint constraints; use `[]` when there are none. All constraints apply simultaneously, and the generator must also validate and reject invalid inputs.
+- `description` and `unit` are recommended. Each definition may include `provenance` as an optional explanation of origin or inference (a string is recommended). `provenance`, `title`, `notes`, `comment`, `examples`, `affects`, `role`, and `effect_note` are explanatory fields and do not define the legal domain. Do not put ordinary prose in a constraint field.
 
-#### PAR-02 · 参数实际作用与导出角色
+#### PAR-02 · Parameter effect and export role
 
-每个承诺的参数都应被实际使用并影响对应结果。仅影响导出的参数注明 `role: export` 和 `effect_note`，不要将其充当建模参数。
+Every declared parameter must be used and affect the corresponding result. A parameter that affects only export must be marked `role: export` and include `effect_note`; do not count it as a modeling parameter.
 
-#### PAR-03 · 支持的类型
+#### PAR-03 · Supported types
 
-| 类型 | 值与取值域要求 |
+| Type | Value and domain requirements |
 | --- | --- |
-| `integer/int` | JSON 整数，禁止 `24.0`、布尔值和小数；提供有限整数 min/max 或非空 choices。范围与步长也使用 JSON 整数；省略 step 时不另设步长限制。 |
-| `float/number/double` | 有限数值，拒绝布尔值；提供有限 min/max 或非空 choices。连续值无需 step。 |
-| `boolean/bool` | 仅 true/false，无需范围；可用 choices 限定。 |
-| `string/str/enum` | 提供非空 choices，固定字符串用单元素 choices。 |
-| `array/list` | 递归定义 items；length 约束当前层，接受非负整数或 `{ "min": n, "max": m }`；min_length/max_length 同样约束当前层。省略长度时保持默认形状。 |
-| `vector/vector2/vector3/vector4` | 数值数组，数字后缀限定维数；元素须有有限范围或 choices。可显式定义 items，或用 `items: "float"` 与 item_range，或直接用外层 min/max；省略 items 时按 float 元素处理。 |
-| `color/colour/rgb/rgba/color3/color4` | 字符串仅接受 `#RGB/#RGBA/#RRGGBB/#RRGGBBAA`，必须提供 choices，禁止颜色名称及函数表达式。也接受数值数组：rgb/color3 三通道、rgba/color4 四通道、color/colour 三或四通道；默认浮点通道范围 [0,1]，其他范围显式声明。 |
-| `object/dict` | 用 properties 完整定义全部子字段，递归校验，不能缺项或多项。 |
+| `integer/int` | JSON integer; reject `24.0`, booleans, and fractions. Provide finite integer `min`/`max` or non-empty `choices`. Range and step also use JSON integers; omitting `step` imposes no additional step rule. |
+| `float/number/double` | Finite numeric value; reject booleans. Provide finite `min`/`max` or non-empty `choices`. Continuous values do not require `step`. |
+| `boolean/bool` | Only `true` or `false`; no range is required. `choices` may further restrict the value. |
+| `string/str/enum` | Provide non-empty `choices`; use a one-element list for a fixed string. |
+| `array/list` | Define `items` recursively. `length` applies to the current level and accepts a non-negative integer or `{ "min": n, "max": m }`; `min_length`/`max_length` likewise apply to the current level. Without a length declaration, preserve the default shape. |
+| `vector/vector2/vector3/vector4` | Numeric array; the numeric suffix fixes the dimension. Elements require a finite range or `choices`. Define `items` explicitly, use `items: "float"` with `item_range`, or use outer `min`/`max`; omitted `items` means float elements. |
+| `color/colour/rgb/rgba/color3/color4` | A string accepts only `#RGB/#RGBA/#RRGGBB/#RRGGBBAA` and must provide `choices`; color names and function expressions are forbidden. Numeric arrays are also accepted: three channels for `rgb`/`color3`, four for `rgba`/`color4`, and three or four for `color`/`colour`. The default floating-point channel range is [0,1]; declare other ranges explicitly. |
+| `object/dict` | Define every child field recursively in `properties`; missing or extra fields are forbidden. |
 
-#### PAR-04 · 取值域组合与嵌套规则
+#### PAR-04 · Domain composition and nesting
 
-本条中“本节列明的形式”对应 PAR-03～PAR-05。
+“Forms listed in this section” refers to PAR-03 through PAR-05.
 
-- min/max 包含端点且 min ≤ max；choices 不得为空或有语义重复项。固定值使用单元素 choices 或 min == max。
-- 所有声明同时生效，choices 不能绕过范围或步长。step/multipleOf 必须为正有限数值；step 以 min 为起点，无 min 时以本定义 default 为起点，再无则为 0；multipleOf 以 0 为起点。
-- 数组可用 `items: "float", item_range: [0,1]` 或显式子定义。外层 min/max 约束每个当前层元素，与 item_range、items 中的范围取交集；不得声明空交集。item_range 仅配合字符串 items 简写使用。
-- `items: {"type":"float","count":2,"min":0,"max":1}` 表示每个元素为二维点，count 仅用于此简写；其他嵌套数组使用递归 items，不将外层 length 当作点维度。
-- 数组之间需要数量关联时声明联合约束，或用 choices 列出完整合法数组。不得用隐藏条件拒绝已声明的合法组合。
-- 类型与约束仅使用本节列明的形式，不使用正则 pattern 或自定义约束字段；有限选项用明确 choices 表达。
+- `min`/`max` are inclusive and `min ≤ max`. `choices` must be non-empty and semantically non-duplicated. Use one-element `choices` or `min == max` for a fixed value.
+- All declarations apply simultaneously; `choices` cannot bypass a range or step. `step`/`multipleOf` must be positive finite numbers. `step` starts at `min`, or at this definition's `default` when `min` is absent, or at 0 otherwise. `multipleOf` starts at 0.
+- Arrays may use `items: "float", item_range: [0,1]` or an explicit child definition. Outer `min`/`max` constrain each element at the current level and intersect with `item_range` and child ranges; an empty intersection is forbidden. `item_range` is only for the string-`items` shorthand.
+- `items: {"type":"float","count":2,"min":0,"max":1}` means each element is a two-dimensional point; `count` is only valid for this shorthand. Other nested arrays use recursive `items`; the outer `length` is not a point dimension.
+- When array lengths must be related, declare a joint constraint or enumerate complete legal arrays in `choices`. Do not reject a declared legal combination through a hidden condition.
+- Types and constraints must use only the forms listed in this section. Do not use regular-expression `pattern` or custom constraint fields; express finite options with explicit `choices`.
 
-#### PAR-05 · 联合约束表达式及复杂度边界
+#### PAR-05 · Joint constraint expressions and complexity limits
 
-原参数文档示例见附录 C。
+See Appendix C for a parameter-document example.
 
-联合约束使用字符串，或含 expression/rule 的对象；支持参数名、常量、下标、列表/元组、and/or/not、比较、in/not in、`+ - * / // %` 及 `abs/min/max/len/round/int/float/sqrt/cos/sin/radians`。结果必须是布尔值，逗号不能代替 and。三角函数使用弧度。禁止属性访问、赋值、导入、任意函数与幂运算；派生量展开为已有参数表达式，变量名须为可引用的 Python 标识符。
+Joint constraints are strings or objects containing `expression`/`rule`. They support parameter names, constants, indexes, lists/tuples, `and`/`or`/`not`, comparisons, `in`/`not in`, `+ - * / // %`, and `abs/min/max/len/round/int/float/sqrt/cos/sin/radians`. The result must be boolean; a comma is not a substitute for `and`. Trigonometric functions use radians. Attribute access, assignment, imports, arbitrary functions, and exponentiation are forbidden. Derived quantities must be expanded into expressions over existing parameters, and variable names must be referenceable Python identifiers.
 
-每条表达式最多 2000 字符，保持简短直接；列表/元组字面量少于 100 项；二元算术操作数绝对值不超过 `1e12`。
+Each expression is at most 2000 characters and should remain direct. List/tuple literals contain fewer than 100 items. The absolute value of each binary arithmetic operand is at most `1e12`.
 
-### 5. 模型、工程与描述
+### 5. Model, project, and description
 
-#### ASSET-01 · 网格、贴图与资源完整性
+#### ASSET-01 · Mesh, textures, and resource integrity
 
-交付主 GLB 和至少一种次级模型格式。保持拓扑干净、UV 完整、真实尺度、物体缩放为 1。交付实际使用的 PBR PNG 贴图，说明通道与色彩空间。核对 GLB 内嵌贴图解码后的像素与外置贴图一致；打包通道注明对应关系。全部引用资源随包交付。
+Deliver the primary GLB and at least one secondary model format. Keep topology clean, UVs complete, scale realistic, and object scale equal to 1. Deliver the PBR PNG textures actually used and document channels and color space. Verify that pixels decoded from embedded GLB textures match the external textures; document channel packing. Deliver every referenced resource with the package.
 
-#### ASSET-02 · 可编辑主工程与后处理证据
+#### ASSET-02 · Editable primary project and post-processing evidence
 
-主工程须可独立打开，包含非空网格，顶点坐标和物体变换均为有限数值。保留可编辑结构，不将修改器全部应用，清晰命名物体与集合。材质、贴图使用有效包内相对路径，不依赖包外 linked library 或资源。在配套 README 记录版本、工程组织、打开方法与后处理；若声称后处理未改变模型，提供几何、UV、法线、变换和材质比较证据。
+The primary project must open independently, contain a non-empty mesh, and have finite vertex coordinates and object transforms. Preserve editable structure; do not apply every modifier. Name objects and collections clearly. Materials and textures must use valid package-relative paths and must not depend on external linked libraries or resources. Record the version, project organization, opening method, and post-processing in the accompanying README. If claiming that post-processing did not change the model, provide comparison evidence for geometry, UVs, normals, transforms, and materials.
 
-#### ASSET-03 · 英文描述与实物一致性
+#### ASSET-03 · Description consistency
 
-`description.txt` 用英文描述实际交付资产，覆盖：
+`description.txt` must describe the delivered asset in English and cover:
 
-- Name、Category、Structure、Materials and colours、Style、Intended use。
-- Coordinate convention：Blender Z 向上、正面朝 -Y；GLB Y 向上、正面朝 +Z。
-- Real-world dimensions：X × Y × Z，单位米，1 单位 = 1 米。
-- Geometry：实际三角面数、网格物体数，明确统计范围，将布尔辅助体等构建辅助对象单独说明。
-- Movable / separate parts：可移动或独立部件，名称与实际网格分组一致；没有则如实说明。
+- Name, Category, Structure, Materials and colours, Style, and Intended use.
+- Coordinate convention: Blender Z up with the front toward -Y; GLB Y up with the front toward +Z.
+- Real-world dimensions: X × Y × Z in meters, with 1 unit = 1 meter.
+- Geometry: actual triangle count and mesh-object count, with the measurement scope stated and construction helpers such as Boolean cutters described separately.
+- Movable/separate parts: movable or independent parts, named consistently with the actual mesh groups; state truthfully when there are none.
 
-先整体后部件，使用具体尺寸和材质描述；文字、网格和渲染图必须一致。
+Describe the whole asset before its parts, using concrete dimensions and materials. Text, meshes, and renders must agree.
 
-### 6. 渲染、视频与网页
+### 6. Rendering, video, and webpage
 
-#### VIEW-01 · 八个标准视角与特写
+#### VIEW-01 · Eight standard views and close-up
 
-生成下列八张标准 PNG 和至少一张特写，长边至少 2048 像素，不含软件界面。
+Generate the following eight standard PNGs and at least one close-up. The long edge must be at least 2048 pixels, without software UI.
 
-| 文件名 | 视角说明 |
+| Filename | View |
 | --- | --- |
-| `front.png` | 正面平视。 |
-| `back.png` | 背面平视。 |
-| `left.png` | 左侧平视。 |
-| `right.png` | 右侧平视。 |
-| `top.png` | 从正上方向下俯视。 |
-| `hero_45.png` | 从前右上方约 45° 方向观察的主视角，同时展示正面、右侧和顶部。 |
-| `fr_low.png` | 从前右下方斜向上观察，相机低于资产中心，展示正面、右侧及底部结构。 |
-| `bl_low.png` | 从后左下方斜向上观察，相机低于资产中心，展示背面、左侧及底部结构。 |
+| `front.png` | Level front view. |
+| `back.png` | Level rear view. |
+| `left.png` | Level left-side view. |
+| `right.png` | Level right-side view. |
+| `top.png` | View from directly above. |
+| `hero_45.png` | Main view from approximately 45° front-right-above, showing front, right side, and top. |
+| `fr_low.png` | From front-right-below looking upward; the camera is below the asset center and shows the front, right side, and underside. |
+| `bl_low.png` | From rear-left-below looking upward; the camera is below the asset center and shows the rear, left side, and underside. |
 
-#### VIEW-02 · 取景与视觉质量
+#### VIEW-02 · Framing and visual quality
 
-本条的坐标约定见 ASSET-03。
+The coordinate convention is defined in ASSET-03.
 
-按上述坐标约定取景，每张标准图完整展示资产；无需复现固定相机坐标或焦距。查看全部渲染，对照参考图检查轮廓、比例、部件、结构、细节、接触、材质、颜色与光照，修复明显悬浮、穿插、缺件和错误法线。
+Frame each standard view using that convention and show the entire asset. No fixed camera coordinates or focal length are required. Inspect every render against the reference image for silhouette, proportions, parts, structure, details, contact, materials, colors, and lighting. Correct obvious floating, interpenetration, missing-part, and normal errors.
 
-#### VIEW-03 · 环绕视频
+#### VIEW-03 · Turntable video
 
-生成 `video/turntable.mp4`：完整匀速 360° 环绕，10–20 秒，至少 1920×1080，MP4/H.264，主体全程完整入画。
+Generate `video/turntable.mp4`: a complete, uniform-speed 360° turntable, 10–20 seconds, at least 1920×1080, MP4/H.264, with the subject fully in frame throughout.
 
-#### VIEW-04 · Three.js 网页与浏览器验证
+#### VIEW-04 · Three.js webpage and browser validation
 
-交付 `source/threejs/` 网页工程，加载实际交付 GLB，正确显示模型与材质，支持旋转、缩放和平移。源码与依赖随包，使用相对路径，不依赖远程 CDN 或未交付文件。README 写明本地 HTTP 启动方法，实际用浏览器验证加载与交互，保存截图、结果及错误；不使用图片或另一个简化模型代替。
+Deliver a `source/threejs/` webpage project that loads the actual delivered GLB, displays the model and materials correctly, and supports rotation, zoom, and pan. Deliver source and dependencies with the package, use relative paths, and do not rely on a remote CDN or an undelivered file. README must give local HTTP startup instructions. Actually validate loading and interaction in a browser and save screenshots, results, and errors. Do not replace the model with an image or another simplified model.
 
-### 7. 随机性与代码有效性
+### 7. Randomness and code validity
 
-#### RAND-01 · 随机来源与显式控制
+#### RAND-01 · Random sources and explicit controls
 
-将可解释的随机几何选择暴露为有类型、默认值、范围和约束的显式参数，不只提供总 seed。复杂纹理可用 seed、Noise、Voronoi。按外观变化、附带几何扰动、结构性生长与布局逐类记录随机来源、seed、控制对象与调用顺序依赖，无则注明；固定 seed 仍属随机性。
+Expose explainable random geometric choices as typed parameters with defaults, ranges, and constraints; do not provide only one global seed. Complex textures may use seed, Noise, or Voronoi. Record random sources, seeds, controlled objects, and call-order dependencies separately for appearance changes, incidental geometric perturbations, structural growth, and layout; state when none apply. A fixed seed is still randomness.
 
-#### RAND-02 · 外观随机性与几何隔离验证
+#### RAND-02 · Appearance randomness and geometric isolation
 
-外观随机性不得暗改几何。实际改变纹理 seed，核对顶点、拓扑、变换、UV 不变，保存证据。共享随机序列影响后续布局时，说明并验证，或拆分随机流、改为显式参数；不要求消除所有随机变化。
+Appearance randomness must not silently change geometry. Change a texture seed in an actual run and verify that vertices, topology, transforms, and UVs are unchanged; save evidence. If a shared random stream affects later layout, explain and validate it, or split the streams/use explicit parameters. Eliminating every random change is not required.
 
-#### CODE-01 · 冗余清理范围与动态行为
+#### CODE-01 · Dead-code cleanup and dynamic behavior
 
-清理交付支持的参数范围、入口和可选流程中无效、不可达、重复或被覆盖未用的逻辑。结合静态引用、动态调用和真实路径判断；不要误删有副作用的调用、可选功能、动态分发或推进随机序列的调用，也不得删除必需参数来消除 unused 提示。
+Clean invalid, unreachable, duplicated, or overwritten-unused logic within the supported parameter ranges, entry points, and optional workflows. Judge using static references, dynamic calls, and actual paths. Do not remove calls with side effects, optional features, dynamic dispatch, or calls that advance a random sequence. Do not delete required parameters merely to silence an unused warning.
 
-#### CODE-02 · 历史与静态扫描的结论边界
+#### CODE-02 · Limits of historical and static conclusions
 
-从零生成时无需制造历史或共享版本。未发生的合并标注不适用，无历史基线时说明无法核验历史等价性；不得用两次当前版本冒充前后比较。静态扫描或一次构建成功不能证明没有冗余代码。
+When generating from scratch, do not fabricate history or shared versions. Mark an unapplied merge as not applicable; without a historical baseline, state that historical equivalence cannot be checked. Do not present two runs of the current version as a before/after comparison. A static scan or one successful build cannot prove that redundant code is absent.
 
-### 8. 重建自测与历史验证
+### 8. Rebuild self-tests and historical validation
 
-#### VAL-01 · 合法配置数量与组合支持
+#### VAL-01 · Legal configuration count and combinations
 
-生成器须支持声明域内的合法参数组合，合法域至少包含默认配置及最少五组互不相同的非默认配置。各配置满足全部单项与联合约束，固定参数保持不变。
+The generator must support legal combinations within the declared domains. The legal domain must contain the default configuration and at least five mutually different non-default configurations. Every configuration must satisfy all single-parameter and joint constraints, while fixed parameters remain fixed.
 
-#### VAL-02 · 运行值与默认值的区分
+#### VAL-02 · Runtime values versus defaults
 
-生成器读取 `--params` 指定文件的 `values` 作为本次配置；`spec.default` 只描述默认值。变体文件仅替换 `values`，保留 `spec.default` 和其他字段，不能因合法变体不同于默认值而拒绝。
+The generator reads `values` from the file passed by `--params` for the current configuration; `spec.default` describes only the default. A variant file replaces only `values`, keeps `spec.default` and all other fields, and must not be rejected because a legal variant differs from the default.
 
-#### VAL-03 · 默认与变体 geometry 自测
+#### VAL-03 · Default and variant geometry self-tests
 
-提交前，用同一份生成器完成默认配置和最少五组合法变体的 geometry 自测。每组使用独立包外参数文件和新的输出目录，须正常退出并生成符合主工程要求的 `.blend`；路径统一遵循 GEN-03～GEN-06。配置必须不同，几何是否变化由参数含义决定。
+Before submission, use the same generator to run geometry self-tests for the default and at least five legal variants. Use an independent package-external parameter file and a new output directory for each configuration. Each run must exit normally and create a `.blend` meeting the primary-project requirements; paths must follow GEN-03 to GEN-06. Configurations must differ; whether geometry changes depends on parameter semantics.
 
-#### VAL-04 · 按配置归档证据与日志
+#### VAL-04 · Evidence and logs by configuration
 
-将各组参数、命令和工程证据按配置分别归档到 `validation/evidence/build/`，日志归档到 `validation/logs/build/`。每组只归档一份主工程及其依赖；默认自测工程属于独立运行证据，不在交付资产根目录另存主工程副本。
+Archive each configuration's parameters, command, and project evidence under `validation/evidence/build/`, and logs under `validation/logs/build/`. Archive only one primary project and its dependencies per configuration. The default self-test project is independent run evidence and must not be saved as another primary-project copy under the delivered asset root.
 
-#### VAL-05 · 边界、非法输入、参数作用与 full 自测
+#### VAL-05 · Boundaries, invalid input, parameter effects, and full self-test
 
-同时自测边界、选项、相关组合、非法输入拒绝、参数实际作用及默认重建与交付一致性，另行验证 full 完整交付流程。如实记录验证范围和未覆盖项。
+Also test boundaries, choices, related combinations, rejection of invalid input, actual parameter effects, and consistency between the default rebuild and the delivery. Validate the complete `full` workflow separately. Record the actual coverage and all untested areas honestly.
 
-#### VAL-06 · 实际清理、重构或合并时的证据
+#### VAL-06 · Evidence for actual cleanup, refactoring, or merging
 
-实际进行清理、重构或共享代码合并时，预先保存可定位的代码、依赖、参数和输出基线；交付 diff/修改理由、可复跑命令与环境、前后真实结果，以及受影响几何、UV、法线、变换、材质和图像的比较。可选功能在开启状态验证，注明范围、分辨率、容差和未覆盖项，比较工具随包提供。
+When actually cleaning up, refactoring, or merging shared code, first save identifiable code, dependency, parameter, and output baselines. Deliver the diff/reason, reproducible commands and environment, real before/after results, and comparisons for affected geometry, UVs, normals, transforms, materials, and images. Validate optional features in their enabled state and state scope, resolution, tolerance, and untested areas. Include comparison tools with the package.
 
-### 9. 报告、预算与批量约定
+### 9. Reports, budgets, and batches
 
-#### REPORT-01 · 检查结论与执行状态
+#### REPORT-01 · Check conclusions and execution status
 
-在 `validation/report.json` 记录环境、命令、参数、逐项证据和 acceptance_boundary。适用检查只使用通过/不通过结论；未执行、工具失败、无证据均不得写通过，另记执行状态与原因。不适用项目单列并说明理由，不冒充检查结果。
+Record environment, commands, parameters, itemized evidence, and `acceptance_boundary` in `validation/report.json`. Applicable checks use only pass/fail conclusions. An unexecuted check, tool failure, or missing evidence must not be marked pass; record its execution status and reason separately. List not-applicable items with reasons and do not present them as check results.
 
-#### REPORT-02 · 比较依据、校验清单与最终回复
+#### REPORT-02 · Comparison basis, manifest, and final response
 
-分别记录默认重建一致性和历史清理等价性，解释明显图像/AO 差异及依据。`MANIFEST.sha256` 覆盖除自身外全部交付文件；报告只记录其他证据哈希，自身由 MANIFEST 覆盖，避免循环。最终回复列出交付路径、已执行检查、未通过或未完成项和限制，不夸大验证范围。
+Record default-rebuild consistency and historical-cleanup equivalence separately. Explain clear image/AO differences and their basis. `MANIFEST.sha256` covers every delivered file except itself; the report records hashes for other evidence, while the manifest covers the report itself to avoid a cycle. The final response lists the delivery path, executed checks, failed or incomplete items, and limitations without overstating coverage.
 
-#### LIMIT-01 · 交付内容 token 上限
+#### LIMIT-01 · Delivery token limit
 
-每件资产的英文描述与全部已交付 Python 脚本合计严格小于 **30,000 token**，使用 `o200k_base` 计数，包含注释、空白与通用代码。在报告记录范围和计数，不通过转移逻辑或降低质量规避。此限制针对交付内容，不是模型过程累计用量。
+For each asset, the English description and all delivered Python scripts together must be strictly below **30,000 tokens**, counted with `o200k_base`, including comments, whitespace, and common code. Record the scope and count in the report. Do not evade the limit by moving logic or reducing quality. This limit applies to delivered content, not cumulative model-process usage.
 
-#### LIMIT-02 · 任务时限与截止处理
+#### LIMIT-02 · Time limit and cutoff
 
-每件资产从 harness 启动任务起最多 **7200 秒**，包含推理、工具、建模、渲染、自检与报告，不额外增加收尾时间。环境预先准备；到时停止并保留已有文件，按截止产物评测。合理安排验证与修复时间，如实记录未完成内容。
+Each asset has at most **7200 seconds** from harness start, including inference, tools, modeling, rendering, self-tests, and reporting; no extra closeout time is added. Prepare the environment beforehand. At the deadline, stop and retain the available output, then evaluate the cutoff output. Plan validation and correction time reasonably and report incomplete work honestly.
 
-#### BATCH-01 · 逐件执行与实验对照条件
+#### BATCH-01 · Per-asset execution and experiment controls
 
-逐件复用本规范，仅替换参考图、名称与 ID，使用独立工作目录和生成器，分别构建验证，可汇总至同一 delivery。Token 和时限逐件计算。无需订单规模、历史返工或已有模型复刻说明。实验方记录 harness、模型、权限、硬件、并发与评测实现；对照实验保持参考图、任务元信息、提示词及两小时时限一致。
+Reuse this specification per asset, changing only the reference image, name, and ID. Use an independent working directory and generator for each asset and build/validate them separately; they may be aggregated into one delivery. Compute token and time limits per asset. No explanation of order size, historical rework, or reproduction of an existing model is required. The experimenter must record the harness, model, permissions, hardware, concurrency, and evaluation implementation. Controlled experiments keep the reference image, task metadata, prompt, and two-hour limit consistent.
 
-### 10. 提交包限制
+### 10. Submission package limits
 
-#### SUBMIT-01 · ZIP、路径、媒体与参数文档限制
+#### SUBMIT-01 · ZIP, path, media, and parameter-document limits
 
-- 每次提交一件资产，按上述交付目录组织，将对应的 `delivery/asset_<id>/` 资产目录打包为 ZIP。ZIP 最多 5000 条目、解压总量 2GiB；generator.py 最多 2MiB，parameters.json 最多 8MiB。
-- 禁止路径穿越、隐藏路径、符号链接、特殊文件、重复路径和加密条目；提交前删除开发缓存。生成输出也不得含符号链接。
-- 八标准视图外最多 16 张图片（含 detail_feature），单图最多 50MiB、总图像最多 256MiB。
-- 参数文档最多 64 层、20000 节点，GLB JSON 块最多 32MiB。
+- Submit one asset per submission, using the delivery tree above, and package the corresponding `delivery/asset_<id>/` directory as a ZIP. The ZIP may contain at most 5000 entries and 2 GiB uncompressed; `generator.py` may be at most 2 MiB and `parameters.json` at most 8 MiB.
+- Path traversal, hidden paths, symbolic links, special files, duplicate paths, and encrypted entries are forbidden. Remove development caches before packaging. Generated output may not contain symbolic links either.
+- Outside the eight standard views, include at most 16 images, including `detail_feature`; each image is at most 50 MiB and all images together at most 256 MiB.
+- The parameter document is at most 64 levels and 20,000 nodes; the GLB JSON chunk is at most 32 MiB.
 
-## 第三层：查阅附录
+## Layer 3: Reference Appendices
 
-### 附录 A：完整交付目录
+### Appendix A: Complete delivery tree
 
-本目录由 PKG-01 引用，属于交付接口。目录中的条件性文件只在实际使用时交付，标准视图定义见 VIEW-01。
+This tree is the delivery interface referenced by PKG-01. Conditional files are delivered only when actually used. Standard views are defined in VIEW-01.
 
 ```text
 delivery/
   README.txt
   asset_<id>/
-    __init__.py                  空文件
-    generator.py                 唯一承担资产生成逻辑的 Python 文件
+    __init__.py                  empty file
+    generator.py                 the only Python file responsible for generation
     parameters.json
     description.txt
     README.txt
     MANIFEST.sha256
     mesh/
       asset_<id>.glb
-      asset_<id>.fbx              FBX 或 OBJ 至少一种
-      asset_<id>.obj              选择 OBJ 时交付
-      asset_<id>.mtl              交付 OBJ 时提供
+      asset_<id>.fbx              at least FBX or OBJ
+      asset_<id>.obj              when OBJ is selected
+      asset_<id>.mtl              required with OBJ
     textures/
-      asset_<id>_<channel>.png    单套图集；多套规则见下文
+      asset_<id>_<channel>.png    one texture set; see PKG-02 for multiple sets
     renders/
       front.png
       back.png
@@ -304,8 +308,8 @@ delivery/
       hero_45.png
       fr_low.png
       bl_low.png
-      detail_feature.png         至少一张特写
-      detail_<name>.png          按需增加的特写
+      detail_feature.png         at least one close-up
+      detail_<name>.png          additional close-up as needed
     video/turntable.mp4
     source/blender/
       asset_<id>.blend
@@ -313,38 +317,38 @@ delivery/
     source/threejs/
       index.html
       README.md
-      main.js                    需要独立入口脚本时使用；也可内联在 index.html
-      style.css                  需要独立主样式表时使用
-      vendor/                    使用的第三方本地依赖
+      main.js                    use when a separate entry script is needed; may also be inline in index.html
+      style.css                  use when a separate main stylesheet is needed
+      vendor/                    local third-party dependencies
     validation/
       report.json
-      evidence/                  按需提供；原始数据、比较结果、截图和历史基线
+      evidence/                  optional raw data, comparisons, screenshots, and historical baselines
         build/
         source/
         cleanup/
         package/
-      logs/                      按需提供；运行日志
+      logs/                      optional execution logs
         build/
         source/
         cleanup/
         package/
-      tools/                     按需提供；随包验证脚本，不承担生产生成逻辑
+      tools/                     optional package validation scripts; not production generation logic
 ```
 
-### 附录 B：生成器命令行接口
+### Appendix B: Generator command-line interface
 
-在资产目录支持以下命令行接口：
+The asset directory must support:
 
 ```bash
 blender --background --factory-startup --python generator.py -- --params parameters.json --output /new/output --mode full
 blender --background --factory-startup --python generator.py -- --params /external/variant.json --output /new/geometry --mode geometry
 ```
 
-输出根目录、写入边界、主工程路径及模式含义见 PKG-01、GEN-04～GEN-06。
+The output root, write boundary, primary-project path, and mode semantics are defined by PKG-01 and GEN-04 to GEN-06.
 
-### 附录 C：参数文档示例
+### Appendix C: Parameter-document example
 
-以下示例用于说明参数文档写法；完整类型与约束要求见 PAR-01～PAR-05。
+The following illustrates the parameter-document format; the complete type and constraint requirements are in PAR-01 to PAR-05.
 
 ```json
 {

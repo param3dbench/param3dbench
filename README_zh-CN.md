@@ -24,10 +24,6 @@
 
 ---
 
-一辆木制推车的渲染图可以很接近参考图。要判断它能否继续用于设计，还可以做两次编辑：调大车轮，观察轮轴是否仍对准轮心；降低顶篷，观察支架是否随之缩短。第一次渲染展示的是模型在默认配置下的外观，后续编辑则揭示了生成代码如何组织部件之间的关系。
-
-**Param3DBench** 以此评估编程智能体从单张参考图生成可编辑三维资产的能力。基准包含 **200 道资产生成任务**，每题设置 **5 个固定编辑目标**，共 **1,000 项参数编辑**。
-
 <table align="center">
   <tr>
     <td align="center" width="280"><strong>200</strong><br />资产生成任务</td>
@@ -41,6 +37,11 @@
 </p>
 
 <a id="task-workflow"></a>
+
+一辆木制推车的渲染图可以很接近参考图。要判断它能否继续用于设计，还可以做两次编辑：调大车轮，观察轮轴是否仍对准轮心；降低顶篷，观察支架是否随之缩短。第一次渲染展示的是模型在默认配置下的外观，后续编辑则揭示了生成代码如何组织部件之间的关系。
+
+**Param3DBench** 以此评估编程智能体从单张参考图生成可编辑三维资产的能力。基准包含 **200 道资产生成任务**，每题设置 **5 个固定编辑目标**，共 **1,000 项参数编辑**。
+
 
 ## 🧩 任务设置与评测流程
 
@@ -87,9 +88,10 @@ Param3DBench 以 **Harness × LLM** 为比较单位。LLM 理解任务并编写�
 
 | 资源 | 入口 |
 | --- | --- |
-| 统一制作规范 | [requirement.md](requirement.md) |
-| 200 项任务参考图 | [references.zip](references.zip) |
-| 3,000 条公开 Rubric 样例 | [param3dbench-rubrics.zip](param3dbench-rubrics.zip) |
+| 统一制作规范 | [简体中文](requirement_zh-CN.md) · [English](requirement.md) |
+| 200 项任务参考图 | [浏览参考图](references/references/) |
+| 3,000 条公开 Rubric 样例 | [简体中文](param3dbench-rubrics/rubrics/README_zh-CN.md) · [English](param3dbench-rubrics/rubrics/README.md) |
+| 本地提交检查器 | [简体中文](submission-checker/README_zh-CN.md) · [English](submission-checker/README.md) |
 | 提交指南 | [网站提交页面 ↗](https://www.param3dbench.com/submission) |
 
 <a id="citation"></a>

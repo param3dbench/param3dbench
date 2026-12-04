@@ -24,10 +24,6 @@
 
 ---
 
-A wooden cart can look very close to its reference image in a render. To see whether it can support further design work, try two edits: enlarge the wheels and check whether the axles still align with their centers; lower the canopy and check whether its supports shorten accordingly. The first render shows the model's appearance under its default configuration. Subsequent edits reveal how the generated code organizes relationships between components.
-
-**Param3DBench** evaluates coding agents' ability to generate editable 3D assets from a single reference image. The benchmark contains **200 asset-generation tasks**, each with **5 fixed editing targets**, for a total of **1,000 parameter edits**.
-
 <table align="center">
   <tr>
     <td align="center" width="280"><strong>200</strong><br />Asset-generation tasks</td>
@@ -41,6 +37,11 @@ A wooden cart can look very close to its reference image in a render. To see whe
 </p>
 
 <a id="task-workflow"></a>
+
+
+A wooden cart can look very close to its reference image in a render. To see whether it can support further design work, try two edits: enlarge the wheels and check whether the axles still align with their centers; lower the canopy and check whether its supports shorten accordingly. The first render shows the model's appearance under its default configuration. Subsequent edits reveal how the generated code organizes relationships between components.
+
+**Param3DBench** evaluates coding agents' ability to generate editable 3D assets from a single reference image. The benchmark contains **200 asset-generation tasks**, each with **5 fixed editing targets**, for a total of **1,000 parameter edits**.
 
 ## 🧩 Tasks and evaluation workflow
 
@@ -87,9 +88,10 @@ Param3DBench compares **Harness × LLM** configurations. The LLM understands the
 
 | Resource | Access |
 | --- | --- |
-| Shared asset-generation requirements | [requirement.md (Chinese)](requirement.md) |
-| Reference images for 200 tasks | [references.zip](references.zip) |
-| 3,000 public rubric examples | [param3dbench-rubrics.zip](param3dbench-rubrics.zip) |
+| Shared asset-generation requirements | [English](requirement.md) · [简体中文](requirement_zh-CN.md) |
+| Reference images for 200 tasks | [Browse reference images](references/references/) |
+| 3,000 public rubric examples | [English](param3dbench-rubrics/rubrics/README.md) · [简体中文](param3dbench-rubrics/rubrics/README_zh-CN.md) |
+| Local submission checker | [English](submission-checker/README.md) · [简体中文](submission-checker/README_zh-CN.md) |
 | Submission guide | [Website submission page ↗](https://www.param3dbench.com/submission) |
 
 <a id="citation"></a>

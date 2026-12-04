@@ -31,7 +31,7 @@
     "scripts/test_submission_local.py"
   ],
   "files": {
-    "README.md": "3b53867eb02242d063ca68918640d303c58a4b224f71a63d0890f79a2c30ac33",
+    "README.md": "5b273ecbab04036769e7d7d291da998ca6de3e722022e62af21cf0e5d28246c2",
     "check_submission.py": "6f2e3fb0f30abe8b0b37dc340e9932c7ebc9e958f694d36ac3100b1e2d15513b",
     "requirements.txt": "570c9387510a35edf1e287600993944ebc8ee5af602c809cf00cd57e2b723779",
     "scripts/build_submission_checker.py": "2fb0db74c7bd3d2d85dd37714af5afc848824e2f7f667b7c01d3b67d7662ff5c",
@@ -58,6 +58,7 @@
     "scripts/test_parameter_policy.py": "ad132eed33905bf148b98b66129d5bef52c244b41c5c93061ba718013308106b",
     "scripts/test_submission_boundaries.py": "9be72622e002b32fd960bb1846a35aa512eedf7e3ca97b84bdcda6a7487f56de",
     "scripts/test_submission_local.py": "f612029b043998c1df3264ce7475ef5bbe51d65f1bb384bce4ce26b4b1a24141",
-    "scripts/test_submission_release.py": "22d941a6d37a81df29cfb59d226c94220abe8fc60835beaab1ae51a16aea6401"
+    "scripts/test_submission_release.py": "22d941a6d37a81df29cfb59d226c94220abe8fc60835beaab1ae51a16aea6401",
+    "README_zh-CN.md": "47fcfdb1e43d4de02a5187682135b453505329cca7e15d071b7fa46ed5ac220f"
   }
 }

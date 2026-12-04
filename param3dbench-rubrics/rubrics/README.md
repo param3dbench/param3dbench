@@ -2,11 +2,13 @@
 
 **English** | [简体中文](README_zh-CN.md)
 
+[Project README](../../README.md) · [Asset-generation specification](../../requirement.md) · [Reference images](../../references/references/)
+
 [Param3DBench](https://www.param3dbench.com/) evaluates parameterized 3D asset generation. This package provides **15 public rubric examples for each of 200 tasks: 3,000 rules in total**. Every task covers seven categories, with one to three examples per category.
 
 These are examples of evaluation criteria, not the complete scoring rubric. They cannot be used to reproduce a task's full Rubric score or a configuration's final benchmark score. Evaluation uses the complete rule set bound to each task by the platform.
 
-The repository distributes reference images separately in `references.zip`: its `references/` directory contains one image for each task, matched by the three-digit task ID at the start of its filename. The shared asset-generation requirements are in the repository's `requirement.md`. Consult these materials when a rule refers to the task requirements or reference image.
+The repository provides one reference image for each task in [references/references/](../../references/references/), matched by the three-digit task ID at the start of its filename. The shared asset-generation requirements are in [requirement.md](../../requirement.md). Consult these materials when a rule refers to the task requirements or reference image.
 
 ## Contents
 
