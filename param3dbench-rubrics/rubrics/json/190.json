@@ -1,0 +1,168 @@
+{
+  "case_id": "190",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Cast iron hand drill。",
+      "no": "资产整体不可识别为 Cast iron hand drill。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "带有齿轮传动机构。",
+      "no": "未带有齿轮传动机构。",
+      "dimension": "部件与数量",
+      "weight": 0.016092,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "存在机架。",
+      "no": "没有形成机架。",
+      "dimension": "部件与数量",
+      "weight": 0.022989,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "手摇钻整体呈老式 vintage 风格。",
+      "no": "手摇钻整体不呈老式 vintage 风格。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "该正齿轮尺寸较大，明显大于与其啮合的小齿轮。",
+      "no": "该正齿轮不为大尺寸（未明显大于与其啮合的小齿轮），或没有该正齿轮。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "iron loop 为 D 形。",
+      "no": "iron loop 不为 D 形（例如为 O 形、矩形或不规则形状），或没有 iron loop。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "主轴为水平方向。",
+      "no": "主轴不为水平方向。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "整体以侧手柄支撑立放。",
+      "no": "整体未以侧手柄支撑立放。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "机架为深色。",
+      "no": "机架不为深色。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "frame 呈铸铁外观：深灰金属色、半哑光，表面有铸造麻点与斑驳旧化。",
+      "no": "frame 不呈铸铁外观：例如表面为光亮均匀的抛光金属或塑料质感，没有铸造麻点与旧化。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "sleeve 表面呈滚花纹理。",
+      "no": "sleeve 表面未呈滚花纹理，表现为平滑、仅有直纹或无纹理，或没有可见 sleeve。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "D-handle 的木质握柄呈车削加工外观。",
+      "no": "D-handle 的木质握柄不呈车削加工外观（例如为方形、棱角明显的粗木块，或表面没有回转车削形态）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

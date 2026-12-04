@@ -1,0 +1,168 @@
+{
+  "case_id": "054",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带螺旋盖和蓝色波浪印刷的山墙顶牛奶纸盒。",
+      "no": "资产整体未能识别为带螺旋盖和蓝色波浪印刷的山墙顶牛奶纸盒（例如缺少山墙顶、螺旋盖或蓝色波浪印刷等关键特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "存在竖直盒身主体。",
+      "no": "没有形成竖直盒身主体（图中看不到从底到肩部的竖直盒身）。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "屋顶面板数量为 2。",
+      "no": "屋顶面板数量不为 2（例如只有 1 个或多于 2 个，或没有屋顶面板）。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "三角山墙端共有两个。",
+      "no": "三角山墙端不为两个（少于或多于两个），或没有三角山墙端。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "carton 顶部为山墙式，具有两块向上倾斜的屋顶面并汇合于屋脊/顶部封鳍。",
+      "no": "carton 顶部未形成山墙式（例如为平顶或单坡顶，没有两块斜屋面汇合于屋脊的结构）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "盒身的竖直折边略呈圆角。",
+      "no": "盒身没有形成略呈圆角的竖直折边（例如折边呈尖锐直角、圆角过大或缺少圆角过渡）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "carton 竖直放置，平底朝下且高度方向沿竖直方向。",
+      "no": "carton 未以平底朝下竖直放置（例如横躺或明显倾斜）。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "side-seam flap（侧缝翼片）呈贴合粘合固定外观。",
+      "no": "side-seam flap（侧缝翼片）未呈贴合粘合固定外观（翘起、分离或松散），或没有侧缝翼片。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "carton 的纸板表面呈印刷纸板外观（纸盒印刷面，非金属、非高光塑料）。",
+      "no": "carton 的纸板表面不呈印刷纸板外观（看起来像塑料、金属或玻璃等非纸板材质）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "roof、gable ends、fin 和 bottom 均为纯白色。",
+      "no": "roof、gable ends、fin 或 bottom 中至少一处不为纯白色（例如带蓝色印刷、图案或明显着色），或这些部位缺失而无法呈现纯白色。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "tamper band 表面为素面，没有图案、文字或额外装饰。",
+      "no": "tamper band 表面带有图案、文字或额外装饰，未呈素面。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "carton 的纸板表面呈细纤维纹理外观。",
+      "no": "carton 的纸板表面没有细纤维纹理外观（完全光滑、塑料感或只有均匀纯色）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

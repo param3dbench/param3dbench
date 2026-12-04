@@ -1,0 +1,168 @@
+{
+  "case_id": "192",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体看起来是一台 Dual handle camera gimbal。",
+      "no": "资产整体看起来不是一台 Dual handle camera gimbal。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "图中存在 camera stabiliser。",
+      "no": "图中没有 camera stabiliser。",
+      "dimension": "部件与数量",
+      "weight": 0.020408,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "存在一根横置的车把管。",
+      "no": "没有横置的车把管。",
+      "dimension": "部件与数量",
+      "weight": 0.020408,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "存在一个竖直的平移电机（pan motor）。",
+      "no": "不存在竖直的平移电机（pan motor）。",
+      "dimension": "部件与数量",
+      "weight": 0.020408,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "camera stabiliser 呈双手持形态，可从两侧手柄握持。",
+      "no": "camera stabiliser 未呈双手持形态，不能从两侧手柄同时握持。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "中央夹块呈方盒状。",
+      "no": "中央夹块不呈方盒状（例如为圆柱状或扁平环状）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "camera stabiliser 承载着一台 mirrorless camera。",
+      "no": "camera stabiliser 未承载 mirrorless camera。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "车把管位于顶部，沿左右方向横贯整机。",
+      "no": "车把管未在顶部从左向右横贯（例如不是水平横置，或不在顶部）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "tube、clamps、grip blocks、motors、arms、post、plate、rods 均呈黑色金属外观（类似黑色阳极氧化铝的哑光金属质感）。",
+      "no": "上述部件中至少一个未呈黑色金属外观（看起来像非黑色或非金属质感），或没有形成该黑色金属外观的部件。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "tube、clamps、grip blocks、motors、arms、post、plate、rods 均为黑色。",
+      "no": "至少一个上述部件不为黑色（如呈金属灰、银色或其他颜色），或这些部件未整体呈黑色。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "上述部件的表面均呈缎面光泽。",
+      "no": "至少一个上述部件的表面不呈缎面光泽（如呈高光镜面或完全无光的哑面），或上述表面未整体呈现缎面光泽。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "上述部件表面为哑光。",
+      "no": "至少一个上述部件的表面不为哑光（如明显反光或高光），或整体不呈哑光。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

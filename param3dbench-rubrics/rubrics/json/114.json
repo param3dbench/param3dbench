@@ -1,0 +1,168 @@
+{
+  "case_id": "114",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带胡桃木把手和拉丝不锈钢底座的意式咖啡压粉器。",
+      "no": "资产整体未能识别为带胡桃木把手和拉丝不锈钢底座的意式咖啡压粉器（例如看起来像其他厨具，或缺少胡桃木把手/不锈钢底座特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "压粉器由 2 个部件组成。",
+      "no": "压粉器不是由 2 个部件组成（例如看起来像单件一体式，或可见主体部件数量不为 2）。",
+      "dimension": "部件与数量",
+      "weight": 0.055556,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "存在一个底座。",
+      "no": "没有底座。",
+      "dimension": "部件与数量",
+      "weight": 0.055556,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "图中存在一个车削成形的手柄。",
+      "no": "图中没有形成车削手柄（缺少手柄部件）。",
+      "dimension": "部件与数量",
+      "weight": 0.055556,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "压粉器俯视轮廓为圆形。",
+      "no": "压粉器俯视轮廓不为圆形（例如呈椭圆、方形或多边形）。",
+      "dimension": "形状与比例",
+      "weight": 0.011667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "shoulder 呈窄而平的环形面。",
+      "no": "shoulder 不呈窄而平的环形面（例如过宽、明显倾斜或圆弧过渡）。",
+      "dimension": "形状与比例",
+      "weight": 0.011667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "手柄脚部的下边缘带有倒角，不是尖锐直角。",
+      "no": "手柄脚部的下边缘未带倒角（呈尖锐直角或其他非倒角边缘）。",
+      "dimension": "形状与比例",
+      "weight": 0.011667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "压粉器呈直立姿态。",
+      "no": "压粉器未呈直立姿态（例如倾倒、横放或斜靠）。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "底座为整体车削成型的单一实体。",
+      "no": "底座并非整体车削成型的单一实体（例如可见分件、接缝或组装结构）。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "底座呈不锈钢外观。",
+      "no": "底座未呈不锈钢外观（例如呈黑色塑料、木质或其他非金属外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.049412,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "tamper 的底座呈明亮的不锈钢材质外观（浅灰银色金属）。",
+      "no": "tamper 的底座未呈不锈钢材质外观（例如呈塑料、深色涂层或明显偏黄的其他金属外观），或底座缺失。",
+      "dimension": "颜色与材质",
+      "weight": 0.049412,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "底座表面呈拉丝纹理外观。",
+      "no": "底座表面未呈拉丝纹理外观（例如呈镜面抛光或均匀哑光）。",
+      "dimension": "表面与细节",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "handle 的木纹沿手柄的轴向（竖向）延伸。",
+      "no": "handle 的木纹未沿手柄的轴向（竖向）延伸（例如呈横向、斜向或杂乱方向）。",
+      "dimension": "表面与细节",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

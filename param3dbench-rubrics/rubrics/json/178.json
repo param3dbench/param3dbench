@@ -1,0 +1,168 @@
+{
+  "case_id": "178",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Stainless slide gauge with hook jaws（带钩形量爪的不锈钢滑动量具）。",
+      "no": "资产整体不能识别为 Stainless slide gauge with hook jaws（带钩形量爪的不锈钢滑动量具）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "存在一个滑动量具。",
+      "no": "没有形成滑动量具。",
+      "dimension": "部件与数量",
+      "weight": 0.019802,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "量具的钩形量爪脚数量为两个。",
+      "no": "量具的钩形量爪脚数量不为两个（例如只有一个、三个或没有）。",
+      "dimension": "部件与数量",
+      "weight": 0.019802,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "固定爪（fixed_jaw）的脚末端带有一个上翘钩尖。",
+      "no": "固定爪（fixed_jaw）的脚末端没有形成上翘钩尖。",
+      "dimension": "部件与数量",
+      "weight": 0.019802,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "滑动量具的主体呈直形。",
+      "no": "滑动量具的主体未呈直形（例如整体弯曲或明显折弯）。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "每个钩形量爪脚均呈钩形。",
+      "no": "并非每个量爪脚都呈钩形（至少一个缺失钩形特征，或没有形成钩形量爪脚）。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "该滑动量具立于两个钩形量爪脚上。",
+      "no": "该滑动量具未立于两个钩形量爪脚上（例如没有由量爪脚支撑，或支撑脚数量与形态不符）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "梁从位于左端的固定头块延伸出来。",
+      "no": "梁未从位于左端的固定头块延伸出来，例如梁与头块不相连，或左端没有头块。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "beam、head、jaws、slider 均呈不锈钢外观。",
+      "no": "至少一个部件不呈不锈钢外观，或这些部件整体没有形成不锈钢外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "beam、head、jaws、slider 的颜色均为浅银灰。",
+      "no": "至少一个部件的颜色不为浅银灰，或整体没有呈现浅银灰。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "locking thumbscrew 表面有滚花。",
+      "no": "locking thumbscrew 表面没有滚花（例如光滑），或没有该 thumbscrew。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "刻线和数字呈蚀刻在金属表面的凹刻外观。",
+      "no": "刻线和数字不呈蚀刻在金属表面的凹刻外观（如明显凸起、贴附或印刷在表面的标记），或没有形成刻度。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

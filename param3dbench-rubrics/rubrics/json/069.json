@@ -1,0 +1,168 @@
+{
+  "case_id": "069",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带铝制横档、screw-gate carabiners 和盘绕 anchor strap 的 folded webbing fire-escape ladder。",
+      "no": "资产整体不可识别为带铝制横档、screw-gate carabiners 和盘绕 anchor strap 的 folded webbing fire-escape ladder（例如缺少软梯、横档、锁扣或盘绕锚定带等关键特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中存在一架软梯。",
+      "no": "画面中没有一架软梯。",
+      "dimension": "部件与数量",
+      "weight": 0.025641,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "webbing rail 的数量为 2。",
+      "no": "webbing rail 的数量不为 2（例如只有 1 条、3 条或更多，或没有可辨认的 webbing rail）。",
+      "dimension": "部件与数量",
+      "weight": 0.025641,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "每条导轨由两层织带构成。",
+      "no": "至少一条导轨不是由两层织带构成（层数不为二，例如只有一层或贴合得看不出两层）。",
+      "dimension": "部件与数量",
+      "weight": 0.025641,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "从侧面看，展开的上段呈 J 形曲线。",
+      "no": "从侧面看，展开的上段不呈 J 形曲线（如完全笔直或呈其他弯曲形态），或没有可辨识的展开上段。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "导轨顶部两层织带收拢成一个缝合环。",
+      "no": "导轨顶部两层织带没有收拢成缝合环（顶部未闭合成环，或没有可见的缝合环结构）。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "梯子立在其自身折叠的下半段上。",
+      "no": "梯子未立在其自身折叠的下半段上（例如折叠下半段未形成底部支撑，或梯子处于平放、倚靠状态）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "每条导轨的两层织带夹住横档端部。",
+      "no": "至少一条导轨的两层织带没有夹住横档端部（横档端部未进入两层之间，或没有形成夹持关系）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "梯子呈柔软材质外观。",
+      "no": "梯子未呈柔软材质外观（看起来不像软质织带，或没有形成可辨认的软梯身）。",
+      "dimension": "颜色与材质",
+      "weight": 0.010909,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "webbing rail 整体呈橙色。",
+      "no": "webbing rail 未整体呈橙色（例如至少一条不是橙色，或没有可辨认的 webbing rail）。",
+      "dimension": "颜色与材质",
+      "weight": 0.010909,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "carabiner_left_lock 与 carabiner_right_lock 的表面均有滚花纹。",
+      "no": "carabiner_left_lock 与 carabiner_right_lock 的表面未均有滚花纹（至少一个表面光滑无纹，或锁套缺失）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "webbing（织带）呈柔和光泽。",
+      "no": "webbing（织带）不呈柔和光泽（例如呈强烈镜面高光或完全无光的死哑光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

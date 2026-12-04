@@ -1,0 +1,168 @@
+{
+  "case_id": "082",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带四槽线缆架和螺旋夹具的桌边夹持式线缆整理器 (Desk-edge clamp cable organizer with four-slot cable rack and screw clamp)。",
+      "no": "资产整体不可识别为带四槽线缆架和螺旋夹具的桌边夹持式线缆整理器。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "图中存在一个模制黑色F形框架。",
+      "no": "图中不存在一个模制黑色F形框架。",
+      "dimension": "部件与数量",
+      "weight": 0.019231,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "从 spine 伸出的 jaw 共有两个。",
+      "no": "从 spine 伸出的 jaw 数量不为两个（例如一个、三个或更多），或没有可辨认的 jaw。",
+      "dimension": "部件与数量",
+      "weight": 0.019231,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "分隔板（divider）的数量为三个。",
+      "no": "分隔板（divider）的数量不为三个（例如两个、四个，或没有明显分隔板）。",
+      "dimension": "部件与数量",
+      "weight": 0.019231,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "两个 jaw 与 spine 共同构成开口朝左的 C 形夹口。",
+      "no": "两个 jaw 未构成开口朝左的 C 形夹口（例如开口朝右、朝上或朝下，或没有形成 C 形夹口）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "rack 的左下端为大圆角端。",
+      "no": "rack 的左下端未呈大圆角端（例如为直角或小圆角），或没有可辨认的 rack 左端。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "frame 呈现一体模制成型的外观。",
+      "no": "frame 未呈现一体模制成型的外观（例如看起来由分离板件拼装或焊接而成）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "两个 jaw 均从 spine 向左伸出。",
+      "no": "至少一个 jaw 未从 spine 向左伸出（例如朝右或朝前伸出），或没有可辨认的 jaw。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "frame 为黑色。",
+      "no": "frame 不为黑色（例如呈银灰、白色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.08,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "frame、knob 与 pressure pad 呈黑色玻璃纤维增强尼龙外观：哑光黑塑料质感，金属度低、略有塑料光泽。",
+      "no": "frame、knob 与 pressure pad 未呈黑色玻璃纤维增强尼龙外观（例如呈金属光泽或高光抛光塑料外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "thumb knob 的表面比 frame 其余部位略更光滑，凹坑纹理更弱、高光更连贯。",
+      "no": "thumb knob 的表面与 frame 其余部位相同或更粗糙，未见略更光滑的差别。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "在可见表面上，模具纹理、防滑颗粒和螺纹抛光纹理跨过接缝处保持连续，没有明显错位或断裂。",
+      "no": "在可见表面上，至少一种纹理跨过接缝处出现明显错位、断裂或不连续。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

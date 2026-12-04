@@ -1,0 +1,168 @@
+{
+  "case_id": "013",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外观可将资产识别为带玻璃山墙、立边咬合金属屋面、前部木平台和钢索栏杆的 A-frame cabin（asset a_frame_cabin_1030_207, version 1.0.0）。",
+      "no": "从整体外观无法将资产识别为带玻璃山墙、立边咬合金属屋面、前部木平台和钢索栏杆的 A-frame cabin（asset a_frame_cabin_1030_207, version 1.0.0）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "场景中存在 A-frame cabin。",
+      "no": "场景中不存在 A-frame cabin。",
+      "dimension": "部件与数量",
+      "weight": 0.025641,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "屋顶由两个屋面（roof plane）组成。",
+      "no": "屋顶不是由两个屋面组成，屋面数量不为 2，或为一个连续曲面。",
+      "dimension": "部件与数量",
+      "weight": 0.025641,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "前山墙形成一面通高玻璃墙，包含门及上部玻璃分格。",
+      "no": "前山墙没有形成通高玻璃墙（例如只有局部窗或大面积实墙，玻璃未覆盖整个山墙高度）。",
+      "dimension": "部件与数量",
+      "weight": 0.025641,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "A-frame cabin 的屋面坡度陡峭，屋脊高耸。",
+      "no": "A-frame cabin 的屋面坡度不陡峭，显得平缓，屋脊不高耸。",
+      "dimension": "形状与比例",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "knee wall 相对整面侧墙显得较矮，仅占檐下很矮的一段。",
+      "no": "knee wall 不矮，高度接近整层侧墙或明显超出檐下短墙范围。",
+      "dimension": "形状与比例",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "A-frame cabin 架设在混凝土墩上，墩将地板盒托离地面。",
+      "no": "A-frame cabin 未架设在混凝土墩上，没有由混凝土墩将其托离地面。",
+      "dimension": "布局与连接",
+      "weight": 0.033333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "两个屋面在尖脊处相接，形成锐利的屋脊线。",
+      "no": "两个屋面未在尖脊处相接，没有形成锐利的屋脊线，例如脊部断开或为平脊。",
+      "dimension": "布局与连接",
+      "weight": 0.033333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "A 形带呈现雪松木外观。",
+      "no": "A 形带未呈现雪松木外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "屋顶外表面呈炭灰色。",
+      "no": "屋顶外表面未呈炭灰色。",
+      "dimension": "颜色与材质",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "knee wall 表面呈水平搭接板（lap-sided）外观。",
+      "no": "knee wall 表面不呈水平搭接板外观（例如平整无搭接线或为竖向板缝）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "cedar_wood 部件表面呈现缎面光泽（柔和反光，非高光镜面）。",
+      "no": "cedar_wood 部件表面未呈现缎面光泽（例如明显哑光或呈高光镜面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

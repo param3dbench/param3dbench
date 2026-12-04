@@ -1,0 +1,168 @@
+{
+  "case_id": "048",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为一套鼻腔冲洗瓶套装：直立带刻度的瓶身、顶上带出水臂与鼻塞头的盖，以及旁边盘绕的延长软管。",
+      "no": "整体不可识别为鼻腔冲洗瓶套装（例如看不到带刻度的瓶身与带鼻塞头的出水盖，或看不到盘绕的延长软管）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "存在一个鼻腔冲洗套装（瓶体、盖与软管同时出现在场景中）。",
+      "no": "场景中没有形成鼻腔冲洗套装（缺少瓶体、盖或软管，未构成该套装）。",
+      "dimension": "部件与数量",
+      "weight": 0.021053,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "存在一个带刻度的瓶（瓶身为瓶状容器）。",
+      "no": "没有形成带刻度的瓶这一部件（场景中缺少瓶状容器瓶身）。",
+      "dimension": "部件与数量",
+      "weight": 0.021053,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "bottle_body 上形成一个明显的收窄腰部。",
+      "no": "bottle_body 上没有形成明显的收窄腰部（瓶身侧壁没有内收段）。",
+      "dimension": "部件与数量",
+      "weight": 0.021053,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "extension tube 呈盘绕状，形成环形或螺旋状的管圈。",
+      "no": "extension tube 不呈盘绕状（例如为拉直的单段管，或没有形成环形盘绕）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "bottle 呈现中空吹塑壳体外观，能看到内腔或内壁。",
+      "no": "bottle 未呈现中空壳体外观（例如看起来为实心体，或没有形成内腔、内壁）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "套装直立于地面，瓶底与地面接触并竖直摆放。",
+      "no": "套装未直立于地面（例如瓶体横倒、悬空或被侧放），瓶底没有作为支撑面落在地面上。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "瓶的瓶口被螺旋盖封闭，盖覆盖住瓶颈。",
+      "no": "瓶的瓶口未被螺旋盖封闭（瓶口敞开或没有盖覆盖瓶颈）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "瓶体呈半透明浅长春花蓝塑料外观。",
+      "no": "瓶体未呈半透明浅长春花蓝塑料外观（例如不透明、颜色明显不符或看起来不像半透明塑料）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "瓶身呈浅蓝色，同时底部、内壁与后方刻度保持可见。",
+      "no": "瓶身未呈浅蓝色，或底部、内壁、后方刻度中至少一项不可见（例如瓶体不透明遮住内壁和刻度）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "瓶身表面带有刻度标记（可见一列刻度短线与数字）。",
+      "no": "瓶身表面没有刻度标记（看不到刻度短线与数字）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "刻度呈印刷呈现（白色油墨线条和数字附着在瓶身上）。",
+      "no": "刻度未呈印刷呈现（例如为无油墨的凹刻或浮雕），或没有刻度。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

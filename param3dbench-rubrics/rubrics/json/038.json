@@ -1,0 +1,168 @@
+{
+  "case_id": "038",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体（白色箱形柜体立在方管支架上，顶部带排风罩与圆形排风接口）可识别为带方管支架的 Class II 生物安全柜。",
+      "no": "资产整体无法识别为带方管支架的 Class II 生物安全柜（例如看起来只是普通柜子、实验台或其他设备）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "柜体有左右两块侧板（side panel）。",
+      "no": "侧板数量不是两块（例如只有一块或多于两块），或没有侧板。",
+      "dimension": "部件与数量",
+      "weight": 0.010695,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "在 sash 下方能看到一段敞开的、无遮挡的 open work access。",
+      "no": "在 sash 下方没有形成敞开的 open work access（该处被玻璃或面板完全挡住、与柜体齐平封闭）。",
+      "dimension": "部件与数量",
+      "weight": 0.010695,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "工作腔形成后壁、两侧壁与顶板。",
+      "no": "工作腔没有同时形成后壁、两侧壁与顶板（缺少后壁、任一侧壁或顶板中的至少一项）。",
+      "dimension": "部件与数量",
+      "weight": 0.010695,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "cabinet 的整体外形为箱形（矩形箱体轮廓，前脸带倾斜切面）。",
+      "no": "cabinet 的整体外形不是箱形（例如为圆柱形、球壳形或开放式框架结构）。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "工作腔由板材构成，内表面呈平整薄板拼接的形态。",
+      "no": "工作腔不是由板材构成，内表面不像平整薄板拼接（例如呈厚壁块体或非板状内壁）。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "work tray 的台面带有穿孔。",
+      "no": "work tray 的台面没有穿孔，为无孔实心板。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "cabinet 立在一个独立支架上，支架从下方托住柜体。",
+      "no": "cabinet 未立在独立支架上（例如柜体直接落地，或固定在墙面、台面上而无下方支架）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "该面板为倾斜面，上端向后倾、下端向前探。",
+      "no": "该面板不为倾斜面（呈竖直或水平状态），或该面板不存在。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "cabinet 的外壳面板整体呈白色。",
+      "no": "cabinet 的外壳面板不是白色（例如呈深灰色、米黄色或裸露金属色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "支架整体呈浅灰色。",
+      "no": "支架不是浅灰色（例如呈深灰、黑色或白色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "该面板表面为素面，看不到开孔、格栅、嵌条或装饰图案。",
+      "no": "该面板表面不为素面（带有开孔、格栅、嵌条或装饰图案），或该面板不存在。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "work chamber 的内表面呈拉丝金属外观，可见细密平行的刷痕。",
+      "no": "work chamber 的内表面不呈拉丝金属外观（例如为均匀光滑面、喷涂色面或塑料感表面），或没有形成 work chamber。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.044444,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 49,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.044444,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "031",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 3,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为带侧边围条（gusset）、蜂窝针织上下片、灰色透气网眼侧带和包边绳缝线的床枕。",
+      "no": "整体不能识别为带侧边围条、蜂窝针织上下片、灰色透气网眼侧带和包边绳缝线的床枕（例如缺少侧带或包边绳，或不像床枕）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "床枕由三块面料面板组成（上片、下片和侧边围条）。",
+      "no": "面料面板数量不为三块（例如缺少上片、下片或侧边围条，或出现额外面料面板使数量不为三块）。",
+      "dimension": "部件与数量",
+      "weight": 0.045455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "枕头存在顶面板。",
+      "no": "枕头没有顶面板。",
+      "dimension": "部件与数量",
+      "weight": 0.045455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "下缝线以下存在一块底面板。",
+      "no": "没有形成底面板（下缝线以下没有底面板）。",
+      "dimension": "部件与数量",
+      "weight": 0.045455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "俯视轮廓呈长方形床枕。",
+      "no": "俯视轮廓不呈长方形床枕（例如呈圆形、方形或明显不规则轮廓）。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "四角均为小半径圆角。",
+      "no": "至少一个角不是小半径圆角（例如尖角或圆角半径明显偏大/偏小），或四角整体未形成明显圆角。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "床枕的平面尺寸由上下缝线围出的矩形为准，包边绳和侧带鼓出属于缝线外侧。",
+      "no": "床枕的平面尺寸不以缝线之间为准（例如以包边绳外缘或侧带最大鼓出量界定主体尺寸）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "piping cord 沿上、下两条缝合线连续走线，并顺着四个圆角完整绕过，中途没有断开。",
+      "no": "piping cord 未连续绕过四个圆角：它在某个圆角处中断、断开，或直接从圆角处绕过而漏掉该角，或整件没有 piping cord。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "织物面板呈织物外观，看起来像柔软的针织面料。",
+      "no": "织物面板不呈织物外观，看起来像光滑硬质塑料或金属薄板。",
+      "dimension": "颜色与材质",
+      "weight": 0.021,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "上、下两片面板呈亮白色。",
+      "no": "上、下两片面板不为亮白色，而呈明显偏灰、偏米黄或其他颜色。",
+      "dimension": "颜色与材质",
+      "weight": 0.021,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "顶面和底面蜂窝单元间的凹陷处颜色略偏灰。",
+      "no": "顶面和底面蜂窝单元间的凹陷处没有略偏灰的颜色变化（凹陷处与单元表面同色或更亮）。",
+      "dimension": "颜色与材质",
+      "weight": 0.021,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "顶面和底面表面有凸起的蜂窝/华夫针织花纹。",
+      "no": "顶面和底面没有凸起的蜂窝/华夫针织花纹（表面平整或仅有非蜂窝、非华夫的纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "side band 表面呈哑光外观，没有明显镜面反光。",
+      "no": "side band 表面未呈哑光外观（例如出现明显亮面反光或高光）。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

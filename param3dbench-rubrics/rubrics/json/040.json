@@ -1,0 +1,168 @@
+{
+  "case_id": "040",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体八视图看，该资产可识别为一台带透明亚克力柜和手轮的封闭式台式三轴 CNC 铣床。",
+      "no": "从整体八视图看，该资产不能识别为一台带透明亚克力柜和手轮的封闭式台式三轴 CNC 铣床。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "图中存在一台台式龙门数控铣床。",
+      "no": "图中不存在一台台式龙门数控铣床。",
+      "dimension": "部件与数量",
+      "weight": 0.011696,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "foot 的数量为 4，分布在 base box 底面四角附近。",
+      "no": "foot 的数量不为 4（例如只有 3 个、多于 4 个，或完全没有 foot）。",
+      "dimension": "部件与数量",
+      "weight": 0.011696,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "存在由面板和框架围成的 cabinet 机柜。",
+      "no": "没有形成 cabinet 机柜（缺少面板围合结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.011696,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "该铣床整体比例呈台式设备尺度，而非落地式大机床。",
+      "no": "该铣床整体比例不呈台式设备尺度，看起来像落地式大机床或微型玩具模型。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "底座箱的竖向边缘为圆角。",
+      "no": "底座箱的竖向边缘不为圆角（例如为尖直角或明显非圆角倒边）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "每个 foot 均呈圆形（圆盘状或圆柱状），从任何视角看轮廓都是圆的。",
+      "no": "至少一个 foot 不为圆形（例如方形、多边形块状或带棱角的柱体），或整机完全没有 foot。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "acrylic cabinet 坐落在底座箱的顶面上，二者上下相接。",
+      "no": "acrylic cabinet 未坐落在底座箱的顶面上（例如 cabinet 缺失、与底座箱分离或没有直接置于其顶面）。",
+      "dimension": "布局与连接",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "front door 通过铰链连接在右前立柱（front-right post）上。",
+      "no": "front door 未铰接在右前立柱上（例如铰接在左前立柱或连接在其他非右前立柱的位置），或没有 front door。",
+      "dimension": "布局与连接",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "每个 gantry_upright 呈铸造件外观。",
+      "no": "至少一个 gantry_upright 未呈铸造件外观（例如呈光滑板材、明显机加工亮纹或焊接板金外观），或没有可辨认的 gantry_upright。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各 acrylic 面板与门部件均呈透明亚克力外观。",
+      "no": "至少一个 acrylic 面板或门不呈透明亚克力外观（例如不透明、发白或缺失），或柜体没有形成透明面板/门。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "柜体面板呈透明外观，可以透过面板看清内部铣床。",
+      "no": "柜体面板不呈透明外观，不透明或浑浊到无法透过其看清内部铣床。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "deck plate 表面呈机加工面，为平整、规则的光洁加工平面。",
+      "no": "deck plate 表面没有机加工特征（例如呈粗糙铸造面、布纹、木纹或不规则的凹凸面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 49,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

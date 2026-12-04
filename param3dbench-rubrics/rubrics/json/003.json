@@ -1,0 +1,168 @@
+{
+  "case_id": "003",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外形、单组冲煮头布局和胡桃木手柄看，资产可识别为 Burgundy-enamel single-group semi-automatic espresso machine with walnut handles。",
+      "no": "从整体外形、冲煮头布局或手柄外观看，资产不可识别为 Burgundy-enamel single-group semi-automatic espresso machine with walnut handles。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "机身带有后立柱（rear column）。",
+      "no": "机身没有后立柱（rear column）（例如后部未形成独立的竖向立柱结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.013514,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "机器底部共有 4 个 foot（脚垫）。",
+      "no": "机器底部的 foot 不为 4 个（多于或少于 4 个），或底部没有 foot。",
+      "dimension": "部件与数量",
+      "weight": 0.013514,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "机身底部装有 feet。",
+      "no": "机身底部没有任何 feet，机身直接贴地。",
+      "dimension": "部件与数量",
+      "weight": 0.013514,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "机身（body）整体比例显得紧凑。",
+      "no": "机身（body）整体比例未显得紧凑（例如相对冲煮头和底座明显过宽、过厚或松散笨重）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "后立柱（rear column）相对底座和机头显得较高。",
+      "no": "后立柱（rear column）未显得较高（例如其高度与底座或机头接近，没有形成高立柱的比例）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "机头（head）位于后立柱前方并向前悬出。",
+      "no": "机头（head）未向前悬出（例如机头与后立柱前表面齐平，或向后缩进）。",
+      "dimension": "布局与连接",
+      "weight": 0.033333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "蒸汽棒与蒸汽阀之间以球关节方式连接，接口处呈可转动的球形套环。",
+      "no": "蒸汽棒与蒸汽阀之间是直管或固定连接，未见球形套环构成的球关节。",
+      "dimension": "布局与连接",
+      "weight": 0.033333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "每个 foot 都呈黑色橡胶外观。",
+      "no": "至少一个 foot 不呈黑色橡胶外观（例如为金属、透明或其它颜色/质感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.036522,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "feet、wand grip、needle、water tank、power inlet 和 power switch 都呈黑色橡胶与塑料外观。",
+      "no": "至少其中一个部件不呈黑色橡胶或塑料外观（例如呈亮面金属或与机身同色的漆面），或这些部件缺失而看不出该外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.036522,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "enamel finish 表面为高光泽，受光处出现清晰、集中的高光反射。",
+      "no": "enamel finish 表面不为高光泽（呈哑光或半哑光），受光处高光弱而分散。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "enamel finish 表面带细金属闪片纹理，在高光反光中可见细密颗粒闪烁。",
+      "no": "enamel finish 表面不带细金属闪片纹理，高光反光中呈均匀平滑色块，没有细密颗粒闪烁。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

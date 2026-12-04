@@ -1,0 +1,168 @@
+{
+  "case_id": "129",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "该资产整体可识别为 Celtic twisted cuff bracelet in sterling silver with gold knotwork panels and spiral terminals。",
+      "no": "该资产整体不能识别为 Celtic twisted cuff bracelet in sterling silver with gold knotwork panels and spiral terminals（例如不是开口扭绳手镯，或缺少金色结纹面板、螺旋端头等关键识别特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "端头数量为 2。",
+      "no": "端头数量不为 2（例如只有 1 个或多于 2 个端头）。",
+      "dimension": "部件与数量",
+      "weight": 0.038889,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "光滑套筒的数量为 5 个。",
+      "no": "光滑套筒的数量不为 5 个（多于或少于 5 个，或没有光滑套筒）。",
+      "dimension": "部件与数量",
+      "weight": 0.038889,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "袖口沿圈共有 6 段带沟槽的扭绞绳纹段，被平滑 sleeve 与 collar 分隔。",
+      "no": "袖口的扭绞绳纹段不为 6 段（明显多于或少于 6 段，例如只有 4 段或达到 8 段）。",
+      "dimension": "部件与数量",
+      "weight": 0.038889,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "cuff 的整体轮廓为椭圆形。",
+      "no": "cuff 的整体轮廓不为椭圆形（例如呈圆形、方形或明显非椭圆的不规则环形）。",
+      "dimension": "形状与比例",
+      "weight": 0.015217,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "杆身呈三股扭绞绳状。",
+      "no": "杆身未呈三股扭绞绳状。",
+      "dimension": "形状与比例",
+      "weight": 0.015217,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "每个端头呈圆柱形。",
+      "no": "至少一个端头未呈圆柱形，或没有形成圆柱形端头。",
+      "dimension": "形状与比例",
+      "weight": 0.015217,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "cuff 平放，环体大致位于同一水平面内。",
+      "no": "cuff 未平放（环体明显立起、倾斜或扭转离开同一水平面）。",
+      "dimension": "布局与连接",
+      "weight": 0.027451,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "两个端头彼此相对。",
+      "no": "两个端头彼此不相对（例如朝向同一方向或背向分离）。",
+      "dimension": "布局与连接",
+      "weight": 0.027451,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "整条杆呈单一连续银色件的外观。",
+      "no": "整条杆未呈单一连续银色件的外观（例如明显由多段拼接、断开或非银色材质构成）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024706,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "knot 面板的底面为深色。",
+      "no": "knot 面板的底面不为深色（例如为浅色、与金色结接近的亮色或与银色相近的中浅色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.010588,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "每个 sleeve 表面光滑。",
+      "no": "至少一个 sleeve 表面不光滑，或没有形成表面光滑的 sleeve。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "端头侧面的镶嵌带呈编织（plait）纹理。",
+      "no": "端头侧面的镶嵌带未呈编织纹理（例如为素面光带、单一平行线条或简单几何格纹而非编织交错）。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

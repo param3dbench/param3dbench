@@ -1,0 +1,168 @@
+{
+  "case_id": "042",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Laboratory Bunsen burner with blue hammertone cast base, stainless barrel and air-regulator collar, brass burner top, hose barb and needle valve (asset_04_M_062, version 1.0.0)。",
+      "no": "资产整体不能识别为 Laboratory Bunsen burner with blue hammertone cast base, stainless barrel and air-regulator collar, brass burner top, hose barb and needle valve (asset_04_M_062, version 1.0.0)。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "存在燃气炉。",
+      "no": "不存在燃气炉。",
+      "dimension": "部件与数量",
+      "weight": 0.024096,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "筒身顶端存在一个燃烧器顶盖 burner_cap。",
+      "no": "筒身顶端没有燃烧器顶盖 burner_cap。",
+      "dimension": "部件与数量",
+      "weight": 0.024096,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "底座为圆形。",
+      "no": "底座不为圆形（例如方形、多边形或明显非圆轮廓）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "两个侧凸台均较短，从 mixing_body 向外只伸出很短一段。",
+      "no": "至少一个侧凸台不短（相对主体明显偏长），或没有侧凸台。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "burner_cap 的边缘为倒角。",
+      "no": "burner_cap 的边缘不为倒角（呈直角或明显圆角），或没有可辨认的 burner_cap 边缘。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "燃气炉为竖直放置。",
+      "no": "燃气炉未竖直放置（例如明显倾斜或横放）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "central boss 位于 base 顶面的中央。",
+      "no": "central boss 未位于 base 顶面的中央（明显偏心），或 base 没有 central boss。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "底座呈铸造金属外观。",
+      "no": "底座未呈铸造金属外观（例如看起来像光滑塑料或薄金属片）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "blue_hammertone_cast_iron 的颜色为宝蓝色。",
+      "no": "blue_hammertone_cast_iron 的颜色不为宝蓝色（例如明显偏其他颜色），或该材质区域不可见。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "valve_wheel 表面呈滚花纹理。",
+      "no": "valve_wheel 表面未呈滚花纹理（例如表面光滑）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "stainless_steel 表面呈缎面不锈钢质感：半光泽的柔和反射，不是镜面，也不是全哑光。",
+      "no": "stainless_steel 表面未呈缎面不锈钢质感（例如呈镜面级高反射，或呈完全哑光的平面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

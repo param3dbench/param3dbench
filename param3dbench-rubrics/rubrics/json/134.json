@@ -1,0 +1,168 @@
+{
+  "case_id": "134",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看，该资产可识别为一台细长、带脚轮的可拉出式 pantry cabinet：奶油色漆面的柜体配浅色橡木拉出架、深炭色护栏、Shaker 门板前脸和一根黄铜横杆拉手。",
+      "no": "整体看，该资产不能识别为细长带脚轮的可拉出式 pantry cabinet：缺少橡木拉出架、深炭色护栏、Shaker 门板前脸或黄铜横杆拉手中的一个或多个关键特征，或整体构型不是此类柜体。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "图中存在 cabinet 柜体（含两侧板、顶板与背板围成的外壳）。",
+      "no": "图中没有形成 cabinet 柜体，即看不到由两侧板、顶板与背板围成的柜状外壳。",
+      "dimension": "部件与数量",
+      "weight": 0.011364,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "脚轮带有轮子。",
+      "no": "脚轮没有轮子。",
+      "dimension": "部件与数量",
+      "weight": 0.011364,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "存在一块 bottom board（底板）。",
+      "no": "没有形成 bottom board（底板）。",
+      "dimension": "部件与数量",
+      "weight": 0.011364,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "cabinet 整体呈高挑比例，高度明显大于其宽度与深度。",
+      "no": "cabinet 不呈高挑比例，其高度与宽度或深度相比并不明显更大（例如接近方箱或偏矮）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "前面板为 Shaker 式样（有外框和中间内凹面板）。",
+      "no": "前面板不为 Shaker 式样（例如为平板门或无框平板）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "cabinet 柜体底部落在 swivel caster 上，由脚轮承托并离地。",
+      "no": "cabinet 柜体没有由 swivel caster 承托，例如柜体底部直接触地或看不到任何脚轮支撑。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "每组 side-mount slide 的固定件安装在对应侧板的内表面。",
+      "no": "至少一组 side-mount slide 的固定件未安装在侧板内表面（例如装在外表面或底板上），或没有可见固定件。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "cabinet 的柜体与门板呈奶油色（暖调乳白）外观。",
+      "no": "cabinet 的柜体与门板不呈奶油色外观，而是其他颜色（如纯白、灰、木色或深色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "cabinet 表面呈漆面外观：平整、有均匀的柔和光泽与薄涂层质感，看不到裸露木纹。",
+      "no": "cabinet 表面不呈漆面外观，例如露出木纹的木质表面、哑光无涂层的板材或金属反光表面。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "每块 oak 板的木纹方向均沿板长方向：端板和侧板为竖向，搁板、饰板和底板为前后向。",
+      "no": "至少一块 oak 板的木纹方向未沿板长方向，例如搁板木纹左右向，或端板/侧板木纹前后向。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "white_oak 表面呈哑光油饰外观。",
+      "no": "white_oak 表面未呈哑光油饰外观（例如明显高光或像亮光漆面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

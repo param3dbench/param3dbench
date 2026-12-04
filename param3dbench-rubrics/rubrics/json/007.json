@@ -1,0 +1,168 @@
+{
+  "case_id": "007",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带波浪边帷幔的条纹可伸缩下垂臂式遮阳篷。",
+      "no": "资产整体不能识别为带波浪边帷幔的条纹可伸缩下垂臂式遮阳篷（例如看起来像固定雨棚、遮阳伞或其他物件）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "遮阳篷带有织物篷面。",
+      "no": "遮阳篷没有织物篷面。",
+      "dimension": "部件与数量",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "墙侧设有卷轴。",
+      "no": "墙侧没有卷轴。",
+      "dimension": "部件与数量",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "存在 roller_tube 部件。",
+      "no": "没有 roller_tube 部件。",
+      "dimension": "部件与数量",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "遮阳篷为下垂臂式，两侧有从墙侧支架向前下方伸出的直臂。",
+      "no": "遮阳篷不为下垂臂式，没有从墙侧支架向前下方伸出的直臂（或采用其他支撑臂形式）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "front bar 呈圆形截面。",
+      "no": "front bar 未呈圆形截面，或没有 front bar。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "遮阳篷通过墙面安装板/支架形成壁挂安装。",
+      "no": "遮阳篷没有形成壁挂安装（例如看不到墙面安装板/支架，或呈独立落地、悬空状态）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "篷面从墙侧卷轴延伸到前杆并与之连接。",
+      "no": "篷面未形成从墙侧卷轴到前杆的连接（例如脱离卷轴、脱离前杆或只覆盖局部）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "篷面呈织物外观，看起来像柔软布料并带有布面质感。",
+      "no": "篷面不呈织物外观（例如看起来像硬质板材、塑料膜或金属面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "每条直臂呈银色金属型材外观。",
+      "no": "至少一条直臂不呈银色金属型材外观（例如呈黑色、木色或明显塑料外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "篷布为深森林绿与奶油色宽条纹交替。",
+      "no": "篷布不是深森林绿与奶油色条纹交替（例如为单色，或其它颜色组合、其它排列方式的条纹），或没有篷布。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "canopy、fabric_roll 和 valance 上的条纹大小一致，并按真实表面尺度贴合，未出现拉伸或比例失真。",
+      "no": "至少一处表面的条纹明显被拉伸、压缩或比例失真，未呈现按真实表面尺度绘制的效果。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

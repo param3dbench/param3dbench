@@ -1,0 +1,168 @@
+{
+  "case_id": "078",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 1,
+    "颜色与材质": 3,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为抛光的银灰色金属短圆管套（Polished Stainless-Steel Tube Sleeve）。",
+      "no": "资产整体不可识别为抛光的银灰色金属短圆管套（例如不是短圆管套形态，或不呈抛光金属外观）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中存在一根管状主体。",
+      "no": "画面中不存在管状主体。",
+      "dimension": "部件与数量",
+      "weight": 0.035714,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "tube_sleeve 整体为一个连续的车削实体，没有可见的分体或拼接结构。",
+      "no": "tube_sleeve 没有形成连续的车削实体（例如可见分体件、拼接缝或非连续结构），或图中没有可辨的 tube_sleeve。",
+      "dimension": "部件与数量",
+      "weight": 0.035714,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "管体中心具有贯穿的直圆柱内孔。",
+      "no": "管体没有形成贯穿的直圆柱内孔，或不存在可辨的内孔。",
+      "dimension": "部件与数量",
+      "weight": 0.035714,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "管件整体较短，长度相对外径显得像短管或套筒。",
+      "no": "管件整体不短，长度相对外径明显偏长，呈细长管比例。",
+      "dimension": "形状与比例",
+      "weight": 0.012805,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "outer wall 的外形为光面圆柱形，沿轴向保持直筒且周向为圆。",
+      "no": "outer wall 的外形不是光面圆柱形（例如带台阶、锥度、凹槽或非圆截面）。",
+      "dimension": "形状与比例",
+      "weight": 0.012805,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "该 tube_sleeve 为车削成型的闭合环截面：整体是回转体，任一横截面都是完整闭合的圆环壁（外圆柱面、内孔壁与两端环形端面围成封闭环），沿圆周连续、无开口。",
+      "no": "该 tube_sleeve 不是闭合环截面：横截面不闭合，或管壁沿圆周有开口/裂缝，或为实心棒状而非环形壁。",
+      "dimension": "形状与比例",
+      "weight": 0.012805,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "管件以侧卧姿态置于台面上，轴线大致水平并沿台面延伸。",
+      "no": "管件未以侧卧姿态置于台面上（如竖立、悬空或斜靠），轴线不是大致水平贴着台面。",
+      "dimension": "布局与连接",
+      "weight": 0.2,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "整体呈银色/浅灰色金属外观，具有金属反射光泽。",
+      "no": "整体不呈银色/浅灰色金属外观（例如看起来像塑料、橡胶、木材或明显有色非金属涂层）。",
+      "dimension": "颜色与材质",
+      "weight": 0.022105,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "该 tube sleeve 整体呈中性冷灰的不锈钢色。",
+      "no": "该 tube sleeve 整体不呈中性冷灰的不锈钢色，而是明显偏暖、偏黄、偏蓝或呈其他颜色。",
+      "dimension": "颜色与材质",
+      "weight": 0.022105,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "bore 的颜色明显比外壁深。",
+      "no": "bore 的颜色没有明显比外壁深，与外壁亮度相近或更浅。",
+      "dimension": "颜色与材质",
+      "weight": 0.022105,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "outer wall 呈镜面抛光效果，有清晰明亮的高光与反射。",
+      "no": "outer wall 未呈镜面抛光效果，表面呈哑光、拉丝或明显漫反射，没有清晰的镜面高光。",
+      "dimension": "表面与细节",
+      "weight": 0.008571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "end faces 可见车削产生的同心端面纹，围绕孔轴呈环状细纹。",
+      "no": "end faces 没有车削产生的同心端面纹，端面为无纹镜面、放射状纹或其他非同心纹理。",
+      "dimension": "表面与细节",
+      "weight": 0.008571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

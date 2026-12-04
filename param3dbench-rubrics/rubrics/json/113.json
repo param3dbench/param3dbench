@@ -1,0 +1,168 @@
+{
+  "case_id": "113",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 1,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为带折叠三脚架、八根方形铝臂的旋转式意面晾晒架。",
+      "no": "整体不可识别为带折叠三脚架、八根方形铝臂的旋转式意面晾晒架（例如更像普通灯架、衣帽架，或缺少放射状晾晒臂）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "存在一个独立式 drying tree（晾晒架），能够不借助墙面或悬挂自立于地面。",
+      "no": "没有形成能自主站立的独立式 drying tree（晾晒架）。",
+      "dimension": "部件与数量",
+      "weight": 0.017699,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "从 arm_hub 伸出的支臂总数为 8 根。",
+      "no": "从 arm_hub 伸出的支臂不为 8 根（少于或多于 8 根），或没有可见的支臂。",
+      "dimension": "部件与数量",
+      "weight": 0.017699,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "支腿共有 3 根。",
+      "no": "支腿数量不为 3（多于或少于 3 根），或没有支腿。",
+      "dimension": "部件与数量",
+      "weight": 0.017699,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "mast（立柱）的横截面为圆形，呈圆柱状杆件。",
+      "no": "mast（立柱）的横截面不是圆形（例如方形或多边形棱柱），或没有 mast。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "顶部 arm_hub 的外形为八边形。",
+      "no": "顶部 arm_hub 的外形不为八边形（例如圆形、六边形或方形），或没有可见的 arm_hub。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "mast（立柱）竖直放置，轴线基本垂直于地面。",
+      "no": "mast（立柱）未竖直放置（明显倾斜），或没有 mast 可供判断。",
+      "dimension": "布局与连接",
+      "weight": 0.02029,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "每根支臂均从轮毂水平辐射伸出。",
+      "no": "至少一根支臂未从轮毂水平辐射伸出（例如向下折叠、明显倾斜或未从轮毂伸出），或没有可见的支臂。",
+      "dimension": "布局与连接",
+      "weight": 0.02029,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "三根扁条分别从中轴下部的环连到各支腿中部，形成支撑连接。",
+      "no": "没有三根扁条在各支腿与中轴之间形成支撑连接（扁条缺失、数量不为三或未连到支腿）。",
+      "dimension": "布局与连接",
+      "weight": 0.02029,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "mast（立柱）呈铝材外观，即浅灰或银色的金属质感。",
+      "no": "mast（立柱）不呈铝材外观（不是浅灰或银色的金属质感），或没有 mast。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "顶部 arm_hub 呈石板灰色。",
+      "no": "顶部 arm_hub 未呈石板灰色（例如呈银色金属、黑色或其他颜色），或没有可见的 arm_hub。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "arm_hub 呈模制成型的塑料外观（哑光表面，带细密的成型质感，无分明的机加工切削痕）。",
+      "no": "arm_hub 不呈模制成型外观（如分明金属切削、锐利机加工纹路或表面完全光滑反光），或没有 arm_hub。",
+      "dimension": "表面与细节",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

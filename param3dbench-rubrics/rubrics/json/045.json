@@ -1,0 +1,168 @@
+{
+  "case_id": "045",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带有 navy elastic band 的 clear heat-sealed pouch 包裹 gel cold pack 的冷敷包。",
+      "no": "资产整体无法识别为带有 navy elastic band 的 clear heat-sealed pouch 包裹 gel cold pack 的冷敷包。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "存在一个 gel pack。",
+      "no": "不存在 gel pack。",
+      "dimension": "部件与数量",
+      "weight": 0.045455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "film 的膜层数量为两层。",
+      "no": "film 的膜层数量不为两层（例如为一层、三层或其他层数）。",
+      "dimension": "部件与数量",
+      "weight": 0.045455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "gel pack 整体呈扁平形态。",
+      "no": "gel pack 整体未呈扁平形态（例如明显鼓起为厚块或接近球状）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "pouch 袋体四角均呈圆角。",
+      "no": "pouch 袋体至少一个角未呈圆角（例如呈尖角或直角），或袋体没有可辨认的四个角。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "band_strap 为闭合环状。",
+      "no": "band_strap 不为闭合环状（例如为开放带状或只覆盖顶面而未闭合）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "gel pack 平放在桌面上。",
+      "no": "gel pack 未平放在桌面上（例如悬空、竖立或未接触台面）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "两层膜沿外缘热封，形成一圈扁平封边。",
+      "no": "两层膜未沿外缘热封成扁平封边（例如边缘未封闭，或封边不呈扁平状）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "pouch 袋体呈柔软质感。",
+      "no": "pouch 袋体未呈柔软质感（看起来坚硬、刚挺如硬壳）。",
+      "dimension": "颜色与材质",
+      "weight": 0.010909,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "gel_fill 呈现蓝色。",
+      "no": "gel_fill 不呈蓝色（例如无色透明、灰色或其它颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.010909,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "pouch_film 呈透明外观，能透过袋膜看到内部 gel。",
+      "no": "pouch_film 未呈透明外观。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "封边（seal border）有细密压印热封线。",
+      "no": "封边（seal border）没有细密压印热封线。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

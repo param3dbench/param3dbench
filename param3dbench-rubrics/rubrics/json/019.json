@@ -1,0 +1,168 @@
+{
+  "case_id": "019",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为 Corten steel garden edging：一条 U 形耐候钢花园收边，前部为半圆，两侧直臂带向内折返的端部，并带有螺栓拼接板。",
+      "no": "整体不能识别为 Corten steel garden edging（例如看起来是无关物件、平板或无法辨认的形态）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "存在一条连续的 U 形带材。",
+      "no": "不存在一条连续的 U 形带材（带材缺失、断开或未构成 U 形带）。",
+      "dimension": "部件与数量",
+      "weight": 0.03125,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "直臂板（arm sheet）的数量为 2 块，分别从前板两端向后延伸。",
+      "no": "直臂板的数量不为 2 块（例如只有 1 块或出现 3 块及以上），或完全没有直臂板。",
+      "dimension": "部件与数量",
+      "weight": 0.03125,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "资产中可见 sheets（钢带板片）、plates（拼板）和 brackets（角支架）三类部件。",
+      "no": "资产中缺少 sheets、plates 和 brackets 中的至少一类（例如没有可见的 splice plates 或没有角支架）。",
+      "dimension": "部件与数量",
+      "weight": 0.03125,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "带材为连续整体：半圆前板与两侧直臂在接头处相接，带材没有断开。",
+      "no": "带材不为连续整体（例如前板与臂之间有明显断开，或带材分成互不相接的几段）。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "每块臂板都呈直线形，沿直线向后延伸。",
+      "no": "至少一块臂板不为直线形（例如整体呈弧形或折线状），或没有臂板。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "带材竖直立于地面，底边接触地面。",
+      "no": "带材未立于地面（例如悬空、平放或倾斜倒地）。",
+      "dimension": "布局与连接",
+      "weight": 0.013462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "半圆形的前板（front sheet）位于床体的前端，把床体的前端封闭起来。",
+      "no": "半圆形的前板未把床体前端封闭（例如前端敞开、没有挡板），或整个资产没有前板。",
+      "dimension": "布局与连接",
+      "weight": 0.013462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "两块臂板彼此平行，沿着与背面一致的方向笔直延伸。",
+      "no": "臂板未沿背面方向平行延伸（例如两臂向外张开或向内收拢呈夹角），或没有臂板。",
+      "dimension": "布局与连接",
+      "weight": 0.013462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "带材呈耐候钢薄板外观：表面为哑光锈蚀钢质感，板材显得较薄。",
+      "no": "带材不呈耐候钢薄板外观（例如呈光亮未锈金属、塑料或厚铸件外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.035,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "sheets、plates、brackets、bars 呈 Weathering (Corten) steel 外观（锈蚀钢外观）。",
+      "no": "sheets、plates、brackets、bars 未呈 Weathering (Corten) steel 外观（例如呈光亮金属、涂漆或塑料外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.035,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "sheets、plates、brackets、bars 表面有成熟稳定的锈蚀包浆。",
+      "no": "sheets、plates、brackets、bars 表面没有成熟稳定的锈蚀包浆（例如表面过于均匀、像新漆或缺少锈蚀纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "sheets、plates、brackets、bars 的锈层表面能看到若干深紫褐色的致密包浆斑块。",
+      "no": "sheets、plates、brackets、bars 的锈层表面没有深紫褐色的致密包浆斑块，整体呈单一均匀的锈褐色。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

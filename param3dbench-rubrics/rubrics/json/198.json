@@ -1,0 +1,168 @@
+{
+  "case_id": "198",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Lever guillotine shear on a stand。",
+      "no": "资产整体不可识别为 Lever guillotine shear on a stand。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "存在一台闸式剪板机。",
+      "no": "不存在一台闸式剪板机。",
+      "dimension": "部件与数量",
+      "weight": 0.015625,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "支腿数量为 4。",
+      "no": "支腿数量不为 4。",
+      "dimension": "部件与数量",
+      "weight": 0.015625,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "能同时看到 stand、table 和两侧的 housings 三个部件。",
+      "no": "stand、table、housings 中至少有一个没有出现（例如缺少支架或缺少一侧外壳）。",
+      "dimension": "部件与数量",
+      "weight": 0.015625,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "每根支腿均为方管截面。",
+      "no": "至少一根支腿的截面不为方管（例如圆管）。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "table top 的上表面为平整平面。",
+      "no": "table top 的上表面不为平整平面（存在明显凸起、凹陷或折面），或没有 table top。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "manual guillotine shear 为落地式放置。",
+      "no": "manual guillotine shear 并非落地式放置（例如安装在台面上而非由支腿落地支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "支架承托 apron frame（前挡板框架位于桌面前缘下方并由支腿结构承托）。",
+      "no": "支架未承托 apron frame（apron frame 与支腿结构之间没有承托关系或悬空脱开）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "支腿底部的脚帽为黑色。",
+      "no": "支腿底部的脚帽不为黑色（例如与支架同为浅灰白色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "stand、table 和 housings 呈 powder coat 外观，表面为均匀哑光涂装。",
+      "no": "stand、table 和 housings 未呈 powder coat 外观（例如裸露金属、抛光或明显非涂装质感），或这些部件缺失。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "table surface 呈现出比周围浅灰白部件略深、带有磨损或擦痕的表面外观。",
+      "no": "table surface 未呈现磨损或擦痕外观，看起来是干净、颜色均匀的表面。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "blade beam 与 clevis 表面呈缎面搪瓷般的半哑光光泽。",
+      "no": "blade beam 与 clevis 中至少一个不呈缎面搪瓷光泽（例如高亮镜面或粗糙无光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.010526,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.010526,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.010526,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "023",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外观可识别为一套电动开瓶器（Electric wine opener set）。",
+      "no": "整体外观不能识别为电动开瓶器套装。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "整套包含 3 件独立部件。",
+      "no": "整套包含的独立部件不为 3 件（少于 3 件或多于 3 件）。",
+      "dimension": "部件与数量",
+      "weight": 0.016393,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "开瓶器底部有脚圈（foot ring）。",
+      "no": "开瓶器底部没有脚圈。",
+      "dimension": "部件与数量",
+      "weight": 0.016393,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "opener body、blade plates、screws 与 contact pins 都存在并覆盖该金属材质外观。",
+      "no": "上述部件中至少一个缺失（例如看不到 blade plates、screws 或 contact pins），因而没有形成该材质外观的整体覆盖。",
+      "dimension": "部件与数量",
+      "weight": 0.016393,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "电动开瓶器外形纤细。",
+      "no": "电动开瓶器外形不纤细（显得短粗，或直径相对高度明显过大）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "脚圈中心有开口，可供软木塞进入。",
+      "no": "脚圈中心没有开口（例如底部封闭），或没有形成带中心开口的脚圈。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "三件并排立于地面。",
+      "no": "三件未并排立于地面（至少一件未接触地面，或三件未呈并排关系）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "电动开瓶器位于整套中间。",
+      "no": "电动开瓶器不位于整套中间（例如偏在左侧或右侧），或整体没有可识别的电动开瓶器位于中间。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "脚圈（opener_foot_ring）呈黑色。",
+      "no": "脚圈未呈黑色（例如呈银色或其他颜色），或没有形成可见的脚圈。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "机身（body）呈银色/浅灰色金属外观（不锈钢外观）。",
+      "no": "机身（body）未呈银色/浅灰色金属外观（例如看起来像黑色塑料、彩色涂漆或非金属表面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "window 呈透明外观，可透过它看到内部 worm。",
+      "no": "window 未呈透明外观（例如不透明或严重磨砂遮挡内部），或没有 window。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "机身（body）表面呈拉丝纹理。",
+      "no": "机身（body）表面未呈拉丝纹理（例如为光滑镜面或无方向性的均匀表面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

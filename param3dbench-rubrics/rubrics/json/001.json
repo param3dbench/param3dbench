@@ -1,0 +1,168 @@
+{
+  "case_id": "001",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Crackle-glazed ivory porcelain vase with iris painting and gilt twin scroll handles。",
+      "no": "资产整体不能被识别为 Crackle-glazed ivory porcelain vase with iris painting and gilt twin scroll handles（如不是带裂纹釉的象牙色瓷瓶，或缺少鸢尾彩绘、鎏金双卷耳把手）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "底部带有圈足。",
+      "no": "底部没有形成可辨的圈足（例如直接平底或底部与器身连成一体）。",
+      "dimension": "部件与数量",
+      "weight": 0.08,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "口沿处有鎏金卷边。",
+      "no": "口沿处没有鎏金卷边（卷边缺失或不是鎏金外观）。",
+      "dimension": "部件与数量",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "瓶身为中空，口部通向内部空腔。",
+      "no": "瓶身不为中空，口部封闭或内部呈实心。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "瓶式为玉壶春式，呈现梨形腹、细长颈和外撇口。",
+      "no": "瓶式不为玉壶春式（如直筒腹、短颈或口部不明显外撇）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "卷边位于唇口之上。",
+      "no": "卷边未位于唇口之上（例如位于唇口下方或内侧，或没有覆盖唇口顶部）。",
+      "dimension": "布局与连接",
+      "weight": 0.036842,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "vase 瓶身立于 foot band 之上。",
+      "no": "vase 瓶身未立于 foot band 之上，或没有形成瓶身由 foot band 承托的关系。",
+      "dimension": "布局与连接",
+      "weight": 0.036842,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "双耳在左右方向上呈镜像对称。",
+      "no": "双耳未在左右方向上呈镜像对称（例如两侧形状、位置或朝向不一致）。",
+      "dimension": "布局与连接",
+      "weight": 0.036842,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "foot band 呈鎏金（金色金属）外观。",
+      "no": "foot band 未呈鎏金外观（例如与瓶身釉色相同或呈非金色外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024706,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "glaze 的底色为象牙白。",
+      "no": "glaze 的底色不是象牙白。",
+      "dimension": "颜色与材质",
+      "weight": 0.010588,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "glaze 表面呈有光泽的外观，能看到明显的镜面高光。",
+      "no": "glaze 表面不呈有光泽的外观，整体呈哑光且没有明显镜面高光。",
+      "dimension": "表面与细节",
+      "weight": 0.006,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "器身外壁绘有蓝色鸢尾花纹。",
+      "no": "器身外壁没有蓝色鸢尾花纹（无该纹样或仅有素釉）。",
+      "dimension": "表面与细节",
+      "weight": 0.006,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

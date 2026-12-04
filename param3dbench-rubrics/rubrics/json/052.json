@@ -1,0 +1,168 @@
+{
+  "case_id": "052",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外观可识别为带折臂随车吊的 6x4 平头平板卡车，驾驶室为白色、吊机为红色、货床侧板为白色。",
+      "no": "整体外观不能识别为带折臂随车吊的 6x4 平头平板卡车，例如缺少随车吊、不是平板货床或不是平头驾驶室。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "卡车的轮轴布置呈 6x4 配置外观，即前部一根转向轴、后部两根驱动轴，后轴为双胎并装。",
+      "no": "卡车的轮轴布置不为 6x4 配置，例如轴数或前后轴分布不符合前部单轴、后部双轴双胎的布置。",
+      "dimension": "部件与数量",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "chassis_frame 的 frame rail（车架纵梁）数量为 2。",
+      "no": "frame rail（车架纵梁）数量不为 2（例如为 0、1 或 3 根）。",
+      "dimension": "部件与数量",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "每个轴端都可见轮胎与轮辋（tyre 和 rim）。",
+      "no": "至少一个轴端缺少轮胎或轮辋。",
+      "dimension": "部件与数量",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "驾驶室呈平头式 cab-over 外观，前脸立面较直，驾驶室主体位于前轴上方。",
+      "no": "驾驶室不呈平头式 cab-over 外观，例如有明显的长车头或发动机舱突出在驾驶室前方。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "windscreen 为倾斜式，玻璃面相对垂直方向呈后倾。",
+      "no": "windscreen 未呈倾斜式（例如近垂直或明显前倾）。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "驾驶室位于整车前部。",
+      "no": "驾驶室未位于整车前部，例如位于货床中部或后部，或没有可见驾驶室。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "吊机（crane base 及立柱）底部安装在车架（chassis_frame）上，与车架直接接触并固定。",
+      "no": "吊机底部没有安装在车架上：吊机与车架之间没有可见的连接，或吊机悬空、单独放置，未由车架承载。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "卡车整体呈刚性结构外观，驾驶室、车架和货床连接为一个固定整体，没有可见的铰接或折叠分段。",
+      "no": "卡车整体不呈刚性结构外观，例如可见铰接底盘或可折叠分段，使驾驶室与货床并非固定一体。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "吊机整体呈红色外观。",
+      "no": "吊机整体不呈红色外观，例如吊机漆面为其他颜色或没有可见的红色吊机主体。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "驾驶室（cab）漆面呈带清漆层的光泽外观，表面有明亮的高光反射。",
+      "no": "驾驶室（cab）漆面未呈带清漆层的光泽外观，表面表现为无清漆的哑光或高光模糊效果。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "crane_paint_red 的吊车漆面带清漆层，呈现较光滑的高光反射。",
+      "no": "crane_paint_red 的吊车漆面未带清漆层，呈现无清漆的哑光或直接基材外观。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

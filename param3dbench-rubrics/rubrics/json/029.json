@@ -1,0 +1,168 @@
+{
+  "case_id": "029",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为 Upholstered oak stool with oatmeal tweed drop-in seat。",
+      "no": "整体不能识别为 Upholstered oak stool with oatmeal tweed drop-in seat（例如看起来像其他类型的家具或物品）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "凳子腿数量为 4。",
+      "no": "凳子腿数量不为 4（少于 4 或多于 4）。",
+      "dimension": "部件与数量",
+      "weight": 0.037037,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "带有一个软包织物座面。",
+      "no": "没有形成一个软包织物座面。",
+      "dimension": "部件与数量",
+      "weight": 0.037037,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "可见腿、围板和横撑。",
+      "no": "看不到腿、围板或横撑中的至少一类（例如缺少围板或横撑）。",
+      "dimension": "部件与数量",
+      "weight": 0.037037,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "从俯视看，凳子的平面轮廓为方形。",
+      "no": "从俯视看，凳子的平面轮廓不为方形（例如长方形、圆形或不规则形）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "座面为软包填充形态（有厚度，顶部和边缘呈圆润鼓起）。",
+      "no": "座面不为软包填充形态（例如呈平板硬质、无厚度或不鼓起）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "座面每侧均悬出框架外缘。",
+      "no": "没有形成座面每侧均悬出框架外缘的特征（至少一侧座面与框架齐平或内缩，或没有座面形成悬出）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "座面直接搁在腿顶和望板上，接触处无可见间隙。",
+      "no": "座面未直接搁在腿顶和望板上（存在可见间隙、中间垫高，或没有座面直接接触框架）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "座面呈织物外观。",
+      "no": "座面未呈织物外观（例如呈光滑皮革、木质或塑料外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "木质部件呈暖蜜棕色。",
+      "no": "木质部件未呈暖蜜棕色，例如明显偏灰、偏白或偏冷。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "每根木质部件都呈顺直且轻微拱形的年轮纹，并沿部件长度方向延伸。",
+      "no": "至少一根木质部件未呈顺直且轻微拱形的年轮纹，例如木纹杂乱、明显弯曲或看不出年轮纹。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "座面面料呈细密平纹织法外观。",
+      "no": "座面面料未呈细密平纹织法外观（例如明显斜纹、粗大编织或平滑无织纹）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

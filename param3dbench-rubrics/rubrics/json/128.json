@@ -1,0 +1,168 @@
+{
+  "case_id": "128",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为石砌钟亭：带有粗面石柱、橡木框架、木瓦四坡屋顶和悬挂的青铜钟。",
+      "no": "资产整体不可识别为带有粗面石柱、橡木框架、木瓦四坡屋顶和悬挂青铜钟的石砌钟亭。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "场景中存在一座钟亭。",
+      "no": "场景中没有钟亭。",
+      "dimension": "部件与数量",
+      "weight": 0.016949,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "基座底部有一层外挑的勒脚层 base_plinth，位于 base_wall 之下、贴近地面。",
+      "no": "基座底部没有形成外挑的勒脚层 base_plinth，base_wall 直接落到地面。",
+      "dimension": "部件与数量",
+      "weight": 0.016949,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "屋顶为四坡屋顶（hip roof）：四个坡面从四周向顶部收拢，四角有斜脊。",
+      "no": "没有形成四坡屋顶：屋顶为双坡（只有两个坡面与两个山墙）或平顶等其他形式。",
+      "dimension": "部件与数量",
+      "weight": 0.016949,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "钟亭为敞开式，柱间没有连续墙体，钟与梁架通透可见。",
+      "no": "钟亭没有形成敞开式特征，例如钟亭缺失，或柱间被墙体围合而不再通透。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "钟亭平面为方形。",
+      "no": "钟亭平面没有形成方形特征，例如呈明显长矩形、多边形或圆形，或钟亭缺失。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "砌体基座位于四根 pillar 之下并承托它们，柱脚直接落在基座顶面上。",
+      "no": "基座与 pillar 之间没有形成承托关系（例如 pillar 悬空、越过基座，或 pillar 未落在基座顶面上）。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "横梁沿四边首尾相接，围成闭合的环状。",
+      "no": "横梁未围成闭合的环状（例如只在一侧或两侧有梁，四边有缺口）。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "基座呈砌体外观，可见砌块与灰缝。",
+      "no": "基座没有形成砌体外观，例如表面平整无缝或像整块浇筑。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "base_wall 呈方石砌筑外观，即规则矩形石块按层错缝排列、石缝清晰。",
+      "no": "base_wall 未呈方石砌筑外观（例如不规则乱石堆砌或整体无石缝的体块）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "base_wall 的石块表面呈粗凿面（岩石劈裂般的凹凸面），并非平整光面。",
+      "no": "base_wall 的石块表面未呈粗凿面，看起来是平整或磨光的表面。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "每块石头的边缘向灰缝处颜色变深。",
+      "no": "至少一块石头的边缘向灰缝处颜色没有变深（边缘与石面同色或更浅），或柱身看不到石块边缘。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

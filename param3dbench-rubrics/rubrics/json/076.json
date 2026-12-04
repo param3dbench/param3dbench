@@ -1,0 +1,168 @@
+{
+  "case_id": "076",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为由编织棉绳串起的一对胡桃木响板。",
+      "no": "资产整体不能被识别为由编织棉绳串起的一对胡桃木响板。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中可辨认出两块板条。",
+      "no": "画面中可辨认出的板条数量不为两块（例如只有一块或多于两块）。",
+      "dimension": "部件与数量",
+      "weight": 0.060606,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "可见一根编织绳。",
+      "no": "没有可见的编织绳。",
+      "dimension": "部件与数量",
+      "weight": 0.042424,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "两块板条的可见形状和尺寸看起来完全相同。",
+      "no": "至少一块板条在可见形状或尺寸上与另一块明显不同，两块并不完全相同。",
+      "dimension": "形状与比例",
+      "weight": 0.016154,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "cord 呈八股菱形编织结构。",
+      "no": "cord 未呈八股菱形编织结构（例如为单股、双股或非菱形编织）。",
+      "dimension": "形状与比例",
+      "weight": 0.016154,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "两根 slats 均呈带倒角的挤出板条外形，长边和端部边缘有可见倒角。",
+      "no": "至少一根 slat 没有带倒角的挤出板条外形（例如边缘呈尖锐直角，或外形不是连续挤出板条）。",
+      "dimension": "形状与比例",
+      "weight": 0.016154,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "两块板条在一端由编织绳连接在一起。",
+      "no": "两块板条未在一端由编织绳连接（例如没有绳连接或连接位置不在端部）。",
+      "dimension": "布局与连接",
+      "weight": 0.017284,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "两根 slats 呈展开状态，彼此分开并形成可见开口。",
+      "no": "两根 slats 未呈展开状态，彼此合拢贴合或没有形成分开的开口。",
+      "dimension": "布局与连接",
+      "weight": 0.017284,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "cotton cord 从底板条下方隐藏的绳结处竖直向上，依次穿过底板条和顶板条的绳孔。",
+      "no": "cotton cord 未从下方绳结竖直向上穿过两个绳孔（例如在两板之间斜走、绕到板外，或只穿过一个孔）。",
+      "dimension": "布局与连接",
+      "weight": 0.017284,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "两块板条呈实心胡桃木外观。",
+      "no": "至少一块板条看起来不是实心胡桃木外观（例如呈空心、塑料或明显非木质观感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.022703,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "两块 slats 之间存在轻微的色调差异。",
+      "no": "两块 slats 之间没有色调差异（两块板条颜色几乎完全一致，看不出深浅或冷暖差别）。",
+      "dimension": "颜色与材质",
+      "weight": 0.022703,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "cord 呈编织纹理，表面可见股线交错与编织沟槽。",
+      "no": "cord 未呈编织纹理，表面为光滑、单股或无股线交错的形态。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "两块 slats 沿各自长度方向有顺直细密的径切木纹。",
+      "no": "两块 slats 没有沿长度方向的顺直细密木纹（例如木纹走向与板长方向不一致、呈杂乱或粗大纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

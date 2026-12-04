@@ -1,0 +1,168 @@
+{
+  "case_id": "026",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外观可识别该资产为 Four-Tier Rotating Round Bookshelf in Light Oak with Gunmetal Column。",
+      "no": "从整体外观不能识别该资产为 Four-Tier Rotating Round Bookshelf in Light Oak with Gunmetal Column。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "圆盘总数为 5 个。",
+      "no": "圆盘总数不为 5 个。",
+      "dimension": "部件与数量",
+      "weight": 0.027027,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "书塔底部带有转盘底座。",
+      "no": "书塔底部没有形成转盘底座。",
+      "dimension": "部件与数量",
+      "weight": 0.027027,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "base 下方的 pad 数量为 6 个。",
+      "no": "base 下方的 pad 数量不为 6 个（少于或多于 6 个），或没有 pad。",
+      "dimension": "部件与数量",
+      "weight": 0.027027,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "书塔整体外形为圆形。",
+      "no": "书塔整体外形不为圆形。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "每个 divider board 在靠外缘的一端收成圆角书挡端头。",
+      "no": "至少一个 divider board 的靠外缘端未收成圆角书挡端头（如直角、尖角或平切），或没有 divider board。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "圆盘围绕深色钢柱叠放。",
+      "no": "圆盘未围绕深色钢柱叠放。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "所有 divider board 均沿径向排列。",
+      "no": "至少一个 divider board 未沿径向排列（例如沿弦向或斜向），或没有 divider board。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "每个圆盘都呈浅橡木外观。",
+      "no": "至少一个圆盘不呈浅橡木外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.008571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "转盘底座呈灰色。",
+      "no": "转盘底座不呈灰色。",
+      "dimension": "颜色与材质",
+      "weight": 0.008571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "discs, boards 表面可见开放木孔，木面呈有细小孔隙的开放纹理外观。",
+      "no": "discs, boards 表面未可见开放木孔，木面呈封闭平滑或孔隙不可辨。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "center_column 的立柱表面呈半金属光泽并带柔和高光。",
+      "no": "center_column 的立柱表面未呈半金属光泽并带柔和高光（例如呈完全哑光或镜面高反光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

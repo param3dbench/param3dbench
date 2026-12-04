@@ -1,0 +1,168 @@
+{
+  "case_id": "156",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "该资产整体可识别为 Liquid filling machine（inline eight-head filler with buffer tank）。",
+      "no": "该资产整体不能识别为 Liquid filling machine（inline eight-head filler with buffer tank），例如看不出灌装头、输送线或缓冲罐等关键特征。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "存在一条液体灌装线。",
+      "no": "不存在一条液体灌装线（看不到由输送和灌装工位组成的可辨灌装线）。",
+      "dimension": "部件与数量",
+      "weight": 0.009259,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "C-channel 的数量为 2。",
+      "no": "C-channel 的数量不为 2（例如只有 1 段或多于 2 段），或没有 C-channel。",
+      "dimension": "部件与数量",
+      "weight": 0.009259,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "离心泵带有电机。",
+      "no": "离心泵未带电机。",
+      "dimension": "部件与数量",
+      "weight": 0.009259,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "liquid filling line 呈直线布置。",
+      "no": "liquid filling line 不是直线布置（例如输送路径有明显转折，或灌装工位与输送方向不呈直线排列）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "flat-top conveyor 的顶面为平整的平面。",
+      "no": "flat-top conveyor 的顶面不为平整的平面（例如呈明显弧形、倾斜或起伏），或没有形成 flat-top conveyor 的平整顶面。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "liquid filling line 位于底座框架之上。",
+      "no": "liquid filling line 未位于底座框架之上（例如脱离框架承托或整体位于框架一旁）。",
+      "dimension": "布局与连接",
+      "weight": 0.1,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "idler end cap 位于传送带左端。",
+      "no": "idler end cap 未位于传送带左端（例如在右端或中部），或没有 idler end cap。",
+      "dimension": "布局与连接",
+      "weight": 0.1,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "base frame 呈不锈钢外观。",
+      "no": "base frame 未呈不锈钢外观（例如呈明显非金属、木材或彩色涂漆外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "belt 呈蓝色。",
+      "no": "belt 不为蓝色（例如呈灰色、黑色、绿色等），或没有 belt。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "buffer tank 的外表面呈抛光金属外观。",
+      "no": "buffer tank 的外表面未呈抛光金属外观（例如呈明显拉丝、喷砂或涂漆外观）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "buffer tank 罐体带有环向焊缝（girth seams）。",
+      "no": "buffer tank 罐体未带有环向焊缝（看不到环向接缝或焊缝）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

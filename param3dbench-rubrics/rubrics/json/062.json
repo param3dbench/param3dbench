@@ -1,0 +1,168 @@
+{
+  "case_id": "062",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体呈现为一套雪崩救援装备，包含数字雪崩收发器、带棘轮绑带的折叠探杆和带线缆的探杆T型手柄。",
+      "no": "资产整体未能识别为包含数字雪崩收发器、带棘轮绑带的折叠探杆和带线缆T型手柄的雪崩救援套装（例如三者缺失、不成套或无法对应）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "场景中有3个独立对象。",
+      "no": "场景中独立对象的数量不为3个（少于3个或多于3个）。",
+      "dimension": "部件与数量",
+      "weight": 0.016,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "存在一台雪崩收发器。",
+      "no": "没有雪崩收发器。",
+      "dimension": "部件与数量",
+      "weight": 0.016,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "probe_section 的数量为 6。",
+      "no": "probe_section 的数量不为 6。",
+      "dimension": "部件与数量",
+      "weight": 0.016,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "beacon_housing 的外壳轮廓为圆角矩形。",
+      "no": "beacon_housing 的外壳轮廓不为圆角矩形（例如四角为直角、轮廓为椭圆形或不规则形）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "该手柄呈 T 形。",
+      "no": "该手柄未呈 T 形（例如为直杆、环形或其他非 T 形结构）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "三个对象彼此分离，未连成一体。",
+      "no": "三个对象并非彼此分离（至少两个对象连成一体或相互连接）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "收发器竖直站立。",
+      "no": "收发器未竖直站立（例如平放、明显倾斜、倒置，或没有出现收发器）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "管体呈亮橙色阳极氧化铝外观。",
+      "no": "管体没有呈亮橙色阳极氧化铝外观（例如颜色不是亮橙、表面不像金属铝，或没有管体形成该外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "beacon_housing 外壳呈黑色橡胶化塑料外观。",
+      "no": "beacon_housing 外壳不呈黑色橡胶化塑料外观（例如呈光滑硬塑料、金属或其它颜色材质外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "LCD 玻璃表面呈清漆般的高光外观，可见反光或亮泽层。",
+      "no": "LCD 玻璃表面不呈清漆般的高光外观，看起来为哑光或无亮泽层。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "probe 管上的深度刻度与数字、beacon 屏幕上的箭头和人形图标、以及握把凹槽的纹理比例均匀，未见拉伸变形。",
+      "no": "至少一处纹理出现明显拉伸或压缩变形：probe 管上的深度刻度或数字变形，或 beacon 屏幕符号变形，或握把凹槽间距不均匀。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "182",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体造型可识别为 Lever espresso machine（手动杠杆式浓缩咖啡机）。",
+      "no": "整体造型不可识别为 Lever espresso machine（看不出手动杠杆式浓缩咖啡机的整体形态）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "压机共有 2 根立柱（column）。",
+      "no": "压机立柱（column）数量不为 2（不是恰好两根）。",
+      "dimension": "部件与数量",
+      "weight": 0.012821,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "带有一个 brew cylinder。",
+      "no": "没有形成 brew cylinder。",
+      "dimension": "部件与数量",
+      "weight": 0.012821,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "base 下方带有起支撑作用的底脚。",
+      "no": "base 下方没有可辨识的底脚（底面直接着地，或底脚与 base 连成无分界的整体）。",
+      "dimension": "部件与数量",
+      "weight": 0.012821,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "底座俯视轮廓为矩形。",
+      "no": "底座俯视轮廓不为矩形（例如圆形、椭圆形或不规则形状）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "滴水格栅表面带有穿孔。",
+      "no": "滴水格栅表面没有穿孔（为无孔的连续表面），或没有滴水格栅。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "压机主体立于底座上。",
+      "no": "压机主体未立于底座上（例如悬空、与底座分离或没有底座承托）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "滴水格栅的舌部向后伸入两根立柱之间。",
+      "no": "滴水格栅的舌部未向后伸入两根立柱之间（例如止于立柱前方或偏向一侧），或没有滴水格栅。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "底座为黑色。",
+      "no": "底座不为黑色（例如白色、银色或木色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "每根立柱均为黑色。",
+      "no": "至少一根立柱不为黑色（例如呈银色或浅灰色），或没有立柱。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "底座表面呈哑光外观。",
+      "no": "底座表面未呈哑光外观（例如明显高光、镜面或亮面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "每个 cap 的表面呈抛光外观。",
+      "no": "至少一个 cap 的表面未呈抛光外观。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

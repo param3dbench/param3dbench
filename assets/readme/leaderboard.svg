@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="32" viewBox="0 0 140 32" role="img" aria-labelledby="title">
+  <title id="title">Leaderboard</title>
+  <rect x=".5" y=".5" width="139" height="31" rx="5.5" fill="#f1f6ff" stroke="#d3e2fc"/>
+  <g fill="none" stroke="#306bc9" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12h4v10m2 0V9h4v13m2 0v-7h4v7"/></g>
+  <text x="37" y="20.5" fill="#306bc9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">Leaderboard</text>
+</svg>

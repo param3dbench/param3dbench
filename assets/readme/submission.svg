@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="32" viewBox="0 0 152 32" role="img" aria-labelledby="title">
+  <title id="title">Submission Guide</title>
+  <rect x=".5" y=".5" width="151" height="31" rx="5.5" fill="#f1f6ff" stroke="#d3e2fc"/>
+  <g fill="none" stroke="#306bc9" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9h-9v14h12V12Zm0 0v3h3m-9 4h6m-6 3h5"/></g>
+  <text x="35" y="20.5" fill="#306bc9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">Submission Guide</text>
+</svg>

@@ -1,0 +1,168 @@
+{
+  "case_id": "106",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Mother-of-pearl magnetic button pair (asset_14_M_020, version 1.0.0)。",
+      "no": "资产整体不可识别为 Mother-of-pearl magnetic button pair (asset_14_M_020, version 1.0.0)。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中独立圆形件的数量为 2。",
+      "no": "画面中独立圆形件的数量不为 2（例如少于 2 或多于 2）。",
+      "dimension": "部件与数量",
+      "weight": 0.043478,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "存在一枚珍珠母按钮。",
+      "no": "不存在一枚珍珠母按钮。",
+      "dimension": "部件与数量",
+      "weight": 0.043478,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "button 上存在一个杯形表圈（cup bezel）。",
+      "no": "button 上没有形成杯形表圈（cup bezel）。",
+      "dimension": "部件与数量",
+      "weight": 0.043478,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "每个独立圆形件均呈圆形。",
+      "no": "至少一个独立圆形件未呈圆形（例如呈方形、椭圆形或不规则轮廓）。",
+      "dimension": "形状与比例",
+      "weight": 0.031818,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "mother-of-pearl 圆盘的正面呈轻微拱起（gently domed）的凸面。",
+      "no": "mother-of-pearl 圆盘的正面未呈轻微拱起，看起来平坦或明显内凹或过度外凸。",
+      "dimension": "形状与比例",
+      "weight": 0.031818,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "右侧的 magnetic base 比左侧的按钮更厚（沿各自轴向的厚度更大）。",
+      "no": "右侧的 magnetic base 没有比左侧的按钮更厚（两者厚度相近，或底座更薄）。",
+      "dimension": "形状与比例",
+      "weight": 0.031818,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "珍珠母按钮位于画面的左侧。",
+      "no": "珍珠母按钮未位于画面的左侧（例如位于右侧或居中）。",
+      "dimension": "布局与连接",
+      "weight": 0.031818,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "按钮以其边缘的平带竖直站立。",
+      "no": "按钮未以其边缘的平带竖直站立（例如平躺、侧倒或未接触桌面）。",
+      "dimension": "布局与连接",
+      "weight": 0.031818,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "按钮的正面呈珍珠母材质外观。",
+      "no": "按钮的正面未呈珍珠母材质外观（例如呈纯色金属、塑料或无明显珠母光泽的表面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.025455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "cup bezel 呈金色外观。",
+      "no": "cup bezel 未呈金色外观（例如呈银色或其他颜色），或没有可辨认的 cup bezel。",
+      "dimension": "颜色与材质",
+      "weight": 0.025455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "cup bezel 的表面为抛光光泽。",
+      "no": "cup bezel 的表面未形成抛光光泽（例如呈哑光或明显拉丝外观），或没有可辨认的 cup bezel。",
+      "dimension": "表面与细节",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "mother_of_pearl 面上有浅灰、冷蓝和暖粉的柔和云状色带。",
+      "no": "mother_of_pearl 面上没有浅灰、冷蓝和暖粉的柔和云状色带：颜色单一，或缺其中至少一类色调，或色带呈生硬色块而非柔和云状。",
+      "dimension": "表面与细节",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.025,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.025,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

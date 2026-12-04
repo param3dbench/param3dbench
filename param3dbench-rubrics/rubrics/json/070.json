@@ -1,0 +1,168 @@
+{
+  "case_id": "070",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为 Four-key spring finger exerciser：上方有四枚带弹簧的柱塞按键，中间为黑色 housing，下方为灰色软触 palm grip。",
+      "no": "整体无法识别为 Four-key spring finger exerciser（例如看不出四枚弹簧柱塞按键、黑色 housing 与灰色软触 palm grip 的组合特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "画面中存在一根 horizontal housing bar（外壳横条）。",
+      "no": "画面中没有形成一根水平外壳横条（例如缺少该横条，或该位置没有连续壳体）。",
+      "dimension": "部件与数量",
+      "weight": 0.039216,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "右臂下方有一个黑色橡胶外观的脚垫。",
+      "no": "右臂下方没有脚垫（右臂下端直接以壳体落地）。",
+      "dimension": "部件与数量",
+      "weight": 0.039216,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "存在一个 palm grip（掌托），是沿装置底部布置的一段握持件。",
+      "no": "不存在 palm grip（掌托）：装置底部没有形成独立的握持件。",
+      "dimension": "部件与数量",
+      "weight": 0.039216,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "hand trainer 的 housing 横条与两侧臂连成连续壳体，整体呈一体式结构。",
+      "no": "hand trainer 未呈一体式结构（例如 housing 横条与侧臂明显分离为独立零件，未连成连续壳体）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "右臂的外侧面在中段略微向内收，呈轻微收腰轮廓。",
+      "no": "右臂的外侧面未呈收腰轮廓：而是接近竖直平直，或向外凸出。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "housing bar 沿水平方向放置，左右两端横向延展。",
+      "no": "housing bar 未沿水平方向放置（例如明显倾斜或竖直安装）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "右臂向下延伸直至桌面高度，其下端与支撑面齐平。",
+      "no": "右臂未延伸至桌面：其下端明显悬空，高于支撑面，与其他落地部分不齐平。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "housing bar 呈黑色。",
+      "no": "housing bar 不呈黑色（例如呈灰色、白色或其他非黑色外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "rubber foot 呈橡胶外观（哑光、有细微颗粒质感）。",
+      "no": "rubber foot 未呈橡胶外观（例如看起来像光滑硬塑料或金属反光面），或根本没有形成 rubber foot。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "指垫表面呈卵石纹。",
+      "no": "指垫表面不呈卵石纹（表面光滑或没有颗粒状纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "black_plastic 部件表面呈哑光效果，没有清晰的镜面反射。",
+      "no": "black_plastic 部件表面未呈哑光效果（呈现强镜面高光或完全无光的粉状粗糙），或这些部件不存在。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

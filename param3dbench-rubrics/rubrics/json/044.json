@@ -1,0 +1,168 @@
+{
+  "case_id": "044",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外观可识别为带观察窗的不锈钢纱布罐（Stainless Steel Gauze Jar with Viewing Window）。",
+      "no": "整体外观不能识别为带观察窗的不锈钢纱布罐（例如更像普通储物罐、没有观察窗或没有纱布内容物）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "图中存在可辨认的罐体（canister）。",
+      "no": "图中没有可辨认的罐体（canister）。",
+      "dimension": "部件与数量",
+      "weight": 0.027778,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "图中存在可辨认的盖子（lid）。",
+      "no": "图中没有可辨认的盖子（lid）。",
+      "dimension": "部件与数量",
+      "weight": 0.027778,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "jar_body 底部有一圈成形的 foot bead（卷边脚圈）。",
+      "no": "jar_body 底部没有形成 foot bead（卷边脚圈），底边直接收成普通薄边或直角。",
+      "dimension": "部件与数量",
+      "weight": 0.027778,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "canister 的侧壁呈直筒圆柱形，上下直径基本一致且壁面竖直。",
+      "no": "canister 的侧壁不是直筒圆柱形（如明显收腰、外扩、锥形、方形或多边形），或没有形成可辨认的直筒圆柱罐体。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "纱布垫呈折叠状，可见层叠的折边或折叠层。",
+      "no": "纱布垫不呈折叠状（如呈松散棉团、卷状或不规则团块，没有折叠层），或看不到任何纱布垫。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "lid 以套合方式盖在罐体上，lid 的裙边从外侧罩住罐体上沿。",
+      "no": "lid 未以套合方式盖在罐体上（如悬空、明显向内嵌入、与罐体分离或平放），或没有可辨认的 lid。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "窗口贯穿侧壁板材切出。",
+      "no": "窗口未贯穿侧壁板材切出（例如仅为表面凹槽、贴片或未切透的标记）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "canister 外观呈不锈钢的银色金属质感，可见金属反射和拉丝感。",
+      "no": "canister 外观不呈不锈钢的银色金属质感（如呈塑料、陶瓷或明显非金属外观），或没有可辨认的罐体表面。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "jar_body 呈薄金属板材壳体的外观，壁薄且在口沿与底边处能看出板材的厚度与翻卷。",
+      "no": "jar_body 看不出薄板材壳体外观，呈厚壁实心或铸造成型的块状外壁。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "透过窗口可见的每个纱布垫都呈柔软质感。",
+      "no": "至少一个透过窗口可见的纱布垫未呈柔软质感（例如硬挺光滑），或没有可见纱布垫。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "透过窗口可见的 gauze pads 呈不规则、较稀疏的开放编织纹理，线间有可见空隙。",
+      "no": "透过窗口可见的 gauze pads 未呈不规则稀疏开放编织纹理（例如织纹规则紧密或线间无可见空隙）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

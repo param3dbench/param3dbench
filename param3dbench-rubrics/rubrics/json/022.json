@@ -1,0 +1,168 @@
+{
+  "case_id": "022",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Crawler excavator（asset_crawler_excavator_1030_338, version 1.0.0）。",
+      "no": "资产整体不能识别为 Crawler excavator（asset_crawler_excavator_1030_338, version 1.0.0）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "图中存在一台履带式液压挖掘机。",
+      "no": "图中不存在一台履带式液压挖掘机。",
+      "dimension": "部件与数量",
+      "weight": 0.014493,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "每侧 bottom roller（支重轮）的数量为 7 个。",
+      "no": "至少一侧 bottom roller（支重轮）的数量不为 7 个（多于或少于 7 个），或没有形成可计数的 bottom roller。",
+      "dimension": "部件与数量",
+      "weight": 0.014493,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "驾驶室可见骨架及立柱、栏杆、下部壁板、地板槽、侧控制台、操纵杆、行走操纵杆和侧后视镜等部件。",
+      "no": "驾驶室缺少上述部件中的至少一个（例如没有侧后视镜、没有操纵杆或没有下部壁板）。",
+      "dimension": "部件与数量",
+      "weight": 0.014493,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "每块 steel shoe 呈三筋式（板面有三条纵向防滑筋）。",
+      "no": "至少一块 steel shoe 不为三筋式（例如只有一条、两条或多条防滑筋）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "drive sprocket 的外缘为齿状。",
+      "no": "drive sprocket 的外缘不为齿状（例如呈光滑圆轮），或看不到 drive sprocket。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "boom 处于抬起状态。",
+      "no": "boom 未处于抬起状态。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "arm 近乎垂直下垂。",
+      "no": "arm 未近乎垂直下垂。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "挖掘机具有可见的液压缸与液压管路，呈液压驱动外观。",
+      "no": "挖掘机没有可见的液压缸或液压管路，未呈液压驱动外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "每块 steel shoe 呈钢材外观（金属质感的深灰色，可有锈迹和磨损）。",
+      "no": "至少一块 steel shoe 不呈钢材外观（例如呈橡胶、塑料或非金属涂装外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "tracks、rollers、idlers、sprockets 与 frames 的下部能同时看到锈迹和结块泥土。",
+      "no": "tracks、rollers、idlers、sprockets 与 frames 的下部不能同时看到锈迹和结块泥土（无锈迹、无结块泥土，或只有其中一种）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "bucket、teeth、links 表面有厚重锈迹和污垢。",
+      "no": "bucket、teeth、links 表面没有厚重锈迹和污垢（锈迹、污垢轻微或不可见），或这些部件没有形成该特征。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

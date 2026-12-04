@@ -1,0 +1,168 @@
+{
+  "case_id": "056",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "该资产整体可识别为 T-handle hay hook with oak handle, riveted steel ferrules and forged J hook。",
+      "no": "该资产整体没有形成 T-handle hay hook with oak handle, riveted steel ferrules and forged J hook 的识别特征，无法辨认为该工具。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "hand hook 上有一根 handle（握柄）。",
+      "no": "hand hook 上没有形成 handle 这一特征（缺少握柄）。",
+      "dimension": "部件与数量",
+      "weight": 0.037037,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "手柄下方连有一根 flat steel bar，形成向下的钩身。",
+      "no": "手柄下方没有形成 flat steel bar（缺少向下的钢条钩身）。",
+      "dimension": "部件与数量",
+      "weight": 0.037037,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "flat steel bar 向上延伸形成一个 point arm（尖臂）。",
+      "no": "flat steel bar 没有向上形成 point arm（尖臂）。",
+      "dimension": "部件与数量",
+      "weight": 0.037037,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "hand hook 整体呈 T 形，横向手柄与中央下垂的 hook 构成 T 字轮廓。",
+      "no": "hand hook 整体未呈 T 形，横向部件与下垂 hook 没有构成 T 字轮廓。",
+      "dimension": "形状与比例",
+      "weight": 0.009375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "seat 呈车削下凹的形状。",
+      "no": "seat 未呈车削下凹的形状（例如与手柄表面齐平或外凸），或没有 seat。",
+      "dimension": "形状与比例",
+      "weight": 0.009375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "handle 呈水平方向。",
+      "no": "handle 未呈水平方向（例如纵向或明显倾斜安装）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "hook 呈锻造钢外观，表面可见锻打锤痕和暗灰金属质感，而非光滑机加工表面。",
+      "no": "hook 未呈锻造钢外观，表面没有可辨的锻打锤痕或暗灰金属质感。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "handle 呈橡木外观，可见暖黄橙色木材和纵向木纹。",
+      "no": "handle 未呈橡木外观（例如看起来像金属、塑料或没有木质纹理的其他材质）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "hook 看起来像钢，呈暗灰金属色并带金属反射。",
+      "no": "hook 看起来不像钢，未呈暗灰金属色或没有金属反射。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "handle 端面显露端面木纹。",
+      "no": "handle 端面未显露端面木纹（例如端面为均匀纯色、看不出年轮或端纹），或没有 handle。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "handle 的 oak wood 部分木纹呈顺直纵向，沿 handle 长度方向延伸。",
+      "no": "handle 的 oak wood 部分木纹未呈顺直纵向（例如横向、旋涡状、交错或方向杂乱）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

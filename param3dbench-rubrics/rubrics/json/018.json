@@ -1,0 +1,168 @@
+{
+  "case_id": "018",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看，该资产是一件镀锌钢人群隔离栏（带桥式支脚的互锁式人流控制护栏）。",
+      "no": "整体看，该资产不是镀锌钢人群隔离栏（例如是其他类型的围栏、栏杆或支架），看不出带桥式支脚的互锁式人流控制护栏特征。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "资产中存在一块由立柱、上横杆与竖向栅条构成的屏障板。",
+      "no": "资产中没有形成屏障板（例如只有支脚或只有零散管件，看不到立柱、上横杆与栅条构成的板状挡护结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.028169,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "frame_tube 由一根连续管件构成。",
+      "no": "frame_tube 不为一根连续管件（例如由多段分开的管拼成，或存在多根独立框架管）。",
+      "dimension": "部件与数量",
+      "weight": 0.028169,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "每个 bridge foot 都有两条腿，从顶部平段分别向两侧下方伸出并落到地面。",
+      "no": "每个 bridge foot 的腿不为两条（例如只有一条腿、有三条及以上腿，或一侧缺少落地腿）。",
+      "dimension": "部件与数量",
+      "weight": 0.028169,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "构成屏障板的管材截面为圆形。",
+      "no": "构成屏障板的管材截面不是圆形（例如为方形或矩形管）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "frame_tube 弯成两根立柱与一根上横杆的整体框架。",
+      "no": "frame_tube 未弯成两根立柱与一根上横杆的整体框架（例如缺少上横杆或只有单侧立柱）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "屏障板各构件之间的交接处呈焊接连接外观（管端贴合到所连接的管面上，没有螺栓或卡箍等紧固件）。",
+      "no": "屏障板至少一处交接不是焊接连接外观（例如用螺栓、卡箍、绑带或插接件固定，或构件之间明显留缝未连接）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "每根填充杆均沿竖直方向布置。",
+      "no": "至少一根填充杆未沿竖直方向布置（例如倾斜或水平），或没有填充杆。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "屏障板呈钢质圆管焊接而成的金属外观（浅灰色镀锌钢质感）。",
+      "no": "屏障板不呈钢质圆管焊接而成的金属外观（例如呈塑料、木质或非金属涂装外观，或不是圆管构件）。",
+      "dimension": "颜色与材质",
+      "weight": 0.010909,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "腿末端套着的橡胶靴呈黑色。",
+      "no": "橡胶靴不为黑色（例如呈灰色或与钢管相同的浅灰色），或屏障上没有橡胶靴。",
+      "dimension": "颜色与材质",
+      "weight": 0.010909,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "钢件表面呈哑光，没有清晰锐利的镜面高光或环境倒影。",
+      "no": "钢件表面呈高光镜面反射（能映出清晰环境影像与锐利高光条），不为哑光。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "galvanized_steel 钢件表面能看到大块深浅斑驳的区域，浅灰与较深的灰色区块成片过渡。",
+      "no": "galvanized_steel 钢件表面没有大块深浅斑驳的区域，整体呈均匀一致的灰色。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "149",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 3,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体外观可识别为 Sicilian cannolo，内有 ricotta 填充、小巧克力豆和切碎的开心果，表面撒有糖粉，并放在白色 coupe 盘上。",
+      "no": "资产整体外观不能识别为 Sicilian cannolo（配有 ricotta、小巧克力豆、开心果、糖粉和白色 coupe 盘）这一甜品组合。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中只有一个大号 cannolo。",
+      "no": "画面中不是只有一个大号 cannolo（没有大号 cannolo，或出现两个及以上）。",
+      "dimension": "部件与数量",
+      "weight": 0.037736,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "plate 底部存在圈足（foot ring）。",
+      "no": "plate 底部没有形成圈足。",
+      "dimension": "部件与数量",
+      "weight": 0.037736,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "cannolo 呈现大号尺寸，在盘中占据显著比例。",
+      "no": "cannolo 未呈现大号尺寸，在盘中显得细小或像迷你款。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "盘子呈圆形。",
+      "no": "盘子不呈圆形（例如方形、明显椭圆形或不规则形状），或没有盘子。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "cannolo 以横放姿态置于 coupe 盘上。",
+      "no": "cannolo 没有以横放姿态置于 coupe 盘上（例如未放在盘上、竖放或悬空）。",
+      "dimension": "布局与连接",
+      "weight": 0.018919,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "左开口朝向前方，右开口朝向上方。",
+      "no": "左开口未朝向前方，或右开口未朝向上方（例如左右开口方向互换或都朝向侧面）。",
+      "dimension": "布局与连接",
+      "weight": 0.018919,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "圈足位于 plate 底部，从正常摆放视角被遮挡而不可见。",
+      "no": "圈足未隐藏于 plate 底部（例如从正常视角可见，或 plate 底部没有形成圈足）。",
+      "dimension": "布局与连接",
+      "weight": 0.018919,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "外壳看起来像油炸面皮。",
+      "no": "外壳看起来不像油炸面皮（例如光滑生面团、塑料或金属外观），或没有外壳。",
+      "dimension": "颜色与材质",
+      "weight": 0.020488,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "glazed plate 呈米白炻器釉面外观。",
+      "no": "glazed plate 不呈米白炻器釉面外观（例如呈鲜艳彩色、明显陶土无釉外观或其他材质外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.020488,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "foot ring 呈无釉外观。",
+      "no": "foot ring 不呈无釉外观（呈施釉外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.020488,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "fried pastry shell 的表面布满凸起的圆形泡点。",
+      "no": "fried pastry shell 的表面未布满凸起的圆形泡点，例如只有少量稀疏凸点或表面基本平整。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "fried pastry shell 表面有细小的深色凹坑。",
+      "no": "fried pastry shell 表面没有细小的深色凹坑。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.021818,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.021818,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

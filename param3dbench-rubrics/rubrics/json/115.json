@@ -1,0 +1,168 @@
+{
+  "case_id": "115",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Fluted Steel Pudding Mould 这一带竖棱的钢制布丁模具。",
+      "no": "资产整体不能被识别为 Fluted Steel Pudding Mould 这一带竖棱的钢制布丁模具（外形、开口或竖棱结构明显不符）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "mould 整体为单件成型，没有可分离的多个部件。",
+      "no": "mould 整体不为单件成型（存在可分离的多个部件或明显分件接缝）。",
+      "dimension": "部件与数量",
+      "weight": 0.058824,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "mould 底部有一个平圆底座。",
+      "no": "mould 底部没有形成平圆底座。",
+      "dimension": "部件与数量",
+      "weight": 0.058824,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "mould 外形为开口截锥（顶部开口、上宽下窄）。",
+      "no": "mould 外形不为开口截锥（如直筒、倒锥或顶部封闭）。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "flute 外侧呈圆凸瓣，凸瓣之间由窄而尖的凹谷分隔。",
+      "no": "flute 外侧未呈圆凸瓣与窄而尖凹谷的分隔（如凸瓣平坦、凹谷宽圆或没有尖谷）。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "内壁按板厚随外壁成形（内壁形状跟随外壁，内外壁间距约为板厚）。",
+      "no": "内壁未按板厚随外壁成形（例如内壁形状与外壁不一致，或壁厚明显不均、呈单面片）。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "base 经圆角 foot 向上连续过渡为 conical wall。",
+      "no": "base 未经圆角 foot 向上连续过渡为 conical wall（例如 base 与 conical wall 之间为直角折角，或 foot 不呈圆角过渡）。",
+      "dimension": "布局与连接",
+      "weight": 0.066667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "每个 flute 均沿竖向排列。",
+      "no": "至少一个 flute 未沿竖向排列（如横向或斜向）。",
+      "dimension": "布局与连接",
+      "weight": 0.066667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "mould 看起来由单张钢板压制而成，并呈钢质金属外观。",
+      "no": "mould 不是由单张钢板压制而成，或未呈钢质金属外观（如像塑料或陶瓷，或有多块拼接感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.042,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "mould 整体呈深灰色。",
+      "no": "mould 整体不为深灰色（例如偏浅灰、银白或明显其它色调）。",
+      "dimension": "颜色与材质",
+      "weight": 0.042,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "mould 的碳钢表面呈缎面并带轻度拉丝质感。",
+      "no": "mould 的碳钢表面未呈缎面并带轻度拉丝的质感（例如过亮镜面、完全哑光或没有拉丝感）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "flute valleys（凹槽谷部）表面看起来比相邻凸起区域更粗糙。",
+      "no": "flute valleys（凹槽谷部）表面未显得比相邻凸起区域更粗糙（与相邻区域粗糙度相近或更光滑）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

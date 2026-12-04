@@ -1,0 +1,168 @@
+{
+  "case_id": "186",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Wah expression pedal。",
+      "no": "资产整体不能被识别为 Wah expression pedal（看起来不像落地式摇杆表情踏板或哇音踏板）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "存在一个 floor-standing rocker pedal（落地放置、可绕铰轴摇摆的踏板）。",
+      "no": "没有 floor-standing rocker pedal（未形成可落地放置并绕铰轴摇摆的踏板）。",
+      "dimension": "部件与数量",
+      "weight": 0.027778,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "存在一个 housing。",
+      "no": "没有 housing（没有形成承载踏板与控件的外壳）。",
+      "dimension": "部件与数量",
+      "weight": 0.027778,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "橡胶脚垫数量为 4 个。",
+      "no": "橡胶脚垫数量不为 4 个（少于四个、多于四个或没有橡胶脚垫）。",
+      "dimension": "部件与数量",
+      "weight": 0.027778,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "housing 呈长条形。",
+      "no": "housing 未呈长条形（没有形成沿前后方向明显长于宽度的 housing，或没有 housing）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "jack plate 的正面轮廓为矩形。",
+      "no": "jack plate 的正面轮廓不为矩形（例如圆形、梯形或不规则形状）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "housing 承托 treadle：踏板由外壳上方支撑并保持连接。",
+      "no": "housing 未承托 treadle：踏板没有由外壳支撑，或二者未形成承托连接。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "stomp footswitch 位于控制面板的前左区域。",
+      "no": "stomp footswitch 未位于控制面板的前左区域（例如位于前右、后左或中部），或没有 stomp footswitch。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "housing 为黑色。",
+      "no": "housing 不为黑色（例如呈银色、灰色或其他颜色，或没有 housing）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "每个 rubber foot 均呈橡胶外观。",
+      "no": "至少一个 rubber foot 未呈橡胶外观（例如看起来像硬塑料或金属），或没有 rubber foot。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "range knob 的侧面表面有滚花纹（可见细密竖向或斜向纹路）。",
+      "no": "range knob 的侧面表面没有滚花纹（表面光滑或为其他非滚花纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "treadle frame、lugs 和 knob cap 的表面呈拉丝质感（可见方向性的平行细纹）。",
+      "no": "treadle frame、lugs、knob cap 的表面不呈拉丝质感（例如呈均匀哑光、镜面无纹或杂乱颗粒），或这些部件不可见。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

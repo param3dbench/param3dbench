@@ -1,0 +1,168 @@
+{
+  "case_id": "060",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体资产可被识别为带蓝色铝质框架、伸缩腿和开槽脚踏板的钓台座箱（match-fishing seat box）。",
+      "no": "整体资产无法被识别为带蓝色铝质框架、伸缩腿和开槽脚踏板的钓台座箱（主要构成不符或呈现为其他器材）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中存在一个完整的钓台（座位、箱体托盘与四条支腿齐全，构成可使用的整机）。",
+      "no": "画面中没有形成完整的钓台（仅有零散部件或主要构成缺失，未构成整机）。",
+      "dimension": "部件与数量",
+      "weight": 0.014925,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "框架由前梁、后梁和两根侧梁组成。",
+      "no": "框架不是由前梁、后梁和两根侧梁组成（例如缺少前梁、后梁或侧梁，或由其他构件构成）。",
+      "dimension": "部件与数量",
+      "weight": 0.014925,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "伸缩腿（leg）共有 4 条。",
+      "no": "伸缩腿（leg）不为 4 条（多于或少于 4 条）。",
+      "dimension": "部件与数量",
+      "weight": 0.014925,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "每个 tray 呈顶部敞开的中空容器形状（能看到敞开的口沿与内腔）。",
+      "no": "至少一个 tray 未呈顶部敞开的中空形状（呈封闭实心盒体，看不到敞口与内腔）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "框架呈矩形。",
+      "no": "框架不呈矩形（例如呈圆形、梯形或非闭合的异形轮廓）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "托盘堆坐落在框架上。",
+      "no": "托盘堆没有坐落在框架上（例如与框架分离、悬空或被其他部件隔开）。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "seat shell 位于软垫座面正下方并承托软垫，二者上下贴合接触。",
+      "no": "seat shell 未承托软垫座面（软垫与座壳分离、悬空或错位），或二者中有一方缺件。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "每个 tray 均为黑色。",
+      "no": "至少一个 tray 不为黑色。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "legs、inner legs、footplate、rails 和 struts 的颜色为深石墨色。",
+      "no": "legs、inner legs、footplate、rails、struts 中至少一个的颜色不为深石墨色，例如偏亮银、偏蓝或纯黑无石墨调。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "leg 的 outer tube 表面呈黑色缎面金属质感，符合黑色阳极氧化外观。",
+      "no": "leg 的 outer tube 表面不呈黑色阳极氧化金属外观（例如呈普通亮面塑料或喷漆质感）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "frame 和八个 clamps 的表面呈金属质感。",
+      "no": "frame 或八个 clamps 中至少一个的表面不呈金属质感（例如像塑料、橡胶或哑光漆面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

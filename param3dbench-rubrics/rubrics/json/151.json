@@ -1,0 +1,168 @@
+{
+  "case_id": "151",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Chinese shadow puppet theatre stage with a backlit paper screen, pagoda eave and hinged side wings。",
+      "no": "资产整体不可识别为 Chinese shadow puppet theatre stage with a backlit paper screen, pagoda eave and hinged side wings。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "post 数量为 2。",
+      "no": "post 数量不为 2（例如只有 1 根或多于 2 根）。",
+      "dimension": "部件与数量",
+      "weight": 0.019048,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "顶部带有 crest。",
+      "no": "顶部没有 crest。",
+      "dimension": "部件与数量",
+      "weight": 0.019048,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "带有 cabinet base（柜体底座）。",
+      "no": "没有形成 cabinet base（柜体底座）。",
+      "dimension": "部件与数量",
+      "weight": 0.019048,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "每根 post 的截面均为方形。",
+      "no": "至少一根 post 的截面不为方形（例如圆形、非方形矩形或异形），或没有形成可辨认的方形立柱截面。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "中央面板呈凸起式。",
+      "no": "中央面板未呈凸起式（与周围框架齐平或凹入，或没有中央面板）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "剧院为独立落地式。",
+      "no": "剧院不为独立落地式（例如需要依附墙面、悬挂安装或没有落地支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "sledge feet 承托 post。",
+      "no": "sledge feet 未承托 post（例如 post 没有落在 sledge feet 上）。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "posts 呈胡桃木外观。",
+      "no": "posts 未呈胡桃木外观（例如呈金属、纯黑、浅色涂装或无木纹的均质外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "wood parts 呈带红调的深棕色。",
+      "no": "wood parts 未呈带红调的深棕色（例如偏浅、偏灰或偏黄，且看不出红调）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "中央面板为素面无装饰。",
+      "no": "中央面板未形成素面无装饰的特征（表面带有雕花、纹样或镶嵌等装饰，或没有中央面板）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "screen 上带有皮影戏场景图案。",
+      "no": "screen 上没有皮影戏场景图案（例如空白，或只有抽象纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.032432,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.032432,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 49,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.032432,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

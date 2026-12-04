@@ -1,0 +1,168 @@
+{
+  "case_id": "177",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Dual lens webcam bar（双镜头网络摄像头条）。",
+      "no": "资产整体不可识别为 Dual lens webcam bar（例如整体形态不是带双镜头的网络摄像头条）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "图中存在 camera bar（长条状相机主体）。",
+      "no": "图中没有 camera bar（长条状相机主体）。",
+      "dimension": "部件与数量",
+      "weight": 0.020408,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "铰链的铰节（knuckle）数量为 3 个。",
+      "no": "铰链的铰节（knuckle）数量不为 3 个（例如 2 个、4 个，或没有形成可辨铰节）。",
+      "dimension": "部件与数量",
+      "weight": 0.020408,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "存在 upright arm（立柱臂）部件。",
+      "no": "没有形成 upright arm（立柱臂）这一部件。",
+      "dimension": "部件与数量",
+      "weight": 0.020408,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "相机条整体较长，长度明显大于其高度和厚度。",
+      "no": "相机条整体未呈现较长比例（长度不明显大于其高度和厚度），或没有相机条。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "USB 线缆在桌面上呈盘绕（卷成圈）的形态。",
+      "no": "USB 线缆未呈盘绕形态（例如自然垂落或随意散开），或不存在 USB 线缆。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "相机条坐落在铰接支架上，由带铰链的支架承托。",
+      "no": "相机条未坐落在铰接支架上（例如直接置于桌面、由非铰接结构承托，或没有相机条/铰接支架）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "安装块（mount block）位于中央铰节（centre knuckle）上方。",
+      "no": "安装块（mount block）未位于中央铰节上方（或没有形成该位置关系）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "camera bar 的外壳呈深枪色金属外观，类似阳极氧化铝。",
+      "no": "camera bar 的外壳未呈深枪色金属外观，类似阳极氧化铝。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "camera bar 的外壳呈深枪色。",
+      "no": "camera bar 的外壳未呈深枪色。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "相机条正面的玻璃面板表面有光泽，可见明显高光反射。",
+      "no": "相机条正面的玻璃面板表面没有光泽（呈哑光、无明显反射），或没有玻璃面板。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "中央带表面呈哑光、不反光的外观。",
+      "no": "中央带表面未呈哑光外观（可见明显镜面反光或高光），或没有可辨认的中央带。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

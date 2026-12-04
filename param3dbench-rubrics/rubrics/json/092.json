@@ -1,0 +1,168 @@
+{
+  "case_id": "092",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看起来是一辆深灰色穿孔塑料、带两个可折叠黑色提手、置于四脚轮底座上的超市购物篮。",
+      "no": "整体不能被识别为深灰色穿孔塑料、带两个可折叠黑色提手并置于四脚轮底座上的超市购物篮，例如主体不是购物篮或没有四脚轮底座。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "图中可见四个 swivel castor 支撑 dolly。",
+      "no": "swivel castor 不为四个，例如多于四个、少于四个或完全缺失。",
+      "dimension": "部件与数量",
+      "weight": 0.019608,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "basket_body 呈单一注塑件外观：四壁、角柱与底连成一体，表面上没有分件接缝或拼合痕迹。",
+      "no": "basket_body 未形成单一注塑件：可见分件接缝、壁板与角部或底部分离拼合，或篮体由多块件组合而成。",
+      "dimension": "部件与数量",
+      "weight": 0.019608,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "caster frame 的数量为 4 个。",
+      "no": "caster frame 的数量不为 4 个（少于或多于四个），或没有 caster frame。",
+      "dimension": "部件与数量",
+      "weight": 0.019608,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "basket 的四壁从篮口向底部向内收窄，形成锥形。",
+      "no": "basket 未呈锥形收窄，四壁基本竖直或底部比篮口更宽。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "每个 handle 都呈 U 形，两侧立腿在顶部由横杆相连。",
+      "no": "至少一个 handle 不呈 U 形（例如为直杆、整环或两腿未在顶部相连），或没有 handle。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "basket 的底部坐在 dolly tray 内，由托盘承托。",
+      "no": "basket 未立在 dolly tray 中，例如直接落地、悬空或没有托盘承托。",
+      "dimension": "布局与连接",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "各 handle 的腿通过圆环挂在对应的 pivot pin 上，且圆环位于 rim 外侧。",
+      "no": "至少一个 handle 未通过圆环挂在 pivot pin 上，或挂环未位于 rim 外侧。",
+      "dimension": "布局与连接",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "basket 表面呈塑料外观，具有均匀的模压质感。",
+      "no": "basket 表面不呈塑料外观，例如呈现金属、木材或编织材料外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "各 caster frame 均呈亮银色镀铬金属外观。",
+      "no": "至少一个 caster frame 未呈亮银色镀铬金属外观（例如呈深灰或黑色塑料或暗金属外观），或没有 caster frame。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "basket 表面呈缎面光泽：有柔和、较宽的高光过渡，既非镜面也非全哑光。",
+      "no": "basket 表面不呈缎面光泽：或为强镜面高光，或为完全无高光的全哑光。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "每个 grip 的两端均有光滑环带（端部区域无横向沟槽）。",
+      "no": "至少一个 grip 的端部没有光滑环带（例如横向沟槽延伸到端部或端部也布满沟槽），或没有 grip。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

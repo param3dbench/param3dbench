@@ -1,0 +1,168 @@
+{
+  "case_id": "148",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Gold Lorgnette with Mother-of-Pearl Handle（金色长柄眼镜，带珍珠母贝手柄）。",
+      "no": "资产整体不能被识别为 Gold Lorgnette with Mother-of-Pearl Handle（例如看起来是普通眼镜或其他物件）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "lens 数量为 2。",
+      "no": "lens 数量不为 2（少于两个或多于两个）。",
+      "dimension": "部件与数量",
+      "weight": 0.032787,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "带有细金丝镜圈。",
+      "no": "没有形成细金丝镜圈（例如无框镜片，或镜片周围没有金色细圈）。",
+      "dimension": "部件与数量",
+      "weight": 0.032787,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "存在一个 paddle（桨状部），即手柄上明显加宽的桨状段。",
+      "no": "没有形成 paddle（桨状部），即手柄上没有明显加宽的桨状段。",
+      "dimension": "部件与数量",
+      "weight": 0.032787,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "每个 lens 均为圆形。",
+      "no": "至少一个 lens 不为圆形（例如方形、明显椭圆或异形）。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "镜圈纤细。",
+      "no": "镜圈不纤细（例如明显粗厚、呈宽边框）。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "lorgnette 平放。",
+      "no": "lorgnette 未平放（如竖立、倾斜或悬空）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "两 lens 并排排列。",
+      "no": "两 lens 未并排排列（例如前后叠放或上下错开排列）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "每个 lens 均呈透明外观。",
+      "no": "至少一个 lens 不呈透明外观（如不透明、深色或明显磨砂）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "镜圈（rims）呈金色外观。",
+      "no": "镜圈（rims）未呈金色外观（看起来不是金色金属外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "lens 表面呈抛光效果，高光集中、反射清晰，没有磨砂或雾面感。",
+      "no": "lens 表面未呈抛光效果（如呈磨砂、雾面或粗糙散射，高光弥散成一片），或根本没有镜片。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "handle 上的錾刻纹样、末端棕叶纹与 pearl 上的珍珠母带纹连续延伸，没有在 UV 接缝处出现可见错位或断裂。",
+      "no": "handle 上的錾刻纹样、末端棕叶纹或 pearl 上的珍珠母带纹在接缝处出现可见错位、断裂或图案不连续，或没有形成这些连续纹理。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "111",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外观可识别为一台安装在可倾角钢制台架上的机械式 split-flap 翻页瓦片展示模块。",
+      "no": "整体外观不能识别为安装在可倾角钢制台架上的机械式 split-flap 翻页瓦片展示模块（例如看起来是普通箱体、平面屏幕或其他装置）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "存在一块横向展示面板。",
+      "no": "没有形成横向展示面板。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "支架数量为两个。",
+      "no": "支架数量不为两个（例如没有支架、只有一个支架或三个以上支架）。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "整个资产共有四个 foot 脚垫，分布在底板下方。",
+      "no": "foot 脚垫的数量不为四个（多于四个或少于四个），或整个资产上没有任何 foot。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "展示面板的宽度大于高度，呈横向比例。",
+      "no": "展示面板不为横向比例（高度大于或等于宽度），或没有展示面板。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "每个支架呈梯形轮廓（上窄下宽）。",
+      "no": "至少一个支架不呈梯形轮廓（例如呈矩形或三角形），或没有支架。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "展示面板被夹持在左右两块支架之间。",
+      "no": "展示面板未被夹持在两块支架之间（例如仅单侧支撑、悬空或没有支架夹持）。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "每一排 flap 都悬挂在贯穿该排的 flap axle 上。",
+      "no": "不是每一排 flap 都悬挂在 flap axle 上（至少一排未悬挂在该轴上），或没有 flap axle。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "支架呈钢材外观。",
+      "no": "支架不呈钢材外观（例如呈塑料、木纹或明显非金属外观），或没有支架。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "frame、back plate、rails、axles、drive plate、tilt arm、brackets、bracket feet 和 base 均呈枪金属钢外观。",
+      "no": "至少一个上述部件不呈枪金属钢外观（例如呈亮银色抛光金属、黑色塑料或涂漆外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "上述部件的颜色、粗糙度和法线贴图带方向性拉丝纹理。",
+      "no": "至少一个上述部件的表面没有方向性拉丝纹理（呈均匀光滑、橙皮或无序颗粒外观）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "与 gunmetal_steel 的框架、支架和底板相比，底盘、导轨和轴的颜色明显更深、更暗。",
+      "no": "至少有一处底盘、导轨或轴的颜色与 gunmetal_steel 框架、支架的亮度相当，甚至更亮。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

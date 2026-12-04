@@ -1,0 +1,168 @@
+{
+  "case_id": "171",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整机可识别为一台转台式木工加工中心：方形白色机架上有一个中央回转工作台，四工位环绕布置，并配有锯切头、钻削头与中央除尘罩和波纹除尘软管。",
+      "no": "整机不能识别为转台式木工加工中心：缺少四工位回转工作台，或缺少锯切、钻削、除尘这几类单元中的关键部分，整体看起来是别的设备。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "台面下方带有箱式底架（由方管构成的封闭箱形框架承托整个工作台面）。",
+      "no": "台面下方没有形成箱式底架，即工作台面未被方管箱形框架承托（如仅由单根立柱或板式侧板支撑）。",
+      "dimension": "部件与数量",
+      "weight": 0.008772,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "机器底部支腿数量为 8 条。",
+      "no": "机器底部支腿数量不为 8 条（多于或少于 8 条）。",
+      "dimension": "部件与数量",
+      "weight": 0.008772,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "deck 上存在一个钢制圆环结构。",
+      "no": "deck 上没有形成钢制圆环结构。",
+      "dimension": "部件与数量",
+      "weight": 0.008772,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "机器外形的水平轮廓为方形，长宽方向尺寸相当、四边围成方框状。",
+      "no": "机器外形的水平轮廓不为方形（例如明显呈长方形、圆形或不规则多边形）。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "fan motor 的外壳带有散热鳍片。",
+      "no": "fan motor 的外壳不带散热鳍片（为光滑圆柱或封闭罩壳）。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "index drive（分度驱动）位于整台机器的中央。",
+      "no": "index drive（分度驱动）未位于整台机器的中央（例如明显偏向台面一侧，或没有该驱动）。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "各工件块均被气动夹钳向下压紧。",
+      "no": "至少一个工件块未被气动夹钳向下压紧（例如夹钳未压住工件块），或缺少夹钳/工件块。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "机器主体（机架、龙门、钻削立柱、除尘罩、分离器等）呈白色。",
+      "no": "机器主体不为白色，即机架与主要结构件呈其它颜色（如灰、黑、蓝等）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "index drive（分度驱动）呈灰色外观。",
+      "no": "index drive（分度驱动）未呈灰色外观（例如呈黑色、白色、橙色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "dust hose 表面呈波纹状。",
+      "no": "dust hose 表面未呈波纹状（如为光滑表面，或没有 dust hose）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "frame、hood、gantry、drill column and head、separator 这些部件表面有轻微地面污渍。",
+      "no": "这些部件中至少一个表面没有轻微地面污渍（例如干净无污渍），或其中有关键部件缺失而未形成该污渍外观。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

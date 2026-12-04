@@ -1,0 +1,168 @@
+{
+  "case_id": "112",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可被识别为 Lined green 2-4-2 tank steam locomotive model on a walnut display track（asset_07_MAX_005, version 1.0.0）。",
+      "no": "整体不能被识别为 Lined green 2-4-2 tank steam locomotive model on a walnut display track（asset_07_MAX_005, version 1.0.0）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "机车车体自身带有水柜或燃料仓结构，呈 tank locomotive 形式。",
+      "no": "机车没有呈 tank locomotive 形式（车体自身未见水柜或燃料仓结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.012987,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "烟箱上方有烟囱。",
+      "no": "烟箱上方没有烟囱。",
+      "dimension": "部件与数量",
+      "weight": 0.012987,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "整车有 cab。",
+      "no": "整车没有 cab。",
+      "dimension": "部件与数量",
+      "weight": 0.012987,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "机车整体呈小型缩尺模型的比例尺度。",
+      "no": "机车整体不呈小型缩尺模型的比例尺度（看起来像全尺寸或大型机车）。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "烟箱门呈碟形弧面，不是完全平板。",
+      "no": "烟箱门未呈碟形弧面（例如为完全平板状），或没有可辨认的烟箱门。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "车顶（roof）呈拱形，顶面横向弧起。",
+      "no": "车顶不为拱形（例如为平直顶），或没有车顶。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "机车停放在一段轨道上，车轮由钢轨承托。",
+      "no": "机车没有停放在轨道上（例如直接置于底座上或脱离钢轨），或画面中没有承托机车的轨道。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "cab 位于整车的后部。",
+      "no": "cab 未位于整车的后部（例如位于中部或前端），或没有 cab。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "模型外观呈现 live-steam style 的蒸汽机车模型风格。",
+      "no": "模型外观不呈现 live-steam style 的蒸汽机车模型风格。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "锅炉筒体（boiler barrel）呈绿色。",
+      "no": "锅炉筒体（boiler barrel）不呈绿色（例如为黑色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "模型整体呈现精细刻画的外观，细小部件与表面细节丰富。",
+      "no": "模型整体呈现粗略、简化的外观，细小部件与表面细节不足。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "green enamel 表面呈光泽搪瓷质感（高光清晰、反光较强）。",
+      "no": "green enamel 表面未呈光泽搪瓷质感（偏哑光、高光弱或漫反射明显）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012371,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012371,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

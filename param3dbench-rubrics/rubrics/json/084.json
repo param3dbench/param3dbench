@@ -1,0 +1,168 @@
+{
+  "case_id": "084",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带黑色钢制 A 形侧架和橡木搁板的斜搁板落地展示架。",
+      "no": "资产整体不可识别为带黑色钢制 A 形侧架和橡木搁板的斜搁板落地展示架（例如不是展示架，或缺少斜搁板、A 形侧架等关键特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "存在一个独立式展示架。",
+      "no": "没有形成独立式展示架（例如不能独立站立，或没有可辨认的展示架主体）。",
+      "dimension": "部件与数量",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "A 形侧架数量为 2。",
+      "no": "A 形侧架数量不为 2（多于或少于两个，或没有 A 形侧架）。",
+      "dimension": "部件与数量",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "架子上共有 4 块搁板（从最上层数到最下层为 4 块）。",
+      "no": "搁板数量不为 4（少于 4 块或多于 4 块）。",
+      "dimension": "部件与数量",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "每个侧架均为 A 形框架。",
+      "no": "至少一个侧架不为 A 形框架（例如为直立矩形框或单根斜柱），或没有形成可辨认的侧架。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "底板为平板。",
+      "no": "底板不为平板（例如明显弯曲或呈非平面形状），或没有底板。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "前立柱和后立柱均呈方管。",
+      "no": "至少一根前立柱或后立柱未呈方管（截面不是方形）。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "两侧架在顶部共同承托一块顶板。",
+      "no": "两侧架未在顶部共同承托一块顶板（例如顶板缺失、不在顶部或未被两侧架承托）。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "header panel 安装在架子最上方，位于最上层 shelf 之上，两端连接左右立柱顶部。",
+      "no": "header panel 未位于架子顶部（例如装在立柱中段或底部），或架子上没有 header panel。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "A 形侧架为黑色。",
+      "no": "A 形侧架不为黑色（例如呈银色、白色或其他颜色），或没有可辨认的 A 形侧架。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "搁板表面呈浅色橡木外观，带有暖色调木纹和细密生长线。",
+      "no": "搁板表面不呈橡木外观（例如为黑色金属面、纯白或纯色板材，看不到木纹）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "板面木纹为沿板长方向的直纹径切纹，并带细的深色生长线。",
+      "no": "板面木纹不为沿板长方向的直纹径切纹（例如呈弯曲山纹、大花纹或乱纹），或不带细深色生长线。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "五块 oak 板表面均呈缎面清漆外观，反光柔和，不是镜面高光也不是完全无光。",
+      "no": "至少一块 oak 板表面不呈缎面清漆外观，例如反光过亮像镜面，或完全哑光没有清漆感。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.015789,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.015789,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "017",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为欧式跳跃式垃圾箱（skip bin），且其一端（tipping end）顶部高度明显低于另一端，形成低位卸料端。",
+      "no": "资产整体不能识别为带低位卸料端的欧式跳跃式垃圾箱，例如两端顶部等高、呈普通矩形容器或敞口料箱形态。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "存在一个可盛装物料的料斗箱体。",
+      "no": "没有形成可盛装物料的料斗箱体，例如只见零散板件而无可容纳物料的箱形结构。",
+      "dimension": "部件与数量",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "容器内部底部有一块 floor plate。",
+      "no": "容器内部底部没有 floor plate。",
+      "dimension": "部件与数量",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "滑轨数量为 2 根。",
+      "no": "滑轨数量不为 2 根（例如只有 1 根或 3 根以上），或没有滑轨。",
+      "dimension": "部件与数量",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "料斗顶部为敞开式，从上方可直接看到箱体内部空腔。",
+      "no": "料斗顶部未敞开，例如顶部被封板或盖子封闭，从上方看不到箱体内部空腔。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "每个侧壁的轮廓为梯形，上边比下边长、两侧边向外张开。",
+      "no": "至少一个侧壁的轮廓不为梯形，例如呈矩形、平行四边形或上窄下宽的倒梯形。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "每个侧壁均为竖直方向，其板面呈直立状态，不向外倾斜。",
+      "no": "至少一个侧壁未呈竖直方向，例如侧壁明显向外或向内倾斜。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "back 视图正对相机的是另一块梯形侧壁 side_wall_back，其外法线朝向 +Y（此时顶边较低的一端在画面左侧，即 +X 端）。",
+      "no": "back 视图正对的不是朝向 +Y 的梯形侧壁——例如正对的是窄的端壁，或朝 +Y 的一侧没有侧壁。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "料斗呈焊接钢材外观，板面拼接处有焊缝与折边痕迹。",
+      "no": "料斗未呈焊接钢材外观，例如看起来像塑料、混凝土或整体光滑铸造件，没有板件拼接与焊缝特征。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "top rim 看起来呈金属外观（有金属反光与高光）。",
+      "no": "top rim 看起来不呈金属外观（呈纯漆面或哑光非金属质感，没有金属反光）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "外部钢材表面呈缎面光泽。",
+      "no": "外部钢材表面不呈缎面光泽（例如为高光镜面或完全哑光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "外部钢材底部附近集中有锈斑。",
+      "no": "外部钢材底部附近没有集中锈斑（锈斑缺失或未集中在底部）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

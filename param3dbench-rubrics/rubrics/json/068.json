@@ -1,0 +1,168 @@
+{
+  "case_id": "068",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带橙色管状框架、黑色软垫床面、约束带和 X 形支撑脚轮底座的救护担架（emergency cot）。",
+      "no": "资产整体不能识别为带橙色管状框架、黑色软垫床面、约束带和 X 形支撑脚轮底座的救护担架（例如缺少关键识别特征，或整体看起来像其他设备）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "图中存在一辆带轮救护担架。",
+      "no": "图中不存在一辆带轮救护担架（没有可识别的担架主体与脚轮组合）。",
+      "dimension": "部件与数量",
+      "weight": 0.019802,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "管状环（tube loop）的数量为 1 个。",
+      "no": "管状环（tube loop）的数量不为 1 个（例如没有管状环，或有两个及以上独立管状环）。",
+      "dimension": "部件与数量",
+      "weight": 0.019802,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "从侧面或斜视可见连接上部床架与下方底架的立柱（posts）。",
+      "no": "从侧面或斜视看不到连接上部床架与下方底架的立柱（posts），即没有形成立柱特征。",
+      "dimension": "部件与数量",
+      "weight": 0.019802,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "担架呈现为完整整体（床面、框架和脚轮底座连续组成一台担架）。",
+      "no": "担架未呈现为完整整体（例如床面、框架或脚轮底座没有形成连续的一台担架）。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "每个 carrying handle 呈 U 形（两臂伸出后由端部横杆相连）。",
+      "no": "至少一个 carrying handle 不为 U 形（例如只是一根横向直杆，或为封闭的 O 形环）。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "担架处于装载高度（床面由竖直支柱撑起，位于脚轮底座上方较高的位置）。",
+      "no": "担架未处于装载高度（例如床面明显贴近底座，呈折叠或低位状态）。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "handle grips 包覆了两端的 U 形提手，使提手外露段呈黑色软垫外观。",
+      "no": "至少一端的 U 形提手未被 handle grips 包覆（该处露出橙色管身），或两端提手均无包覆。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "管状环呈橙色。",
+      "no": "管状环不呈橙色（例如整体呈黑色、银色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "该管环呈铝材外观（银色/浅灰色金属外观）。",
+      "no": "该管环不呈铝材外观（例如呈橙色涂层或黑色塑料外观），或没有形成该管环。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "两端的 handle grips 表面呈软垫质感（柔和、无硬质反光的包覆感）。",
+      "no": "handle grips 表面不呈软垫质感（例如为裸露的橙色金属管或硬质光滑塑料），或完全没有 handle grips。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "该管环表面呈拉丝质感。",
+      "no": "该管环表面未呈拉丝质感（例如呈光滑高光或橙色漆面），或没有形成该管环。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

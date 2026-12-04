@@ -1,0 +1,168 @@
+{
+  "case_id": "174",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外观可以识别为 Folded acrylic lamp（折叠亚克力台灯）。",
+      "no": "从整体外观不能识别为 Folded acrylic lamp（折叠亚克力台灯）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "画面中存在一盏台灯。",
+      "no": "画面中不存在台灯。",
+      "dimension": "部件与数量",
+      "weight": 0.022727,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "acrylic sheet 的数量为 1 片。",
+      "no": "acrylic sheet 的数量不为 1 片（没有 acrylic sheet，或有多片 acrylic sheet）。",
+      "dimension": "部件与数量",
+      "weight": 0.022727,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "从 base 槽口向上升起一段 lower panel（下段板）。",
+      "no": "没有形成从 base 槽口向上升起的 lower panel（下段板）。",
+      "dimension": "部件与数量",
+      "weight": 0.022727,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "台灯整体呈现简洁几何的现代风格造型。",
+      "no": "台灯整体未呈现简洁几何的现代风格造型（例如明显复古、繁复装饰或非现代风格）。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "acrylic sheet 折叠成 Z 字形。",
+      "no": "acrylic sheet 未折叠成 Z 字形（例如平直、仅对折或折成其他形态）。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "acrylic sheet 的下缘插入并立在 aluminium base 中，板材由底座支撑竖立。",
+      "no": "acrylic sheet 未立在 base 中（例如板与底座分离、悬空或直接落在地面上），没有形成板材插入底座竖立的关系。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "lower panel 与 upper panel 在右侧的折弯处相接，并由该折弯完成方向转折。",
+      "no": "lower panel 与 upper panel 未在右侧折弯处相接转折（例如两段板断开或转折点不在右侧）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "台灯点亮时呈现 LED 式内发光效果，沿板边、折缝和近底座处较亮，板面中间较柔和。",
+      "no": "台灯未呈现 LED 式内发光效果（例如不发光，或发光形态明显不是从亚克力板内部发出的柔和暖白光）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "acrylic sheet 呈亚克力外观。",
+      "no": "acrylic sheet 未呈亚克力外观（例如看起来像玻璃、金属、纸张或其他非亚克力材质）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "acrylic sheet 表面呈磨砂质感。",
+      "no": "acrylic sheet 表面未呈磨砂质感（例如表面透明高光、镜面反射或明显光滑无磨砂感）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "panels 表面为哑光。",
+      "no": "panels 表面不为哑光（例如呈高光或镜面反光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

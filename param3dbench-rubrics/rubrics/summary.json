@@ -1,0 +1,39 @@
+{
+  "benchmark": "Param3DBench",
+  "kind": "public_rubric_examples",
+  "sample_only": true,
+  "assets": 200,
+  "dimensions_per_asset": 7,
+  "source_rules": 9893,
+  "eligible_rules": 9798,
+  "sampling_pool_rules": 3542,
+  "selected_rules": 3000,
+  "rules_per_asset_min": 15,
+  "rules_per_asset_max": 15,
+  "selected_importance_counts": {
+    "核心": 1533,
+    "重要": 1467
+  },
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "selection_method": "balanced-max15-from-public-samples-v1",
+  "files": {
+    "json_directory": "json",
+    "markdown_directory": "markdown",
+    "rule_index": "selected_rules.csv",
+    "category_counts": "category_counts.csv",
+    "checksums": "checksums.sha256"
+  },
+  "provenance": {
+    "source_archive_sha256": "782edb162c03e575bf6c71d3b21a141d66fab08e4682cb7c0bc5150c61e117c0",
+    "sampling_pool_archive_sha256": "c7a59f33627d3f9b2709f7486f6b7a2f02d8e40ebc8a5dfe2ee61886d59f998e",
+    "source_archives_included": false
+  },
+  "validation": {
+    "all_200_ids_present": true,
+    "seven_dimensions_each": true,
+    "one_to_three_rules_per_dimension": true,
+    "unique_rule_ids_per_task": true,
+    "fifteen_rules_each": true,
+    "json_markdown_csv_consistent": true
+  }
+}

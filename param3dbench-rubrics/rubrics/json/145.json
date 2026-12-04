@@ -1,0 +1,168 @@
+{
+  "case_id": "145",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Ebony soroban abacus with nine rods and red-brown bicone beads (1/5 bead layout)。",
+      "no": "资产整体不可识别为 Ebony soroban abacus with nine rods and red-brown bicone beads (1/5 bead layout)。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "存在一个圆角矩形乌木框。",
+      "no": "没有形成圆角矩形乌木框（例如缺少框，或框不为圆角矩形或不为乌木外观）。",
+      "dimension": "部件与数量",
+      "weight": 0.017544,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "beam 的数量为 1 条。",
+      "no": "beam 的数量不为 1 条（没有 beam，或存在两条及以上平行或交叉的 beam）。",
+      "dimension": "部件与数量",
+      "weight": 0.017544,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "每一列在上层甲板处都有一组 heaven-bead group（beads_NN_upper）。",
+      "no": "至少一列没有恰好一组 heaven-bead group（beads_NN_upper）（缺失或不止一组）。",
+      "dimension": "部件与数量",
+      "weight": 0.017544,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "算盘整体为扁平长方形日式算盘。",
+      "no": "算盘整体不为扁平长方形日式算盘（例如呈圆形、高箱状或明显非日式算盘构型）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "beam 为直条，沿其长度方向笔直无弯折。",
+      "no": "beam 不为直条（呈弯曲或折线状），或没有 beam。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "算盘背面朝下平放于背板上。",
+      "no": "算盘未背面朝下平放于背板上（例如竖起、侧放或背板朝上）。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "beam 沿 frame 内侧全长布置，两端接到左右侧轨。",
+      "no": "beam 未沿 frame 内侧全长布置（例如只在部分长度上延伸，两端未接到侧轨），或没有 beam。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "frame 与 beam 均呈近黑深棕色乌木外观。",
+      "no": "frame 与 beam 中至少一个未呈近黑深棕色乌木外观（例如明显偏浅、偏红或呈其他颜色），或其中之一缺失。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "frame 和 beam 呈非金属外观（深色漆木质感，没有金属反光）。",
+      "no": "frame 或 beam 呈金属外观（出现明显金属反光或金属质感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "每根 rail 与 beam 的表面都沿长度方向呈现细直木纹。",
+      "no": "至少一根 rail 或 beam 未沿长度方向呈现细直木纹（例如木纹横向、杂乱或不可见），或缺失。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "frame 与 beam 的表面可见淡暖棕色条纹与深色棕眼。",
+      "no": "frame 与 beam 中至少一个表面未呈现淡暖棕色条纹或深色棕眼（例如纹理单一、没有棕眼），或缺失。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

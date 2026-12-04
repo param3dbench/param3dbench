@@ -1,0 +1,168 @@
+{
+  "case_id": "053",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外观可以识别出这是一辆宝蓝色三轴低平板（drop-deck）半挂车，带有固定鹅颈、灰色钢制凹槽货台底板、曲柄支腿和抛光铝制车轮。",
+      "no": "从整体外观无法识别出这是一辆宝蓝色三轴低平板半挂车：例如它不是宝蓝色，或车轴不为三根，或缺少固定鹅颈、灰色钢制凹槽底板、曲柄支腿、抛光铝轮中的明显特征，或整体根本不是低平板挂车形态。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "车体存在一段明显低于前后平台的下凹货台，也就是双降式（double-drop）挂车结构。",
+      "no": "车体没有形成低于前后平台的下凹货台，货台与前后段基本同一高度，因而不是双降式挂车。",
+      "dimension": "部件与数量",
+      "weight": 0.019231,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "沿车身纵向布置的侧梁（side beam）共 2 根，分列左右两侧。",
+      "no": "沿车身纵向布置的侧梁不是 2 根，而是只有 1 根或多于 2 根，或根本没有形成侧梁。",
+      "dimension": "部件与数量",
+      "weight": 0.019231,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "landing leg 的内管下端带有沙地脚垫（sand shoe）。",
+      "no": "landing leg 的内管下端没有沙地脚垫（例如内管直接触地或无底板），或没有可见的内管下端。",
+      "dimension": "部件与数量",
+      "weight": 0.019231,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "每根侧梁的横截面呈箱形，即封闭的矩形中空截面。",
+      "no": "至少一根侧梁的横截面不是箱形，例如呈开口槽形、工字形或单片板状。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "从侧视看，鹅颈斜坡明显陡峭，并向下倾斜过渡到低位货台。",
+      "no": "鹅颈斜坡没有明显陡峭地向下倾斜过渡到低位货台，而是过于平缓或近乎垂直的落差，或没有形成向下倾斜的斜坡过渡。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "deck floor 沿货台延伸、沿抬升段上弯并覆盖后平台。",
+      "no": "deck floor 未沿货台延伸、未沿抬升段上弯，或未覆盖后平台，或没有地板。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "前甲板顶面上有一个圆形 turntable plate（转盘板），中央带凸起的轮毂。",
+      "no": "前甲板顶面上没有 turntable plate（转盘板），或该圆盘不在前甲板顶面上（例如出现在别处）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "deck floor 为灰色。",
+      "no": "deck floor 不为灰色（例如蓝色或黑色），或没有地板。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "landing gear、axles、suspension、kingpin 和 turntable plate 均为黑色。",
+      "no": "landing gear、axles、suspension、kingpin 和 turntable plate 中至少一个未呈黑色（例如呈银色或灰色），或这些部件整体没有形成黑色外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "漆面呈缎面光泽（有柔和连续的反射高光，但不像镜面那样锐利）。",
+      "no": "漆面不呈缎面光泽（例如完全哑光无高光，或呈强镜面反射）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "漆面带有轻微橘皮纹理（反光中出现细密轻微起伏）。",
+      "no": "漆面没有轻微橘皮纹理（反光完全平滑，或出现明显皱褶、裂纹等非橘皮缺陷）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.011215,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.011215,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.011215,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

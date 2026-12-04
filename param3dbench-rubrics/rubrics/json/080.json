@@ -1,0 +1,168 @@
+{
+  "case_id": "080",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 3,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为无贴纸（stickerless）的 3x3 速拧魔方：立方外形、圆角小块、实色分面，无贴纸层。",
+      "no": "整体不能识别为无贴纸 3x3 速拧魔方（例如不是 3x3x3 的结构、外形与魔方不符，或表面是贴纸/印刷图案而非实色成型块）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "可见小块共 26 个：6 个只露一个贴片的中心块、12 个露出两个贴片的棱块、8 个露出三个贴片的角块。",
+      "no": "可见小块不为 26 个（可数出的独立小块明显少于或多于 26 个，例如缺少角块或棱块，或出现额外的小块）。",
+      "dimension": "部件与数量",
+      "weight": 0.019802,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "每个 corner piece 都显示 3 个贴片。",
+      "no": "至少一个 corner piece 显示的贴片数不为 3（例如少于或多于 3 个），或图中没有可辨认的 corner piece 显示 3 个贴片。",
+      "dimension": "部件与数量",
+      "weight": 0.019802,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "整个方块由 26 个独立块体组成。",
+      "no": "整个方块的独立块体数量不为 26（少于或多于 26 个）。",
+      "dimension": "部件与数量",
+      "weight": 0.019802,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "整体外形为立方体，六个可见面均为正方形且相互垂直。",
+      "no": "整体外形不为立方体（例如某一面明显不是正方形，或整体呈长方体、球形等非立方外形）。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "各贴片边缘均带明显的宽倒角。",
+      "no": "至少一个贴片边缘没有宽倒角（例如接近直角或仅有窄倒角），或没有形成可辨的贴片。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "可见小块一层层围绕立方体中心排列成封闭外壳，把中央区域包在里面，没有空心框架或悬空部件。",
+      "no": "可见小块没有围绕立方体中心排列（例如小块彼此散开、面块与中心脱开，或呈空心框架，看不出围绕中心的层叠结构）。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "每个面都排成 3 x 3 的九宫格贴片。",
+      "no": "至少有一个面没有排成 3 x 3（例如某个面为 2 x 2、4 x 4，或贴片数量不足九个、排列错位）。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "表面呈实色模压 ABS 塑料外观。",
+      "no": "表面未呈实色模压 ABS 塑料外观（例如显得透明、有金属感或像贴上去的片材）。",
+      "dimension": "颜色与材质",
+      "weight": 0.012923,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "顶面为黄色。",
+      "no": "顶面不为黄色。",
+      "dimension": "颜色与材质",
+      "weight": 0.012923,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "front face 的可见面整体呈蓝色。",
+      "no": "front face 未整体呈蓝色（出现非蓝色块，或无法辨认 front face 的蓝色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.012923,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "各中心块均呈柔和枕状外观。",
+      "no": "至少一个中心块未呈柔和枕状外观（例如完全平坦或尖锐凸起），或没有形成中心块。",
+      "dimension": "表面与细节",
+      "weight": 0.008571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "表面没有贴纸。",
+      "no": "表面有贴纸（例如能看到贴纸边缘、气泡或独立贴片）。",
+      "dimension": "表面与细节",
+      "weight": 0.008571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

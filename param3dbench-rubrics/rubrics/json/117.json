@@ -1,0 +1,168 @@
+{
+  "case_id": "117",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为 Scissor curb-stone lifting clamp with forged lifting eye and grooved rubber jaw pads（asset A_05_M_142, version 1.0.0）：上方悬挂着锻造椭圆形 lifting eye，中部是沿 X 向的横梁与斜拉杆构成的剪式结构，下方两侧各有一块带水平沟槽的黑色橡胶 jaw pad，两爪相对。",
+      "no": "整体无法识别为该 Scissor curb-stone lifting clamp：看不到上方的 forged lifting eye，或中部不呈剪式连杆结构，或下方缺少带沟槽的橡胶 jaw pad，使其看起来不是这种吊装夹具。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "图中存在一个剪式夹具（scissor clamp）：中部横梁上方有两条斜向连杆向两侧展开并铰接到下方夹爪组件。",
+      "no": "图中没有形成剪式夹具（scissor clamp）：缺少由斜向连杆铰接展开构成的剪式结构。",
+      "dimension": "部件与数量",
+      "weight": 0.02439,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "存在一个 lifting eye。",
+      "no": "没有 lifting eye。",
+      "dimension": "部件与数量",
+      "weight": 0.02439,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "存在垫块座（pad holder）。",
+      "no": "没有垫块座（pad holder）。",
+      "dimension": "部件与数量",
+      "weight": 0.02439,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "scissor clamp 整体沿竖直中面呈左右对称形状：两侧的连杆、滑块、pad holder 与 jaw pad 互为镜像。",
+      "no": "scissor clamp 整体不呈左右对称形状：两侧的连杆、滑块、pad holder 或 jaw pad 在形状或布置上不一致。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "beam 两端的每块端板均为方形轮廓。",
+      "no": "至少一块端板不为方形轮廓（例如圆形或其他形状），或 beam 端部没有端板。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "每个 yoke plate 的边缘为圆角。",
+      "no": "至少一个 yoke plate 的边缘不是圆角（例如呈尖角或直角），或没有 yoke plate。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "beam 呈水平方向，沿 X 轴横置贯穿夹具中部。",
+      "no": "beam 未呈水平方向，而是倾斜或竖直布置。",
+      "dimension": "布局与连接",
+      "weight": 0.010526,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "yoke plates 位于横梁的中心位置。",
+      "no": "至少一个 yoke plate 未位于横梁的中心位置（例如明显偏向横梁一端），或没有 yoke plates。",
+      "dimension": "布局与连接",
+      "weight": 0.010526,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "beam 呈钢材外观：表面为金属质感，配合涂装呈现硬质金属件的形态与棱边。",
+      "no": "beam 不呈钢材外观，例如看起来像塑料或木质等非金属材质。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "lifting eye 呈锻造外观：环体粗细过渡圆润、表面为整体成形的金属外观，没有尖锐的机加工棱边或平板切割痕迹。",
+      "no": "lifting eye 未呈锻造外观：环体看起来像平板切割或机械加工件，带有尖锐的平面棱边或均匀的条料截面。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "yellow paint 涂层表面有光泽，能看到集中的亮反光。",
+      "no": "yellow paint 涂层表面没有光泽，呈哑光状态、看不到亮反光。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "可见表面上的纹理图案未被拉伸，纹理在不同朝向的平面上保持大致一致的尺度与形状。",
+      "no": "可见表面上的纹理图案出现明显拉伸，例如在 beam、pad_holder 或 jaw_pad 上被拉长、抹开或尺度明显失真。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.014458,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.014458,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

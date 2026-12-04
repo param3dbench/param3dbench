@@ -1,0 +1,168 @@
+{
+  "case_id": "132",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Tri-colour braided gold bracelet with ribbed box clasp。",
+      "no": "资产整体不能识别为 Tri-colour braided gold bracelet with ribbed box clasp。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "编织束数量为 3。",
+      "no": "编织束数量不为 3（例如为 2 束或 4 束）。",
+      "dimension": "部件与数量",
+      "weight": 0.018692,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "手链上带有一个盒式搭扣（box clasp），即一段由端盖与方形盒体组成的金属扣件。",
+      "no": "手链上没有盒式搭扣（没有端盖与方形盒体组成的金属扣件），环带两端直接相连或以其他方式闭合。",
+      "dimension": "部件与数量",
+      "weight": 0.018692,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "每一束中都含有一条黄k金椭圆链环链。",
+      "no": "至少有一束中不含黄k金椭圆链环链（例如该束只有白k金与玫瑰金链条）。",
+      "dimension": "部件与数量",
+      "weight": 0.018692,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "整体为闭合的宽环带。",
+      "no": "整体未形成闭合的宽环带（例如有明显开口或环带很窄）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "plait 呈扁平状。",
+      "no": "plait 未呈扁平状（例如截面明显鼓起呈圆弧状）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "环带背面由直形 box clasp 闭合。",
+      "no": "环带背面未由直形 box clasp 闭合（例如背面没有盒扣，或闭合件不是直形盒扣）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "同一束内的各条链条相互平行排列，走向一致。",
+      "no": "至少有一束内的链条互不平行，例如彼此交叉、缠绕或扭绞。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "环带呈现由扁平三束编织构成的外观。",
+      "no": "环带未呈现由扁平三束编织构成的外观（例如呈单束链或非编织结构）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "椭圆链环链呈黄k金色（暖黄色金属外观）。",
+      "no": "椭圆链环链不呈黄k金色，而呈银白色或粉铜色等其他色调。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "扭绳链表面呈扭绳纹理。",
+      "no": "扭绳链表面未呈扭绳纹理（看起来不是绞扭成绳的外观），或没有可见的扭绳链。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "各金属表面的划痕与拉丝纹理跨过 UV 接缝保持连续，没有可见的接缝断线、错位或走向突变。",
+      "no": "至少一处 UV 接缝处出现可见的纹理断线、错位或走向突变，划痕与拉丝没有跨接缝保持连续。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

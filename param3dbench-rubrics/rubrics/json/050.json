@@ -1,0 +1,168 @@
+{
+  "case_id": "050",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为叶横截面教学模型：一片剖开展示表皮、栅栏组织、带气隙的海绵组织和维管束的叶片，架在金属杆与白色底座上。",
+      "no": "资产整体不能识别为叶横截面教学模型（例如缺少剖切展示的叶组织、维管束，或没有金属杆与白色底座的展示结构）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "存在一个支架（用于支撑叶片的杆和底座组合）。",
+      "no": "不存在一个支架（没有用于支撑叶片的杆和底座组合）。",
+      "dimension": "部件与数量",
+      "weight": 0.017699,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "模型带有安装于杆下端的白色底座（stand_base）。",
+      "no": "模型没有白色底座，杆下端直接落地或仅有一小段裸杆。",
+      "dimension": "部件与数量",
+      "weight": 0.017699,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "资产包含可见的几何体与纹理：叶片、切面结构、支架和底座具有实体形状，表面可见细胞、叶脉等纹理图案。",
+      "no": "资产没有同时包含几何体与纹理：至少缺少可辨认的几何体，或表面仅为无图案纯色而没有可见纹理。",
+      "dimension": "部件与数量",
+      "weight": 0.017699,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "叶片整体看起来较厚，呈厚板状。",
+      "no": "叶片整体看起来不厚，呈薄片状。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "叶尖为渐尖形并略微上翘。",
+      "no": "叶尖未同时呈渐尖形并略微上翘（例如叶尖圆钝、平直或明显下弯）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "叶片由支架托起，与底座保持分离。",
+      "no": "叶片未由支架托起（例如直接放在底座上，或悬空而无支架支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "leaf 的正面沿长度方向被一条中脉脊分隔成上、下两部分。",
+      "no": "leaf 的正面未沿长度方向被中脉脊分隔（例如没有中脉脊，或分隔方向为横向），或正面没有被分成上下两区。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "叶片呈铸造树脂材料外观（表面光滑、有厚实的浇铸质感）。",
+      "no": "叶片不呈铸造树脂材料外观（例如呈纸质、木质或金属质感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "stand_base 呈白色。",
+      "no": "stand_base 不为白色，例如呈黑色、灰色或其它非白色调。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "正面切面呈现叶组织的浮雕纹理，组织表面有高低起伏。",
+      "no": "正面切面未呈现叶组织的浮雕纹理，切面呈平滑无起伏的表面。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "正面切面细胞的细胞壁呈带凹槽的外观。",
+      "no": "正面切面细胞的细胞壁未呈带凹槽的外观，壁面呈平滑状。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

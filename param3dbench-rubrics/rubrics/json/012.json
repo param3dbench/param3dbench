@@ -1,0 +1,168 @@
+{
+  "case_id": "012",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为一座钢制水塔：风化的铆接钢制水箱带圆锥顶，架在四腿 X 形支撑的钢塔架上，并带有环形平台、栏杆、两部爬梯和一根立管。",
+      "no": "资产整体无法识别为钢制水塔（例如整体呈其他建筑或设备形态，缺少水箱与四腿塔架的组合）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "塔架的钢腿数量为 4 条。",
+      "no": "塔架的钢腿数量不为 4 条（多于或少于 4 条）。",
+      "dimension": "部件与数量",
+      "weight": 0.018182,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "混凝土基础的数量为 4 个。",
+      "no": "混凝土基础的数量不为 4 个（多于或少于 4 个）。",
+      "dimension": "部件与数量",
+      "weight": 0.018182,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "每条 tower_leg 底端与 footing 之间设有 base plate。",
+      "no": "tower_leg 底端与 footing 之间没有 base plate（腿直接落在混凝土基础上）。",
+      "dimension": "部件与数量",
+      "weight": 0.018182,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "每条钢腿的截面均为方形。",
+      "no": "至少一条钢腿的截面不为方形（例如圆形、H 形或角钢形）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "每个 footing 均呈截锥台形。",
+      "no": "至少一个 footing 不呈截锥台形（例如为立方体、圆柱体或平顶块），或没有 footing。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "每条钢腿均立在混凝土基础上。",
+      "no": "至少一条钢腿未立在混凝土基础上（例如底部直接接触地面，没有混凝土基础）。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "最上层的 strut 承托 deck，deck 由该层 strut 直接支承。",
+      "no": "最上层的 strut 未承托 deck（deck 由其他构件承托或与最上层 strut 不相接），或没有形成最上层 strut 承托 deck 的关系。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "钢腿呈钢材外观。",
+      "no": "钢腿未呈钢材外观（例如呈木纹、塑料或石材外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "罐体钢板整体呈风化浅灰色。",
+      "no": "罐体钢板未呈风化浅灰色（例如呈深灰黑色、鲜亮彩色或纯白色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "tank_roof 与 tank 底部碟形件表面均带锈迹。",
+      "no": "tank_roof 与 tank 底部碟形件并非均带锈迹（至少一处呈干净钢灰色、无明显锈迹）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "框架钢表面有斑驳氧化皮。",
+      "no": "框架钢表面没有斑驳氧化皮（呈均匀干净或无斑驳纹理的表面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "096",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Beech Wide-Tooth Comb with Loop Handle (asset_09_M_121), version 1.0.0 所描述的带环形手柄宽齿木梳。",
+      "no": "资产整体不可识别为 Beech Wide-Tooth Comb with Loop Handle (asset_09_M_121), version 1.0.0 所描述的带环形手柄宽齿木梳。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "指孔下方存在一块实心的 spine。",
+      "no": "指孔下方没有形成实心的 spine（指孔与齿列根部之间看不到连续的实心横条）。",
+      "dimension": "部件与数量",
+      "weight": 0.045455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "直形渐缩的 tooth 共有 26 条（不计两端更宽的 guard tooth）。",
+      "no": "直形渐缩的 tooth 数量不为 26（多于或少于 26 条），或没有形成可计数的齿列。",
+      "dimension": "部件与数量",
+      "weight": 0.045455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "handle bar 为直杆，且顶部两角为大圆角。",
+      "no": "handle bar 不为直杆，或顶部两角未呈大圆角。",
+      "dimension": "形状与比例",
+      "weight": 0.010825,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "各竖直臂均沿竖直方向延伸。",
+      "no": "至少一条竖直臂未沿竖直方向延伸（明显倾斜或横向），或没有形成竖直臂。",
+      "dimension": "形状与比例",
+      "weight": 0.010825,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "梳子端面为平切面。",
+      "no": "梳子至少一端端面不是平切面（如圆弧或斜切收口），或端面未形成。",
+      "dimension": "形状与比例",
+      "weight": 0.010825,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "梳子以齿尖着地直立放置，手柄在上方。",
+      "no": "梳子未以齿尖着地直立放置（例如平躺或手柄朝下）。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "handle bar 位于居中的 finger hole 上方。",
+      "no": "handle bar 未位于居中的 finger hole 上方（例如指孔偏心、横杆偏到一侧，或没有居中指孔）。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "梳子呈山毛榉木外观，并看起来像由一整块木料雕成（没有可见拼缝）。",
+      "no": "梳子不呈山毛榉木外观，或看起来不像由一整块木料雕成（可见拼缝或多件拼接）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "梳子呈榉木（beech_wood）材质外观：浅金橙色木色、细直木纹和生长轮带。",
+      "no": "梳子未呈榉木材质外观（例如看起来像塑料、金属或非木质涂装），或没有形成榉木木纹外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "梳子可见面上的木纹呈沿梳子长度方向的直纹。",
+      "no": "梳子可见面上的木纹未呈沿长度方向的直纹（例如纹路横向、斜向杂乱或无直纹）。",
+      "dimension": "表面与细节",
+      "weight": 0.0075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "梳子表面带有榉木典型的短红褐色射线斑。",
+      "no": "梳子表面未带有榉木典型的短红褐色射线斑（看不到短红褐色斑点或斑纹）。",
+      "dimension": "表面与细节",
+      "weight": 0.0075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "133",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Pili nuts still life：包含一颗完整坚果、半个裂开的壳托着其果仁、一个空半壳以及一颗散放果仁。",
+      "no": "资产整体不能识别为 Pili nuts still life：未同时呈现完整坚果、托着果仁的半壳、空半壳和散放果仁这四项构成，或看起来不像该静物。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "散放部件数量为 4。",
+      "no": "散放部件数量不为 4（少于或多于四个）。",
+      "dimension": "部件与数量",
+      "weight": 0.038462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "整组中存在半个剖开的坚果壳。",
+      "no": "整组中没有形成半个剖开的坚果壳。",
+      "dimension": "部件与数量",
+      "weight": 0.038462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "图中存在一颗散落果仁（loose kernel）。",
+      "no": "图中不存在散落果仁（loose kernel）。",
+      "dimension": "部件与数量",
+      "weight": 0.038462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "整颗坚果呈细长卵形。",
+      "no": "整颗坚果不呈细长卵形（例如轮廓过圆、过扁或不是卵形）。",
+      "dimension": "形状与比例",
+      "weight": 0.015217,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "whole nut 的右端呈钝圆形状。",
+      "no": "whole nut 的右端未呈钝圆形状，例如偏尖、平截或不规则。",
+      "dimension": "形状与比例",
+      "weight": 0.015217,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "该半壳呈船形。",
+      "no": "该半壳未呈船形，外形不像两端收窄的凹槽或舟状。",
+      "dimension": "形状与比例",
+      "weight": 0.015217,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "各部件均为松散独立放置，彼此未固定连接。",
+      "no": "至少一个部件未保持松散独立放置，或与其他部件固定连接。",
+      "dimension": "布局与连接",
+      "weight": 0.014,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "整颗坚果位于左后方。",
+      "no": "整颗坚果未位于左后方（例如位于右后方、前方或中部），或没有完整的整颗坚果。",
+      "dimension": "布局与连接",
+      "weight": 0.014,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "pili_shell 呈木质外观。",
+      "no": "pili_shell 不呈木质外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.032308,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "pili_kernel 呈奶油象牙色。",
+      "no": "pili_kernel 未呈奶油象牙色（颜色偏灰、偏褐或明显偏黄）。",
+      "dimension": "颜色与材质",
+      "weight": 0.032308,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "pili_kernel 表面有一条颜色较深的接缝凹槽。",
+      "no": "pili_kernel 表面没有颜色较深的接缝凹槽（接缝凹槽缺失或与周围同色）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "pili_kernel 呈柔和的蜡质表面。",
+      "no": "pili_kernel 未呈柔和的蜡质表面（例如显得干涩、粗糙或高光过硬）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

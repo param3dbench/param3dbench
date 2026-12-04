@@ -1,0 +1,168 @@
+{
+  "case_id": "185",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Retro swivel radio。",
+      "no": "资产整体不可识别为 Retro swivel radio（例如看起来像普通音箱或其他设备）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "存在 drum body 这一机身主体部件。",
+      "no": "没有形成 drum body 这一机身主体部件。",
+      "dimension": "部件与数量",
+      "weight": 0.017241,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "存在 yoke（轭架）部件。",
+      "no": "不存在 yoke（轭架）部件。",
+      "dimension": "部件与数量",
+      "weight": 0.017241,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "base 包含一个奶油色的 plinth（下基座层）。",
+      "no": "base 不包含奶油色 plinth（缺少该基座层，或该层不呈奶油色）。",
+      "dimension": "部件与数量",
+      "weight": 0.017241,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "tabletop radio 整体轮廓为圆形。",
+      "no": "tabletop radio 整体轮廓不为圆形（例如呈方盒形或不规则轮廓）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "drum body 为鼓形。",
+      "no": "drum body 不为鼓形（例如方盒形、球形或平板状）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "tabletop radio 为桌面放置式。",
+      "no": "tabletop radio 不为桌面放置式（例如壁挂、落地或没有独立桌面支撑方式）。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "drum body 悬挂在两个 pivot hubs 之间。",
+      "no": "drum body 未悬挂在两个 pivot hubs 之间（例如仅单侧连接、无悬吊关系，或没有形成左右两个 pivot hubs）。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "drum body 呈胡桃木外观。",
+      "no": "drum body 未呈胡桃木外观（例如呈纯色塑料、金属或非木质漆面外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "鼓身与底座顶面的木饰面呈暖红棕色。",
+      "no": "鼓身或底座顶面的木饰面未呈暖红棕色（例如偏冷灰、偏浅黄或明显过深）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "speaker grille 表面带穿孔纹理，可见密集孔洞。",
+      "no": "speaker grille 表面不带穿孔纹理，呈实心无孔或孔洞不可辨。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "tuning knob 呈缎面金属光泽。",
+      "no": "tuning knob 不呈缎面金属光泽（例如呈高亮镜面、哑光塑料或非金属外观）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

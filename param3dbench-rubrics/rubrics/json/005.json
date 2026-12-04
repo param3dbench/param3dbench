@@ -1,0 +1,168 @@
+{
+  "case_id": "005",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 1,
+    "颜色与材质": 3,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为一名穿 hoodie（连帽衫）与 cargo shorts（工装短裤）的男性人物。",
+      "no": "资产整体无法识别为穿 hoodie 与 cargo shorts 的男性人物（例如上身不是连帽衫，或下身不是工装短裤，或整体不成人形）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "人物的头颈、躯干与四肢构成单一连续的身体网格。",
+      "no": "人物的身体不为单一网格，头、躯干或四肢分属彼此分离的多块网格。",
+      "dimension": "部件与数量",
+      "weight": 0.021978,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "头部带有面部，能看到眉、鼻、嘴唇与耳朵。",
+      "no": "头部没有形成面部（看不到眉、鼻、嘴唇或耳朵之类的面部特征）。",
+      "dimension": "部件与数量",
+      "weight": 0.021978,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "双脚各穿一只 slide sandal，图中一共有两只 slide sandal。",
+      "no": "slide sandal 的数量不为 2（例如只有一只，或完全没有）。",
+      "dimension": "部件与数量",
+      "weight": 0.021978,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "头发为短发（长度止于头顶与耳上附近，不垂到肩颈）。",
+      "no": "头发不为短发（长度延伸到颈部以下或明显遮住耳朵、披到肩部），或没有头发。",
+      "dimension": "形状与比例",
+      "weight": 0.05,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "hoodie 为套头款式，前襟没有拉链或开襟结构。",
+      "no": "hoodie 不是套头款式（前襟存在拉链或开襟结构），或没有形成可辨认的套头 hoodie。",
+      "dimension": "形状与比例",
+      "weight": 0.05,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "hood 放低在领口周围，未罩在头上。",
+      "no": "hood 未放低在领口周围（如立起罩在头上），或没有形成围绕领口的 hood。",
+      "dimension": "布局与连接",
+      "weight": 0.2,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "hoodie 整体呈铁锈红色外观。",
+      "no": "hoodie 不呈铁锈红色（呈其他颜色，如灰、蓝、黑等），或没有 hoodie。",
+      "dimension": "颜色与材质",
+      "weight": 0.014,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "人物皮肤呈浅暖色调。",
+      "no": "人物皮肤未呈浅暖色调（例如偏冷灰、偏白或明显偏深）。",
+      "dimension": "颜色与材质",
+      "weight": 0.014,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "slide sandals 的鞋底呈黑色橡胶外观。",
+      "no": "slide sandals 的鞋底不呈黑色橡胶外观（颜色不为黑或不像橡胶质感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.014,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "hoodie 的袖口和下摆表面呈罗纹纹理。",
+      "no": "hoodie 的袖口或下摆表面未呈罗纹纹理（如平滑无竖向条纹）。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "头发上可见深浅不一的挑染条纹。",
+      "no": "头发呈单一均匀的发色，没有深浅不一的挑染条纹。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

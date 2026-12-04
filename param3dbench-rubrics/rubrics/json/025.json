@@ -1,0 +1,168 @@
+{
+  "case_id": "025",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外观可识别为 Power Recliner Armchair in Taupe Faux Leather with Extended Footrest（asset_02_H_003, version 1.0.0）。",
+      "no": "从整体外观不可识别为 Power Recliner Armchair in Taupe Faux Leather with Extended Footrest（asset_02_H_003, version 1.0.0）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "存在软包主体。",
+      "no": "没有形成软包主体。",
+      "dimension": "部件与数量",
+      "weight": 0.016,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "图中可见两个 track arm，左右各一个。",
+      "no": "图中 track arm 的数量不为 2，例如只有一侧有 track arm 或完全没有 track arm。",
+      "dimension": "部件与数量",
+      "weight": 0.016,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "base_glides 的数量为 4 个。",
+      "no": "base_glides 的数量不为 4 个（例如只有 3 个、5 个或 6 个，或完全没有脚垫）。",
+      "dimension": "部件与数量",
+      "weight": 0.016,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "躺椅为单人座。",
+      "no": "躺椅不为单人座。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "每个 track arm 的扶手体均呈方盒状，外侧面和顶面形成方正体块。",
+      "no": "至少一个 track arm 不是方盒状，或图中没有形成方盒状 track arm 的特征。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "躺椅呈半躺姿态。",
+      "no": "躺椅未呈半躺姿态。",
+      "dimension": "布局与连接",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "靠背后倾。",
+      "no": "靠背未后倾。",
+      "dimension": "布局与连接",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "图中 recliner mechanism 的金属构件呈黑色。",
+      "no": "图中 recliner mechanism 的金属构件不呈黑色，例如呈银色或浅色，或没有可辨认的机构。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "所有仿皮软包部件（扶手垫、座垫、靠枕、腿托等）的表面颜色均为灰褐/暖灰色。",
+      "no": "至少一个仿皮软包部件的表面颜色不为灰褐/暖灰色（例如偏冷灰、偏米白或明显偏棕红），或软包上完全没有该灰褐/暖灰色调。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "躺椅呈现代风格外观。",
+      "no": "躺椅未呈现代风格外观。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "仿皮表面色调变化低，整体呈均匀一致的单色外观，没有明显深浅斑块。",
+      "no": "仿皮表面色调变化明显（例如出现大块深浅不一的斑驳、明显色差或做旧渐变）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

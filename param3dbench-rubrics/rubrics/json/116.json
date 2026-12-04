@@ -1,0 +1,168 @@
+{
+  "case_id": "116",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看起来是一个带有滚花夹爪垫、不锈钢外观丝杠和可调杠杆手柄的黑色超级夹具（crab clamp）。",
+      "no": "整体看起来不是带有滚花夹爪垫、不锈钢外观丝杠和可调杠杆手柄的黑色超级夹具（例如缺少可调杠杆手柄、丝杠或滚花夹爪垫，或整体构型明显不符）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "画面中存在一个螺旋夹具。",
+      "no": "画面中没有螺旋夹具。",
+      "dimension": "部件与数量",
+      "weight": 0.037037,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "夹具共有两个夹爪（upper_jaw 和 lower_jaw）。",
+      "no": "夹具的夹爪数量不为两个（例如只看到一个夹爪或看到三个及以上夹爪）。",
+      "dimension": "部件与数量",
+      "weight": 0.037037,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "存在一根 lead screw（丝杠）。",
+      "no": "没有形成 lead screw（丝杠）。",
+      "dimension": "部件与数量",
+      "weight": 0.037037,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "螺旋夹具整体看起来紧凑，本体、夹爪与丝杠驱动集中在较小范围内。",
+      "no": "螺旋夹具整体看起来不紧凑，本体或夹爪相对于丝杠与手柄显得过长过大。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "lever（手柄）呈倾斜形状。",
+      "no": "lever（手柄）未呈倾斜形状（例如为水平或竖直）。",
+      "dimension": "形状与比例",
+      "weight": 0.010714,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "螺旋夹具立于其 lower body 上，lower body 作为底部支撑与放置面接触。",
+      "no": "螺旋夹具未立于其 lower body 上（例如由夹爪或 carriage 直接支撑，lower body 不接触放置面）。",
+      "dimension": "布局与连接",
+      "weight": 0.014894,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "两个夹爪的夹持面相互平行。",
+      "no": "两个夹爪的夹持面不相互平行（至少一个夹爪相对另一个明显倾斜）。",
+      "dimension": "布局与连接",
+      "weight": 0.014894,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "lead screw（丝杠）竖直布置。",
+      "no": "lead screw（丝杠）未竖直布置（例如倾斜或水平），或没有可见的 lead screw。",
+      "dimension": "布局与连接",
+      "weight": 0.014894,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "lead screw（丝杠）呈银色/浅灰色金属外观，看起来像不锈钢。",
+      "no": "lead screw（丝杠）未呈银色/浅灰色金属外观，看起来不像不锈钢（例如呈黑色外观），或没有可见的 lead screw。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "screw、thread 和 hub screw 均呈不锈钢外观（亮银色金属）。",
+      "no": "screw、thread 或 hub screw 中至少一处未呈不锈钢外观（看起来不是亮银色金属）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "lower_pad 的夹持表面呈滚花（密集菱形网格）纹理。",
+      "no": "lower_pad 的夹持表面呈平滑无花纹外观，未见滚花（菱形网格）纹理，或没有 lower_pad。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "knurled band 呈菱形滚花纹理。",
+      "no": "knurled band 不呈菱形滚花纹理（例如直线滚花或平滑），或没有可辨认的 knurled band。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

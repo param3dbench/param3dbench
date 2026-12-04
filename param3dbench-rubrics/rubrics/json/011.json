@@ -1,0 +1,168 @@
+{
+  "case_id": "011",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为一座风化的红色板墙山墙谷仓（Red gambrel barn）：带有雪松木瓦的复折（gambrel）屋顶、挂在钢轨上的双扇推拉门、干草阁楼门、鹅颈灯、檐沟，以及带风向标的百叶式采光塔。",
+      "no": "整体不能识别为带复折屋顶、钢轨双推拉门、干草阁楼门、鹅颈灯、檐沟和百叶采光塔加风向标的红色板墙山墙谷仓，例如关键特征成组缺失或屋顶形制不符。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "barn 有四面墙体。",
+      "no": "barn 不为四面墙体（墙体数量多于或少于四个，或某些墙面缺失）。",
+      "dimension": "部件与数量",
+      "weight": 0.033898,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "屋脊顶部有沿脊线覆盖的脊盖。",
+      "no": "屋脊顶部没有沿脊线覆盖的脊盖（两侧屋面直接相交）。",
+      "dimension": "部件与数量",
+      "weight": 0.023729,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "从俯视图看，barn 的平面轮廓为矩形。",
+      "no": "从俯视图看，barn 的平面轮廓不为矩形（例如 L 形、多边形或带明显凸出体块）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "屋顶下坡明显较陡，坡度接近约 61 度。",
+      "no": "屋顶下坡的坡度不接近约 61 度（明显更平缓或更陡）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "每扇山墙窗的玻璃分格为 2 列 × 2 行（2 x 2 格）。",
+      "no": "没有形成 2 x 2 格的山墙窗特征（例如至少一扇山墙窗分格不是 2 x 2，或山墙窗缺失）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "barn 的墙体坐落在一条环绕底部的基座（plinth）之上。",
+      "no": "barn 没有坐落在基座之上（墙体直接接地，或底部看不到独立的基座带）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "大门门洞位于前墙（gable 端）上。",
+      "no": "大门门洞未位于前墙（例如设在侧墙或后墙），或前墙上没有门洞。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "基座（plinth）呈混凝土外观，表面为灰色水泥质感。",
+      "no": "基座未呈混凝土外观，例如看起来像砖砌、木板或金属。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "每面墙均呈板材覆面（board-sided）外观，即由竖向木板拼成。",
+      "no": "至少一面墙未呈板材覆面外观（例如为抹灰、砖砌或整片无缝面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "屋面可见阶梯状瓦片层纹理，瓦片按层错落。",
+      "no": "屋面未呈阶梯状瓦片层纹理（例如屋面平滑连续，或瓦片层没有阶梯错落）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "窗玻璃表面可见污痕。",
+      "no": "窗玻璃表面没有可见污痕。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.009917,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.009917,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.009917,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

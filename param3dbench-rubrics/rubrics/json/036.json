@@ -1,0 +1,168 @@
+{
+  "case_id": "036",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带有黑色板面、条纹铰接拍板条和三枚十字头铰链螺钉的 Film clapperboard（production slate）。",
+      "no": "资产整体不能识别为带有黑色板面、条纹铰接拍板条和三枚十字头铰链螺钉的 Film clapperboard（production slate）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "存在上拍板条（stick_upper）。",
+      "no": "不存在上拍板条（stick_upper），即没有形成该部件。",
+      "dimension": "部件与数量",
+      "weight": 0.029851,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "场景中存在一块用于书写的 slate_board（书写板）。",
+      "no": "场景中没有书写板（slate_board），或该部件完全缺失。",
+      "dimension": "部件与数量",
+      "weight": 0.029851,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "存在固定的下拍板条（stick_lower）。",
+      "no": "没有固定的下拍板条（stick_lower）。",
+      "dimension": "部件与数量",
+      "weight": 0.029851,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "slate_board 的板面呈横向比例，宽度明显大于高度。",
+      "no": "slate_board 的板面未呈横向比例（例如宽度不大于高度或呈纵向）。",
+      "dimension": "形状与比例",
+      "weight": 0.018421,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "下拍板条（stick_lower）上的条纹呈斜向。",
+      "no": "下拍板条（stick_lower）上的条纹不是斜向（例如水平或竖直），或没有条纹。",
+      "dimension": "形状与比例",
+      "weight": 0.018421,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "stripes 略微凸起。",
+      "no": "stripes 未略微凸起（例如与拍板条表面齐平或凹陷），或没有可见的 stripes。",
+      "dimension": "形状与比例",
+      "weight": 0.018421,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "slate_board 呈竖立姿态，板面大致竖直。",
+      "no": "slate_board 未呈竖立姿态（例如平放或明显向后倾斜）。",
+      "dimension": "布局与连接",
+      "weight": 0.023729,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "上拍板条（stick_upper）绕其左端的枢轴螺钉转动连接。",
+      "no": "上拍板条（stick_upper）未绕其左端的枢轴螺钉转动连接（例如没有枢轴关系，或转动轴不在左端）。",
+      "dimension": "布局与连接",
+      "weight": 0.023729,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "书写板整体呈现黑色。",
+      "no": "书写板整体不呈现黑色（例如呈灰色、白色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "board 呈黑色亚克力外观。",
+      "no": "board 未呈黑色亚克力外观（例如呈木纹、金属反光或其他非亚克力外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "slate_board 板面可见淡淡擦拭痕迹。",
+      "no": "slate_board 板面没有可见的淡淡擦拭痕迹。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "slate_board 板面看起来覆有一层薄清漆。",
+      "no": "slate_board 板面看起来没有覆有一层薄清漆。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

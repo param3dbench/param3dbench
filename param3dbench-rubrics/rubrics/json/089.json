@@ -1,0 +1,168 @@
+{
+  "case_id": "089",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为黑色粉末涂层钢制的 Kraft paper bag dispenser stand，带有开放式 bag box、一叠平放 kraft bags 以及 box 下方的 hold-down rod dispenser。",
+      "no": "资产整体不可识别为黑色粉末涂层钢制的 Kraft paper bag dispenser stand，或缺少开放式 bag box、一叠平放 kraft bags、box 下方 hold-down rod dispenser 中的关键特征，看不出是同一类纸袋发放架。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "带有底板（base plate）。",
+      "no": "没有形成底板（base plate）。",
+      "dimension": "部件与数量",
+      "weight": 0.01626,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "橡胶脚的数量为 4。",
+      "no": "橡胶脚的数量不为 4（少于或多于四个），或没有可辨认的橡胶脚。",
+      "dimension": "部件与数量",
+      "weight": 0.01626,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "foot_fl、foot_fr、foot_bl、foot_br 四个支脚部件均存在。",
+      "no": "至少缺少 foot_fl、foot_fr、foot_bl、foot_br 中的一个支脚部件，或四个支脚部件均不存在。",
+      "dimension": "部件与数量",
+      "weight": 0.01626,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "底板（base plate）呈矩形。",
+      "no": "底板（base plate）未呈矩形（不是矩形轮廓），或没有形成可辨认的底板。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "post 的横截面为方形（方管截面）。",
+      "no": "post 的横截面不为方形（例如圆形或长宽不等的矩形），或没有可辨认的 post 横截面。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "支架为独立落地式，不依赖墙面或台面固定。",
+      "no": "支架不是独立落地式（例如需要墙面或台面支撑固定，或没有形成独立落地结构）。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "底板（base plate）位于四个橡胶脚上。",
+      "no": "底板（base plate）未位于四个橡胶脚上（例如直接落地、脚数不为四或没有脚），或没有形成底板。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "每个脚呈橡胶外观。",
+      "no": "至少一个脚未呈橡胶外观（看起来不像橡胶，例如硬塑料或金属外观），或没有可辨认的脚。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "bag_box 呈现由薄板折弯成形的板材外观。",
+      "no": "bag_box 未呈现板材外观（例如看起来像实心厚块或铸造实体）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "bag_box、post、base_plate、支架与 dispense_rod 等钢件的黑色涂层呈缎面光泽，能看到柔和而扩散的高光反射。",
+      "no": "这些钢件的黑色涂层不呈缎面光泽：要么呈镜面般的高光反射，要么完全哑光、基本没有高光。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "钢件表面能看到淡淡的较浅色擦痕。",
+      "no": "钢件表面看不到淡淡的较浅色擦痕，涂层颜色均匀一致、没有浅色磨损痕迹。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

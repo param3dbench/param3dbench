@@ -1,0 +1,168 @@
+{
+  "case_id": "091",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带有烟熏透明盖和打印票据的桌面热敏票据打印机。",
+      "no": "资产整体不可识别为带有烟熏透明盖和打印票据的桌面热敏票据打印机（例如主体不像桌面票据打印机，或缺少烟熏透明盖/打印票据使整体类型不符）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "body_shell 外壳存在，并构成设备主体。",
+      "no": "没有形成可辨认的 body_shell 主体外壳（例如主体外壳缺失，或只剩框架与盖）。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "frame_core 由沿机身两侧向上延伸的条、顶部横带，以及承载出纸口的前块共同组成一体。",
+      "no": "frame_core 缺少侧条、顶带或出纸口前块中的至少一项，未见这三部分连成一体化框架。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "机身底部共有四个 rubber_feet。",
+      "no": "机身底部的 rubber_feet 不为四个（多于或少于四个），或底部没有 rubber_feet。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "printer 整体比例紧凑。",
+      "no": "printer 整体比例不紧凑（例如机身轮廓松垮或有大块多余外凸）。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "frame 呈窄条状。",
+      "no": "frame 未呈窄条状（例如为宽大的整块面板），或没有可辨认的 frame。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "lid 由前部转入顶部处为圆角过渡。",
+      "no": "lid 由前部转入顶部处不是圆角过渡（例如为直角或明显折线），或没有可辨认的 lid。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "printer 呈直立放置。",
+      "no": "printer 未呈直立放置（例如倒放、侧躺或明显倾斜）。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "frame 沿两侧向上（向顶部略后倾）、横过盖后并前伸进入带出纸口的前块。",
+      "no": "frame 的走向未同时满足：沿两侧向上（向顶部略后倾）、横过盖后、前伸进入带出纸口的前块；至少一项不成立，或没有可辨认的 frame。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "base band 呈炭灰色外观。",
+      "no": "base band 未呈炭灰色外观（例如呈浅灰、黑色或其他颜色，或没有可判断的 base band）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "housing 外壳呈 ABS 塑料外观。",
+      "no": "housing 外壳未呈 ABS 塑料外观（例如呈明显金属或玻璃质感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "housing 外壳表面为哑光。",
+      "no": "housing 外壳表面不为哑光（呈明显高光或镜面反光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "charcoal plastic 表面为缎面光泽。",
+      "no": "charcoal plastic 表面不为缎面光泽（例如过亮的高光或完全无光的哑面），或没有形成 charcoal plastic 部件。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.015789,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.015789,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

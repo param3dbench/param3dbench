@@ -1,0 +1,168 @@
+{
+  "case_id": "009",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产的整体造型——加盖的球形腹部、两侧云头耳、盖顶镂空云纹与云形钮、三足——使其可识别为 Tripod bronze censer with pierced cloud-scroll lid。",
+      "no": "资产整体无法识别为 Tripod bronze censer with pierced cloud-scroll lid（例如缺少三足或带镂空云纹的盖，整体形态与该器物明显不符）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "香炉恰好由三条腿支撑。",
+      "no": "香炉的腿数不为三条（多于三条或少于三条，或完全没有腿）。",
+      "dimension": "部件与数量",
+      "weight": 0.018182,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "存在香炉腹部（censer_body），即腹部为整个器物中体积最大的鼓形器身。",
+      "no": "没有形成香炉腹部（censer_body），即看不到作为主要容积的鼓形器身。",
+      "dimension": "部件与数量",
+      "weight": 0.018182,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "穹顶存在，且表面布满穿孔镂空。",
+      "no": "穹顶不存在，或穹顶未布满穿孔镂空（基本实心或仅有少量孔洞）。",
+      "dimension": "部件与数量",
+      "weight": 0.018182,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "香炉整体显得低矮敦实，器身宽度与高度接近、并不瘦高。",
+      "no": "香炉整体显得瘦高，高度明显大于器身宽度，不呈低矮比例。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "腹部底面为圆弧形，向下圆滑收拢与三腿相接。",
+      "no": "腹部底面不为圆弧形（例如平底、有明显棱线转折或内凹台阶）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "口沿下方的颈部为短直筒形。",
+      "no": "口沿下方的颈部未呈短直筒形（过长、明显外撇或呈弧形收口）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "censer_body 腹部的最宽处位于其总高度中点略偏上的位置。",
+      "no": "censer_body 腹部的最宽处未位于其总高度中点略偏上的位置（例如位于中点、低于中点或上下等宽）。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "盖子悬出于口沿之上（盖沿外径超出颈部口沿）。",
+      "no": "盖子未悬出于口沿之上（盖沿与口沿齐平或小于口沿）。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "dome（censer_lid_openwork 穹顶）呈金属外观。",
+      "no": "dome（censer_lid_openwork 穹顶）未呈金属外观（看起来不像金属）。",
+      "dimension": "颜色与材质",
+      "weight": 0.08,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "dome 上的开口呈深色。",
+      "no": "dome 上的开口未呈深色（看起来较浅或与周围金属同亮）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "censer_body 腹部的云纹呈凸起浮雕状。",
+      "no": "censer_body 腹部的云纹未呈凸起浮雕状（为平面纹样、凹刻或没有云纹）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "云纹上刻有螺旋线与轮廓线。",
+      "no": "云纹上未刻有螺旋线与轮廓线（缺少螺旋线、缺少轮廓线，或两者都缺）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.014458,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.014458,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

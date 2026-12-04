@@ -1,0 +1,168 @@
+{
+  "case_id": "100",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为一只橄榄色皮革阶梯式四卡位卡夹。",
+      "no": "资产整体无法识别为橄榄色皮革阶梯式四卡位卡夹，例如外形、阶梯结构或四张卡的特征不符。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "图中存在卡夹主体。",
+      "no": "图中没有卡夹主体。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "正面下方有一个开口朝上的前袋结构。",
+      "no": "正面没有形成开口朝上的前袋结构。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "前袋之后有三个阶梯式卡层。",
+      "no": "前袋之后阶梯式卡层的数量不为 3（例如为 2 个、4 个或没有）。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "卡夹整体呈纤细外观。",
+      "no": "卡夹整体不呈纤细外观，例如轮廓显得厚重臃肿。",
+      "dimension": "形状与比例",
+      "weight": 0.02561,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "各皮革层呈扁平片状。",
+      "no": "至少一个皮革层不呈扁平片状，例如明显鼓起或呈厚块状。",
+      "dimension": "形状与比例",
+      "weight": 0.02561,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "卡袋在顶部开口。",
+      "no": "卡袋未在顶部开口（例如顶部封闭，只从侧面或底部开口），或没有卡袋。",
+      "dimension": "形状与比例",
+      "weight": 0.02561,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "卡夹以竖立姿态放置。",
+      "no": "卡夹未以竖立姿态放置，例如平躺或斜倒。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "各皮革层相互叠放成层叠结构。",
+      "no": "皮革层未相互叠放，例如各层并排、分离或散开。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "皮革层呈橄榄绿色光滑皮革外观，可见细纹与柔和光泽。",
+      "no": "皮革层未呈皮革外观（例如呈硬塑料、金属或布面外观），或没有可见皮革层。",
+      "dimension": "颜色与材质",
+      "weight": 0.021538,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "nappa leather 呈橄榄卡其色。",
+      "no": "nappa leather 未呈橄榄卡其色（例如呈棕色、灰黑色或其他色调），没有形成橄榄卡其色皮革外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.021538,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "nappa leather 表面呈光滑外观。",
+      "no": "nappa leather 表面未呈光滑外观（例如明显粗糙、强颗粒感或起绒），没有形成光滑皮革表面。",
+      "dimension": "表面与细节",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "nappa leather 表面可见细微粒面纹理。",
+      "no": "nappa leather 表面没有可见的细微粒面纹理。",
+      "dimension": "表面与细节",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

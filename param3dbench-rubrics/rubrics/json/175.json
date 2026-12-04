@@ -1,0 +1,168 @@
+{
+  "case_id": "175",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 UV baby-bottle sterilizer cabinet。",
+      "no": "资产整体无法识别为 UV baby-bottle sterilizer cabinet。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "foot 数量为 4。",
+      "no": "foot 数量不为 4。",
+      "dimension": "部件与数量",
+      "weight": 0.021505,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "存在 housing 外壳。",
+      "no": "没有形成 housing 外壳。",
+      "dimension": "部件与数量",
+      "weight": 0.021505,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "housing 前部存在开口。",
+      "no": "housing 前部没有开口。",
+      "dimension": "部件与数量",
+      "weight": 0.021505,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "cabinet 为圆角箱形。",
+      "no": "cabinet 不为圆角箱形（例如直角箱形或非箱形），或没有形成可判定的 cabinet。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "steel flange 沿开口边缘呈较窄薄的一条。",
+      "no": "steel flange 沿开口边缘不呈较薄形态（显得宽厚/像厚边框），或没有 steel flange。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "cabinet 为直立放置。",
+      "no": "cabinet 未直立放置（例如倒置或横放），或没有形成可判定的 cabinet。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "door 为侧边铰接（通过侧边铰链与柜体连接）。",
+      "no": "door 不是侧边铰接结构（没有侧边铰链，或没有可识别的 door）。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "each foot 呈橡胶外观。",
+      "no": "至少一个 foot 不呈橡胶外观（例如呈光面硬塑料或金属外观），或没有形成可判定的 foot。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "housing 外壳呈白色。",
+      "no": "housing 外壳不是白色（或没有可识别的 housing 外壳）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "lower front panel 为素面（除电源按钮与发光环的安装处外没有图案或装饰）。",
+      "no": "lower front panel 不为素面（表面有图案/装饰/额外分件线等），或没有 lower front panel。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "power button 外圈的 ring 呈发光效果（可见亮起的蓝色光晕）。",
+      "no": "power button 外圈的 ring 未呈发光效果（没有可见的发光光晕）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

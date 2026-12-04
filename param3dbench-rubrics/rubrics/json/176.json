@@ -1,0 +1,168 @@
+{
+  "case_id": "176",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Refractor telescope on a German equatorial mount（折射望远镜架在德式赤道仪上）。",
+      "no": "资产整体不能被识别为 Refractor telescope on a German equatorial mount（例如缺少折射镜筒、缺少德式赤道仪构型，或主体被替换成其他设备）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "图中存在一台德式赤道仪。",
+      "no": "图中不存在一台德式赤道仪（例如只有普通云台或经纬仪）。",
+      "dimension": "部件与数量",
+      "weight": 0.012195,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "支架下部有一个三脚架（tripod），三条腿着地支撑整个装置。",
+      "no": "支架下部没有三脚架，装置未由三条腿支撑。",
+      "dimension": "部件与数量",
+      "weight": 0.012195,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "upper leg 的数量为 3 条。",
+      "no": "upper leg 的数量不为 3 条（少于三条或多于三条）。",
+      "dimension": "部件与数量",
+      "weight": 0.012195,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "天顶镜（star_diagonal）呈约 90 度的转折，使目镜光轴与主镜筒光轴大致垂直。",
+      "no": "天顶镜（star_diagonal）不为 90 度转折（例如为直视或 45 度），或没有可见的天顶镜。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "counterweight（配重）呈圆柱形。",
+      "no": "counterweight（配重）不为圆柱形（例如呈方块状或其他非圆柱轮廓）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "望远镜安装在赤道仪上。",
+      "no": "望远镜未安装在赤道仪上（例如直接放在地面或仅由三脚架支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "objective cell 位于镜筒内部。",
+      "no": "objective cell 未位于镜筒内部（不在镜筒内，或镜筒内部没有形成该特征）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "望远镜呈白色外观。",
+      "no": "望远镜不为白色外观（例如镜筒主体呈黑色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "望远镜呈折射式光学类型外观（前端为物镜透镜，后端为目镜）。",
+      "no": "望远镜不呈折射式光学类型外观（例如前端没有物镜透镜，或呈现反射式/折反式结构）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "objective lens 呈镀膜外观（可见蓝紫色薄膜反光）。",
+      "no": "objective lens 未呈镀膜外观（没有蓝紫色薄膜反光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "tube、dew shield 与 finder body 的表面有光泽，可见高光反射。",
+      "no": "tube、dew shield 与 finder body 的表面没有光泽，呈哑光状态且不见明显高光。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

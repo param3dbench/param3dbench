@@ -1,0 +1,168 @@
+{
+  "case_id": "095",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看，该资产可识别为一把带车制前把手、橡木楔块和双层钢刨刀的木质平刨。",
+      "no": "整体看，该资产不能识别为一把带车制前把手、橡木楔块和双层钢刨刀的木质平刨（例如缺少关键部件或不是平刨形态）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "木刨的刨体前端存在一个低矮的前段结构。",
+      "no": "木刨的刨体前端没有形成低矮的前段结构。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "颊板（cheek）数量为 2 个。",
+      "no": "颊板（cheek）数量不为 2 个（例如 1 个、3 个或无法辨识）。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "图中同时可见 stock（plane_body）与 front_knob 两个部件。",
+      "no": "图中缺少 stock（plane_body）或 front_knob，未同时形成这两个部件。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "刨子呈完整形态，stock、front_knob、plane_iron、cap_iron 和 wedge 均在位。",
+      "no": "刨子不呈完整形态，至少缺少 stock、front_knob、plane_iron、cap_iron 或 wedge 中的一个主要部件。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "sole 的底面为平面。",
+      "no": "sole 的底面不为平面，例如有明显弯曲、翘曲或凹凸。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "刨子以其平底面朝下放置，sole 接触地面。",
+      "no": "刨子未以其平底面朝下放置，例如侧放、倒放或悬空。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "front knob 安装在前部低段上，并由该前段承托。",
+      "no": "front knob 未由前部低段承托，旋钮缺失或未安装在该前段上。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "刨子主体呈木质外观，可见木纹和木质表面。",
+      "no": "刨子主体不呈木质外观，未见木纹或看起来像金属、塑料。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "stock 呈一块胡桃色硬木的外观。",
+      "no": "stock 不呈一块胡桃色硬木的外观，例如看起来不是整块木料或颜色不为胡桃色。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "stock（plane_body）表面可见长而波浪状的深棕色木纹条纹。",
+      "no": "stock（plane_body）表面没有长而波浪状的深棕色木纹条纹（木纹过直、过淡或缺失）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "表面纹理同时呈现出木纹、孔隙、钢材上的细划痕和氧化斑驳。",
+      "no": "表面纹理没有同时呈现出木纹、孔隙、细划痕和氧化斑驳（至少缺少其中一种）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

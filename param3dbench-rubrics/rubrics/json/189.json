@@ -1,0 +1,168 @@
+{
+  "case_id": "189",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外观可识别为 Engraver ball vise：可见球形台、对置夹爪与独立台式底座。",
+      "no": "整体外观不能识别为 Engraver ball vise：球形台、对置夹爪或独立台式底座等特征未共同形成该工具外观。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "基座的 side frame 数量为 4 个。",
+      "no": "基座的 side frame 数量不为 4 个（例如为 3 个或 5 个，或没有可辨认的 side frame）。",
+      "dimension": "部件与数量",
+      "weight": 0.02439,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "底座脚垫处存在橡胶圆盘（rubber_feet）。",
+      "no": "底座脚垫处没有橡胶圆盘（rubber_feet）。",
+      "dimension": "部件与数量",
+      "weight": 0.02439,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "钳口块（jaw_left、jaw_right）数量为 2。",
+      "no": "钳口块数量不为 2（例如只有 1 个、多于 2 个，或完全没有钳口块）。",
+      "dimension": "部件与数量",
+      "weight": 0.02439,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "top plate 为方形且四角圆角。",
+      "no": "top plate 不为方形且四角圆角（如为圆形、非方形，或方形但角未圆角）。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "base_casting 的 boss（顶板下方凸台）呈圆形。",
+      "no": "base_casting 的 boss（顶板下方凸台）不呈圆形（如为方形、多边形或不规则形）。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "该 engraver's ball vise 为台面式放置，底部以独立底座承放在工作台面上。",
+      "no": "该 engraver's ball vise 不为台面式放置（如呈壁挂、悬吊，或没有可独立承放在工作台面上的底座）。",
+      "dimension": "布局与连接",
+      "weight": 0.011765,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "球虎钳安装在 cast-iron stand 上，二者形成上下承接关系。",
+      "no": "球虎钳未安装在 cast-iron stand 上：图中没有形成球虎钳由 stand 承接的安装关系。",
+      "dimension": "布局与连接",
+      "weight": 0.011765,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "stand 呈铸铁外观：深灰金属质感，表面有砂型铸造的粗糙或麻点感。",
+      "no": "stand 不呈铸铁外观（如呈光洁亮银金属、塑料或木质外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "橡胶圆盘呈黑色。",
+      "no": "橡胶圆盘不为黑色（例如呈灰色、棕色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "描述中列为拉丝与车削钢材的 ball、cup、collar、bearing、neck、jaws、inserts、screws、knobs、boss 均呈全金属光泽。",
+      "no": "上述所列部件中至少一个未呈全金属光泽（呈非金属哑光、塑料感或明显非金属外观）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "车削件表面带同心车削纹。",
+      "no": "车削件表面未带同心车削纹（呈均匀光滑或只有杂乱纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

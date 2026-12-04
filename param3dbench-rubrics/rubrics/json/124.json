@@ -1,0 +1,168 @@
+{
+  "case_id": "124",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为一把带五个长槽的橡木漏铲（slotted oak turner / wooden spatula），铲片与柄之间有车削环箍（collar），末端为带挂孔的长圆柄。",
+      "no": "资产整体不能识别为带五个长槽、车削环箍与带挂孔长圆柄的橡木漏铲（例如更像无槽铲、勺子、刀具或其他器具）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "图中存在一把长柄厨房铲（由铲片与长柄连成一体）。",
+      "no": "图中没有出现长柄厨房铲。",
+      "dimension": "部件与数量",
+      "weight": 0.030769,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "存在一块扁平的铲片（blade），位于柄的前端。",
+      "no": "没有形成铲片（blade），柄前端缺少那块板状工作部分。",
+      "dimension": "部件与数量",
+      "weight": 0.030769,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "存在 handle（连接在 neck 后方的长柄部件）。",
+      "no": "没有形成 handle（neck 后方没有可辨识的长柄部件）。",
+      "dimension": "部件与数量",
+      "weight": 0.030769,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "铲柄为长柄，其长度明显大于铲片部分。",
+      "no": "铲柄不为长柄，即柄长并不明显大于铲片部分（柄很短或几乎没有柄）。",
+      "dimension": "形状与比例",
+      "weight": 0.009375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "blade 工作边的两个角在俯视平面内都做了圆角过渡。",
+      "no": "blade 工作边至少有一个角是尖角，未做圆角过渡，或 blade 没有形成圆角。",
+      "dimension": "形状与比例",
+      "weight": 0.009375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "铲子背面朝下平放在桌面上，铲片大致水平、柄沿桌面方向伸出。",
+      "no": "铲子未以背面朝下的姿态平放在桌面上（例如翻转正面朝下、竖立、斜靠或悬空摆放）。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "各通槽之间按等间距均匀排列。",
+      "no": "至少有一处相邻通槽的间距明显比其他间距宽或窄，通槽并非等间距排列。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "blade 与 handle 呈非金属的电介质外观，表面为漫反射木材质感，没有金属反光。",
+      "no": "至少一个部件呈金属外观（表面有明显金属高光与镜面反射感），而非非金属电介质质感。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "blade 与 handle 的木纹上带有浅金色高光。",
+      "no": "表面没有浅金色高光（高光呈纯白、灰白，或表面整体平淡无明暗层次）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "working edge 呈现略浅且更粗糙的磨损外观。",
+      "no": "working edge 未呈现略浅且更粗糙的磨损外观。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "Blade 和 handle 表面没有标志图案，木面保持素净无商标、无文字。",
+      "no": "Blade 或 handle 表面带有标志图案（例如刻印或印刷的商标、文字、图形标记）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

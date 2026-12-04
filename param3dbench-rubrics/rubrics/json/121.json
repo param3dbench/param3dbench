@@ -1,0 +1,168 @@
+{
+  "case_id": "121",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外形可识别为带条形防滑肋与开槽安装法兰的铝制门槛坡道。",
+      "no": "从整体外形无法识别为带条形防滑肋与开槽安装法兰的铝制门槛坡道（例如缺少斜坡、防滑肋或开槽法兰等特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中只有一个铝挤压型材主体。",
+      "no": "画面中铝挤压型材不为一个（没有形成型材主体，或出现多个独立型材段）。",
+      "dimension": "部件与数量",
+      "weight": 0.031746,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "型材后部设有竖直安装法兰。",
+      "no": "型材后部没有形成竖直安装法兰。",
+      "dimension": "部件与数量",
+      "weight": 0.031746,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "存在一块从法兰向前延伸的斜板。",
+      "no": "不存在一块从法兰向前延伸的斜板。",
+      "dimension": "部件与数量",
+      "weight": 0.031746,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "铝挤压型材主体为直条状。",
+      "no": "铝挤压型材主体不为直条状（例如沿长度方向明显弯曲或折弯成非直线走向）。",
+      "dimension": "形状与比例",
+      "weight": 0.014583,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "斜板呈极轻微的外凸弧形。",
+      "no": "斜板未呈极轻微的外凸弧形（例如呈直线或内凹）。",
+      "dimension": "形状与比例",
+      "weight": 0.014583,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "mounting flange 的顶部与外角均呈柔和圆角。",
+      "no": "mounting flange 的顶部与外角未都呈柔和圆角，至少一处为尖角。",
+      "dimension": "形状与比例",
+      "weight": 0.014583,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "mounting flange 位于斜板的后部。",
+      "no": "mounting flange 未位于斜板的后部（例如位于前部或侧面），或没有可辨认的 mounting flange。",
+      "dimension": "布局与连接",
+      "weight": 0.037838,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "鼻端落在地面平面上。",
+      "no": "鼻端未落在地面平面上（例如悬空或高于地面）。",
+      "dimension": "布局与连接",
+      "weight": 0.037838,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "型材表面呈铝质金属外观（银色或浅灰色金属光泽）。",
+      "no": "型材表面不呈铝质金属外观（例如看起来像塑料、木材或非金属涂层）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "所有可见表面均呈缎面（半哑光）银色金属外观。",
+      "no": "至少一个可见表面不呈缎面银色金属外观（如镜面高光、明显非金属或粗糙无金属感），或没有可见表面。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "smooth band 表面光滑（没有肋纹或明显凹凸）。",
+      "no": "smooth band 表面不为光滑（例如仍带肋纹或明显凹凸），或没有 smooth band。",
+      "dimension": "表面与细节",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "front edge 呈明亮光泽。",
+      "no": "front edge 未呈明亮光泽（表面偏暗或与周围亮度相近），或没有可辨认的 front edge。",
+      "dimension": "表面与细节",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

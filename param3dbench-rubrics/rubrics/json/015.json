@@ -1,0 +1,168 @@
+{
+  "case_id": "015",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Parking barrier gate（自动道闸：黄色道闸柜配红白条纹闸杆）。",
+      "no": "资产整体不可识别为 Parking barrier gate（例如缺少黄色道闸柜或红白条纹闸杆，整体更像其他设备）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "图中存在 cabinet（黄色道闸柜体）。",
+      "no": "图中没有 cabinet（黄色道闸柜体）。",
+      "dimension": "部件与数量",
+      "weight": 0.020833,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "存在 boom（横杆）。",
+      "no": "没有 boom（横杆）。",
+      "dimension": "部件与数量",
+      "weight": 0.020833,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "柜体底部存在钢制底板（base_flange）。",
+      "no": "柜体底部没有钢制底板（base_flange 缺失）。",
+      "dimension": "部件与数量",
+      "weight": 0.020833,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "cabinet 整体较高，高度明显大于其宽度和深度。",
+      "no": "cabinet 并不显得高，高度未明显大于其宽度或深度（例如呈矮宽或接近方形比例）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "hub 呈方形（square）外观。",
+      "no": "hub 不为方形（例如呈圆形或明显非正方形的长方形）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "cabinet 坐落在混凝土基础板上，柜体底部与基础板顶面接触。",
+      "no": "cabinet 未坐落在混凝土基础板上（例如没有基础板，或柜体悬空、直接落地、与基础板分离）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "boom 从 hub 伸出，hub 处为悬臂根部。",
+      "no": "boom 未从 hub 伸出（例如 boom 根部不在 hub 处，或两者分离），或缺少 hub/boom。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "cabinet 主体为黄色。",
+      "no": "cabinet 主体不为黄色（例如为黑、灰、红等其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "cabinet 表面呈钣金钢板外观，可见平整薄板拼合、折边或板缝。",
+      "no": "cabinet 表面不呈钣金钢板外观（例如看起来像厚铸件、厚塑料、木质或整体无缝实体）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "cabinet 前脸的通风口条缝以及各凹陷处因烘焙 AO 而显得比周围黄色表面更暗。",
+      "no": "cabinet 前脸的通风口条缝和各凹陷处没有显得比周围黄色表面更暗（与周围亮度相同甚至更亮，凹陷处没有暗部积聚）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "boom 的底面可见轻微污垢，比顶面显得更脏一些。",
+      "no": "boom 的底面没有可见污垢，整根 boom 表面干净均匀。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

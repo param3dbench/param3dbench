@@ -1,0 +1,168 @@
+{
+  "case_id": "059",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为带编织软管和深橄榄绿色气罐的远程气罐露营燃气炉。",
+      "no": "整体不能识别为带编织软管和深橄榄绿色气罐的远程气罐露营燃气炉（如主体构型或关键组成明显不符）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "图中存在一套完整的落地露营气炉装置，气罐、炉体和连接软管等主要部分齐全。",
+      "no": "没有形成一套完整的落地露营气炉装置（如缺少气罐、炉体或连接软管等主要部分）。",
+      "dimension": "部件与数量",
+      "weight": 0.022727,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "支腿共有 3 条。",
+      "no": "支腿数量不为 3（例如 2 条、4 条或没有支腿）。",
+      "dimension": "部件与数量",
+      "weight": 0.022727,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "整套资产（气罐、编织软管、炉头）共同构成一个整体外轮廓，软管计入其中，整体比例呈宽大于深、深大于高的扁长包络，与描述的整套含软管尺寸相符。",
+      "no": "整套资产的整体外轮廓不包含软管（软管被排除在外或缺失），或其整体比例与整套含软管的尺寸关系明显不符。",
+      "dimension": "部件与数量",
+      "weight": 0.022727,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "气罐呈较高的柱状比例。",
+      "no": "气罐未呈较高的柱状比例（如显得矮胖、扁平或高度与直径接近）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "炉具呈三脚结构。",
+      "no": "炉具未呈三脚结构（例如不是由三条腿支撑的落地结构）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "整套装置立于地面，炉脚和罐底接触同一支撑面。",
+      "no": "整套装置没有立于地面（如悬空、倾倒或未与支撑面接触）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "气罐位于炉体的左侧并稍靠后。",
+      "no": "气罐未位于炉体左侧并稍靠后（如位于右侧、正前方或与炉体前后齐平）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "气罐外观为深橄榄绿色。",
+      "no": "气罐外观不为深橄榄绿色（如呈其他颜色或无色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "stove_hub 呈黑色阳极氧化外观。",
+      "no": "stove_hub 未呈黑色阳极氧化外观（例如不是黑色，或没有黑色缎面金属观感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "软管表面为编织纹理。",
+      "no": "软管表面不为编织纹理（例如光滑、波纹或单一螺旋纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "valve_nut 的外圈表面呈现细密滚花纹理。",
+      "no": "valve_nut 的外圈表面未呈现滚花纹理（例如为光滑面），或没有可辨识的 valve_nut 外圈。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

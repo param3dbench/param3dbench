@@ -1,0 +1,168 @@
+{
+  "case_id": "168",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体上可识别为 Wireless wedge trackpad：一只扁平楔形、带大面积触控面且没有外接线缆的桌面输入设备。",
+      "no": "整体外形不具备 Wireless wedge trackpad 的特征，例如不是扁平楔形触控板形态，或明显不是桌面输入设备。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "touch surface（触控面）存在。",
+      "no": "没有形成 touch surface（触控面）。",
+      "dimension": "部件与数量",
+      "weight": 0.066667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "底面共有 4 个橡胶脚垫。",
+      "no": "橡胶脚垫的数量不为 4（例如 3 个、5 个或其他数量），或底面完全没有橡胶脚垫。",
+      "dimension": "部件与数量",
+      "weight": 0.066667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "触控板整体呈扁平楔形，底面平放而顶面倾斜，前端低、后端高。",
+      "no": "触控板整体不是扁平楔形，例如呈等厚平板、前高后低或明显拱起的不规则形态。",
+      "dimension": "形状与比例",
+      "weight": 0.013125,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "aluminium shell 外观为一体式外壳，周边连续，没有可见的拼合壳体或分隔接缝。",
+      "no": "aluminium shell 没有形成一体式外观，例如周边存在明显接缝，或由多块壳体拼合而成。",
+      "dimension": "形状与比例",
+      "weight": 0.013125,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "每个橡胶脚垫俯视呈圆形。",
+      "no": "至少一个橡胶脚垫俯视不为圆形（例如方形、长条形或不规则形状），或底面没有橡胶脚垫。",
+      "dimension": "形状与比例",
+      "weight": 0.013125,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "aluminium rim 环绕触控面（glass_surface），在触控面四周形成连续边框。",
+      "no": "aluminium rim 未环绕触控面（例如仅在一侧出现或未形成连续边框），或没有可见的 aluminium rim。",
+      "dimension": "布局与连接",
+      "weight": 0.035,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "trackpad 带开关与 USB-C 口的侧壁位于右侧。",
+      "no": "trackpad 带开关与 USB-C 口的侧壁未位于右侧（例如位于左侧或前面），或没有形成该侧壁。",
+      "dimension": "布局与连接",
+      "weight": 0.035,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "橡胶脚垫位于平坦铝底面下方，把外壳微微抬起离开台面。",
+      "no": "至少一个橡胶脚垫未位于平坦铝底面下方（例如装在侧壁或顶面），或底面没有橡胶脚垫。",
+      "dimension": "布局与连接",
+      "weight": 0.035,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "aluminium shell 呈深灰至银灰色的金属外观，表面带有细腻的缎面光泽。",
+      "no": "aluminium shell 不呈金属外观，例如看起来像塑料、玻璃或木纹材质。",
+      "dimension": "颜色与材质",
+      "weight": 0.013548,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "每个橡胶脚垫呈黑色。",
+      "no": "至少一个橡胶脚垫不为黑色（呈浅灰、白色或其他颜色），或底面没有橡胶脚垫。",
+      "dimension": "颜色与材质",
+      "weight": 0.013548,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "外壳为细喷砂缎面光泽。",
+      "no": "外壳不为细喷砂缎面光泽（呈高光镜面、粗糙颗粒感或其他明显不同表面光泽）。",
+      "dimension": "表面与细节",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "顶边倒角为更亮的抛光光泽。",
+      "no": "顶边倒角未为更亮的抛光光泽（与其他外壳表面光泽相同或更暗）。",
+      "dimension": "表面与细节",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

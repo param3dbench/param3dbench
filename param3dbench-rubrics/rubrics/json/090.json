@@ -1,0 +1,168 @@
+{
+  "case_id": "090",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带有炭灰色织物网罩和哑光黑色端盖的三角形紧凑型 soundbar。",
+      "no": "资产整体不能识别为带有炭灰色织物网罩和哑光黑色端盖的三角形紧凑型 soundbar（例如整体外形不是三角形条状、正面没有织物网罩或端盖不是哑光黑色）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "前斜面上覆盖有 grille。",
+      "no": "前斜面上没有覆盖 grille。",
+      "dimension": "部件与数量",
+      "weight": 0.034483,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "声条底面带有 feet（橡胶脚垫条）。",
+      "no": "声条底面没有 feet，底面直接贴地、看不到任何独立脚垫条。",
+      "dimension": "部件与数量",
+      "weight": 0.034483,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "feet 的数量为 2 条。",
+      "no": "feet 的数量不为 2（例如只有 1 条、3 条以上，或完全没有 feet）。",
+      "dimension": "部件与数量",
+      "weight": 0.034483,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "整体呈长三棱柱形。",
+      "no": "整体未呈长三棱柱形（例如端面不是三角形，或机身不沿长度方向呈柱状延伸）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "资产的横截面为圆角三角形。",
+      "no": "资产的横截面未为圆角三角形（例如横截面为矩形、无圆角的尖角三角形或轮廓明显不同）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "lip 较薄。",
+      "no": "lip 不较薄（明显偏厚或宽厚），或没有 lip。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "资产平放在地面上。",
+      "no": "资产未平放在地面上（例如被竖起、悬空或底面没有接触地面）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "grille 几乎覆盖整个前斜面，只在前斜面边缘留下很窄的边框。",
+      "no": "grille 并未几乎覆盖整个前斜面（前斜面有较大面积未被 grille 覆盖），或没有 grille。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "grille 呈深色。",
+      "no": "grille 不呈深色（明显偏浅或发亮），或没有 grille。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "feet 呈黑色橡胶外观（哑光、无金属反光）。",
+      "no": "feet 不呈橡胶外观（例如呈硬塑料的平滑光泽或金属反光），或没有 feet。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "两端的 end cap 呈哑光外观，表面没有强烈镜面高光。",
+      "no": "至少一端的 end cap 未呈哑光外观（例如表面出现强烈镜面高光或明显反光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "两端的 end caps 呈比机身壳体更光滑的缎面质感外观（细腻半哑光，反射柔和不刺眼）。",
+      "no": "两端的 end caps 未呈更光滑的缎面质感外观（例如与机身同为粗哑光、或呈高光泽镜面），或没有可见的 end caps。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

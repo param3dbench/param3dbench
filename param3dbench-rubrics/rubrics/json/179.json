@@ -1,0 +1,168 @@
+{
+  "case_id": "179",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外观可识别为带透明罩的落地式真空包装机（可见透明罩、封口台和落地支架）。",
+      "no": "从整体外观无法识别为带透明罩的落地式真空包装机（例如没有透明罩，或整体不像真空包装机/落地式设备）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "画面中存在一台完整的真空包装机整机。",
+      "no": "画面中没有形成一台完整的真空包装机整机（整机主体缺失或无法辨认）。",
+      "dimension": "部件与数量",
+      "weight": 0.013699,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "存在 hood（罩体）。",
+      "no": "没有形成 hood（罩体）结构。",
+      "dimension": "部件与数量",
+      "weight": 0.013699,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "图中 leg_* post 的数量为四个。",
+      "no": "图中 leg_* post 的数量不为四个。",
+      "dimension": "部件与数量",
+      "weight": 0.013699,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "上壳体顶面呈平面。",
+      "no": "上壳体顶面未呈平面（例如明显弧面、斜面或凹凸不平）。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "hood 的各角柱均为圆形（圆柱状）。",
+      "no": "至少一个 hood 角柱不是圆形（例如方形棱柱），或没有 hood 角柱。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "整机通过脚轮安装支撑（底部可见脚轮承载机架）。",
+      "no": "整机未通过脚轮安装支撑（例如直接由支腿或底框落地，底部没有承载脚轮）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "上壳体的平顶构成封口台（封口台位于上壳体顶部）。",
+      "no": "上壳体平顶未构成封口台（封口台不在上壳体顶部，或上壳体顶部不是封口台）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "整机外表面看起来像不锈钢（浅灰色/银色金属外观）。",
+      "no": "整机外表面看起来不像不锈钢（不是浅灰色/银色金属外观，例如大面积彩色塑料或深色涂层）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "hood 和 filter bowl 呈透明亚克力外观（透明、可透视）。",
+      "no": "hood 或 filter bowl 没有呈透明亚克力外观（例如不透明、半透明、明显着色或呈普通玻璃或塑料外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "hood 呈透明外观，可看穿罩体看到后方或内部结构。",
+      "no": "hood 不呈透明外观（不能看穿），或没有 hood，因而不具备透明罩体特征。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "handle、strut bodies、castor wheels、screen bezel 和 regulator 表面均为缎面光泽。",
+      "no": "至少一个上述部件表面不为缎面光泽（例如呈高光或完全哑光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

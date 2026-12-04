@@ -1,0 +1,168 @@
+{
+  "case_id": "094",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为重型镀锌钢 U 形钉（地面锚固钉）。",
+      "no": "资产整体不可识别为重型镀锌钢 U 形钉（地面锚固钉）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "场景中只有一个 staple。",
+      "no": "场景中 staple 的数量不为一个（没有 staple 或出现不止一个）。",
+      "dimension": "部件与数量",
+      "weight": 0.046512,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "staple 的弯折处数量为两个。",
+      "no": "staple 的弯折处数量不为两个（没有弯折或多于两个）。",
+      "dimension": "部件与数量",
+      "weight": 0.046512,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "staple 整体包含 left leg and point、left bend、crown、right bend、right leg and point。",
+      "no": "staple 未完整包含 left leg and point、left bend、crown、right bend、right leg and point 中的全部部分（至少缺少其中一项，或整体不呈该 U 形组合）。",
+      "dimension": "部件与数量",
+      "weight": 0.046512,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "staple 整体呈 U 形。",
+      "no": "staple 整体不呈 U 形（例如直条形、L 形或闭合矩形框）。",
+      "dimension": "形状与比例",
+      "weight": 0.013291,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "两腿为直线且相互平行。",
+      "no": "并非两腿均为直线且相互平行（至少一条腿不直或两腿不平行；若没有两腿，则未形成该特征）。",
+      "dimension": "形状与比例",
+      "weight": 0.013291,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "两处弯为紧凑的直角弯。",
+      "no": "至少一处弯不是紧凑的直角弯（例如弯曲半径明显过大、角度明显偏离直角或弯部缺失）。",
+      "dimension": "形状与比例",
+      "weight": 0.013291,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "staple 以两个尖端朝下立放。",
+      "no": "staple 未以两个尖端朝下立放（例如横放、倒置或仅一个尖端着地）。",
+      "dimension": "布局与连接",
+      "weight": 0.1,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "两腿顶部由水平直冠连接。",
+      "no": "两腿顶部未由水平直冠连接（例如冠部缺失、弯曲或倾斜，或未连接两腿）。",
+      "dimension": "布局与连接",
+      "weight": 0.1,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "staple 呈由方形钢条弯制而成的钢材外观。",
+      "no": "staple 未呈由方形钢条弯制而成的钢材外观（例如圆棒、塑料或涂漆外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.035,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "staple 呈热浸镀锌钢外观，表面有锌层质感和细碎锌花。",
+      "no": "staple 未呈热浸镀锌钢外观（例如看起来像普通喷漆钢、塑料，或没有锌层、锌花的金属外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.035,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "point 的斜面呈磨制金属外观。",
+      "no": "至少一个 point 的斜面未呈磨制金属外观（例如与杆身一样光亮、没有磨削面，或没有 point）。",
+      "dimension": "表面与细节",
+      "weight": 0.006,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "steel 表面带有细斑点。",
+      "no": "steel 表面没有细斑点（表面均匀无细斑点）。",
+      "dimension": "表面与细节",
+      "weight": 0.006,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "072",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看起来是一台放在两个红木支架上的 21-string guzheng（中国拨弦筝）。",
+      "no": "整体不能识别为放在两个红木支架上的 21-string guzheng（例如缺少长箱形琴体、缺少弦与雁柱，或支架形态完全不符）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "支撑琴体的 trestle stand 数量为 2。",
+      "no": "支撑琴体的 trestle stand 数量不为 2（例如只有 1 个，或多于 2 个）。",
+      "dimension": "部件与数量",
+      "weight": 0.014815,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "琴箱带有侧壁与背板。",
+      "no": "琴箱未同时具备侧壁与背板（例如只有侧壁而背面敞开，或只有背板而无侧壁）。",
+      "dimension": "部件与数量",
+      "weight": 0.014815,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "琴弦共有 21 根。",
+      "no": "琴弦不为 21 根（少于或多于 21 根，或没有可见琴弦）。",
+      "dimension": "部件与数量",
+      "weight": 0.014815,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "琴体呈细长、略收分的箱形。",
+      "no": "琴体未呈细长、略收分的箱形（例如为等宽直条、过短或非箱形容器状）。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "soundboard 呈拱形（横截面向上拱起）。",
+      "no": "soundboard 不为拱形（例如呈平板或横向下凹），或没有形成面板。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "琴体平放在两个支架上。",
+      "no": "琴体未平放在支架上（例如琴体悬空、倾斜搁置、直接落地或与支架分离）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "音孔位于琴箱背板上。",
+      "no": "音孔未位于琴箱背板上（例如开在侧板或面板上），或没有形成音孔。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "琴箱呈实心红木外观。",
+      "no": "琴箱未呈实心红木外观（例如呈浅色木、金属或透明材质外观，或看起来是空心框架）。",
+      "dimension": "颜色与材质",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "每个 movable bridge 均呈深红棕色玫瑰木外观，并可见木纹。",
+      "no": "至少一个 movable bridge 不呈玫瑰木外观（例如漆成黑色或金属色），或没有 movable bridge 可判断。",
+      "dimension": "颜色与材质",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "琴盒（case）表面可见顺长方向延伸的长条状木纹条纹。",
+      "no": "琴盒（case）表面没有顺长方向延伸的长条状木纹条纹（木纹呈细碎、点状或无条纹）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "琴盒（case）表面呈缎面漆外观（反光柔和，不呈高亮镜面）。",
+      "no": "琴盒（case）表面未呈缎面漆外观（呈高亮镜面或完全哑光无漆感）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

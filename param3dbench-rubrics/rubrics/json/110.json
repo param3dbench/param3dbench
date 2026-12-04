@@ -1,0 +1,168 @@
+{
+  "case_id": "110",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为一台液压剪叉升降台：上部为带花纹凸纹的钢板台面与安全黄色边框，中部为 X 形剪叉臂，下部为带网状护栏的底座。",
+      "no": "资产整体无法识别为液压剪叉升降台（例如没有 X 形剪叉臂、没有台面或底座结构与之对应）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "升降台具有完整的整体结构：上部平台、中部剪叉臂组与下部底座框架三层俱全。",
+      "no": "升降台未形成完整的整体结构，平台、剪叉臂组或底座框架中至少一项缺失。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "四角共有 4 个 corner feet。",
+      "no": "corner foot 的数量不为 4（例如少于或多于 4 个）。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "整台升降台上可以看到四个 scissor arm（每个长边各一对，左右两侧成 X 形交叉）。",
+      "no": "scissor arm 的数量不为四个（例如只有一侧成对、或某一侧臂缺失），或整体没有形成成对的 scissor arm。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "平台的俯视轮廓为矩形。",
+      "no": "平台的俯视轮廓不为矩形（例如圆形、梯形或明显不规则形状）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "base frame 的高度相对整机明显低矮。",
+      "no": "base frame 未呈现低矮的比例（例如高度接近平台或形成高大箱体）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "升降台处于升起状态，平台明显抬离底座、升到较高的工作高度。",
+      "no": "升降台未处于升起状态，平台收拢并贴近底座。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "从侧视看，scissor 的交叉点在水平方向上位于中心偏左。",
+      "no": "从侧视看，剪叉交叉点未位于中心偏左（位于中心、中心偏右或没有形成交叉）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "cylinder_rod 呈镀铬的亮银色镜面金属外观，与缸筒的深色涂装形成对比。",
+      "no": "cylinder_rod 不呈镀铬的亮银色镜面金属外观（例如与缸筒一样为深色涂装或哑光灰金属）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "deck 呈深灰色涂漆钢材外观。",
+      "no": "deck 未呈深灰色涂漆钢材外观（如呈裸金属、浅色或其他材质外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "上述部件的炭黑表面有橘皮状起伏纹理，呈细微的凹凸颗粒感而非完全光滑平整。",
+      "no": "上述部件的炭黑表面光滑平整，看不到橘皮状起伏纹理，或这些部件缺失。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "扁豆形花纹顶部比花纹之间的区域更浅、更光滑。",
+      "no": "扁豆形花纹顶部没有比花纹之间的区域更浅、更光滑（颜色和光滑程度一致，或顶部更深更粗糙）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.011215,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.011215,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.011215,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

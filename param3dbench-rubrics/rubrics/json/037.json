@@ -1,0 +1,168 @@
+{
+  "case_id": "037",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外形可识别为黑色吸盘式相机支架：底部为圆形吸盘，中间经活动臂上升，带若干带凹槽的锁紧旋钮，顶部球头上载有方形快拆板与 1/4-20 相机螺丝。",
+      "no": "整体外形不能识别为带活动臂、带凹槽锁紧旋钮和载方形快拆板球头的吸盘式相机支架（例如缺少球头、方形板或活动臂，看起来只是普通吸盘或普通云台）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "图中存在一个相机支架主体，由吸盘底座和向上延伸的支撑结构组成。",
+      "no": "图中没有形成支架主体（例如只有孤立的吸盘或空场景，没有向上延伸的支撑结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.029412,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "底座上方有一个穹顶（conical dome）。",
+      "no": "底座上方没有这样的穹顶。",
+      "dimension": "部件与数量",
+      "weight": 0.029412,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "housing、bracket、lever、arm、block 和两个旋钮均呈现同一黑色尼龙塑料外观，该材料覆盖这些部件。",
+      "no": "至少一个所列部件未呈现该黑色尼龙塑料外观，或这些部件没有形成统一的黑色塑料覆盖。",
+      "dimension": "部件与数量",
+      "weight": 0.029412,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "吸盘直径明显大于其上方的托架和球头部件，整体显得宽大。",
+      "no": "吸盘并不宽大（其直径与上方托架、球头相近或更窄）。",
+      "dimension": "形状与比例",
+      "weight": 0.008333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "suction cup 具有平坦密封面。",
+      "no": "suction cup 未形成平坦密封面（例如贴附面明显弯曲、翘曲或无平坦接触面）。",
+      "dimension": "形状与比例",
+      "weight": 0.008333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "支架立于一个圆形吸盘之上，支撑结构直接坐落在吸盘顶部并向上延伸。",
+      "no": "支架未立于吸盘之上（例如支撑结构直接落在平地、与吸盘分离或没有与吸盘相接）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "angular upright bracket 与 conical dome 连为一体。",
+      "no": "angular upright bracket 与 conical dome 未连为一体（例如两者分开、有明显分件缝或支架未从穹顶一体延伸）。",
+      "dimension": "布局与连接",
+      "weight": 0.022222,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "支架整体呈全黑色，底座、托架、旋钮、球头与快拆板均为黑色，仅顶部相机螺丝和杠杆销呈金属亮色。",
+      "no": "支架整体不为全黑色（除螺丝与销钉外，有底座、托架、旋钮、球头或快拆板呈非黑色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "housing、bracket、lever、arm、block 和两个 knobs 均呈黑色尼龙塑料外观。",
+      "no": "至少一个所列部件未呈黑色尼龙塑料外观（例如发灰、过亮、像金属，或该部件缺失）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "plate_pad 表面带肋纹。",
+      "no": "plate_pad 表面未带肋纹（例如为光滑面或仅有普通颗粒面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "mount_screw 带切削螺纹槽。",
+      "no": "mount_screw 未带切削螺纹槽（例如螺纹为无槽的光滑圆柱或槽形不符）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

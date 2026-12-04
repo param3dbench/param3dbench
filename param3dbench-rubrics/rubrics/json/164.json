@@ -1,0 +1,168 @@
+{
+  "case_id": "164",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 1,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外观可识别为一台 Steel bar rolling mill（钢棒轧机）：有轧机机架、辊系、传动与底座等机器主体。",
+      "no": "从整体外观不能识别为 Steel bar rolling mill（钢棒轧机），未呈现轧机机架、辊系、传动与底座组成的机器主体。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "存在两机架四辊轧机主体：可看到两座轧机机架，且每座机架内呈上下辊组布置。",
+      "no": "没有形成两机架四辊轧机主体：缺少两座机架，或机架内未呈现四辊布置。",
+      "dimension": "部件与数量",
+      "weight": 0.020619,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "图中可见的 roll stand 数量为两个。",
+      "no": "图中可见的 roll stand 数量不为两个（少于两个或多于两个，或完全没有 roll stand）。",
+      "dimension": "部件与数量",
+      "weight": 0.020619,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "存在液压动力单元（hydraulic power unit）。",
+      "no": "没有液压动力单元。",
+      "dimension": "部件与数量",
+      "weight": 0.020619,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "bar（棒材）为空心结构，端面或内孔可见，呈管状。",
+      "no": "bar（棒材）不为空心：可见棒材为实心，或图中没有形成空心棒材特征。",
+      "dimension": "形状与比例",
+      "weight": 0.15,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "rolling mill 为水平布置：机架竖立，轧制线与工作辊、支承辊的轴线均沿水平方向。",
+      "no": "rolling mill 未呈水平布置：整机或轧制线明显倾斜或竖直，工作辊与支承辊轴线不沿水平方向。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "底座框架呈焊接结构：框架梁或板之间为连续拼接，且接缝处无螺栓法兰连接外观。",
+      "no": "底座框架未呈焊接结构：框架梁或板之间不是连续拼接，或接缝处有螺栓法兰连接外观。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "left side guard（左侧黄色护罩）位于轧机左侧进料端。",
+      "no": "left side guard 未位于轧机左侧（例如装在右侧、前方或后方），或图中没有可辨认的左侧护罩。",
+      "dimension": "布局与连接",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "base frame（蓝色焊接底座框架）整体呈蓝色涂装。",
+      "no": "base frame 整体不为蓝色（例如呈灰色、黑色或裸露金属色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "hydraulic power unit 整体呈蓝色。",
+      "no": "hydraulic power unit 不为蓝色（例如呈灰色、黑色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "roll stand 的外表面呈机加工金属表面外观。",
+      "no": "roll stand 的外表面不呈机加工金属表面外观（如粗糙铸造、涂漆或明显非机加工纹理），或没有 roll stand。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "上述蓝色部件的漆面呈高光外观。",
+      "no": "上述蓝色部件中至少一个的漆面未呈高光外观（呈哑光或缺乏高光反射）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.007362,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.007362,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.007362,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

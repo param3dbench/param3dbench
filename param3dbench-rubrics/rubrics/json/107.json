@@ -1,0 +1,168 @@
+{
+  "case_id": "107",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为一项“带修剪叶顶、侧放的鲜胡萝卜”。",
+      "no": "资产整体无法识别为一项“带修剪叶顶、侧放的鲜胡萝卜”（例如看起来像无叶根茎、其他蔬菜或零件）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中胡萝卜的数量为 1。",
+      "no": "画面中胡萝卜的数量不为 1（例如没有胡萝卜，或出现两根及以上相互独立的胡萝卜）。",
+      "dimension": "部件与数量",
+      "weight": 0.042553,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "带有一根主根（taproot）。",
+      "no": "没有形成一根主根（例如只剩叶顶或根体缺失）。",
+      "dimension": "部件与数量",
+      "weight": 0.042553,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "资产在视图中呈现明确的几何实体，并带可见的表面纹理细节。",
+      "no": "资产没有呈现明确的几何实体，或表面没有可见纹理细节。",
+      "dimension": "部件与数量",
+      "weight": 0.042553,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "主根呈细长且逐渐变细的形状。",
+      "no": "主根未呈细长且逐渐变细的形状（例如短粗、粗细基本均匀或末端不尖）。",
+      "dimension": "形状与比例",
+      "weight": 0.014384,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "carrot 的 tail 较细。",
+      "no": "carrot 的 tail 未较细（例如粗细接近主根主体或更粗），或没有可见的 tail。",
+      "dimension": "形状与比例",
+      "weight": 0.014384,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "叶柄（petiole）表面沿纵向有棱。",
+      "no": "叶柄（petiole）表面沿纵向没有棱（呈光滑圆柱状）。",
+      "dimension": "形状与比例",
+      "weight": 0.014384,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "胡萝卜整体呈横躺/侧放姿态平置。",
+      "no": "胡萝卜未呈横躺/侧放姿态平置（例如竖直站立、倒立或明显倾斜悬空）。",
+      "dimension": "布局与连接",
+      "weight": 0.018421,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "主根以其下侧着地放置（下侧朝下接触支撑面方向）。",
+      "no": "主根未以其下侧着地放置（例如以端部支撑、竖立或整体悬空倾斜）。",
+      "dimension": "布局与连接",
+      "weight": 0.018421,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "主根外表为橙色。",
+      "no": "主根外表不为橙色（例如呈白色、黄色或紫红色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.021,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "carrot skin 呈电介质（非金属）外观，表面没有金属反光。",
+      "no": "carrot skin 不呈电介质外观，而呈金属外观（有金属反光）。",
+      "dimension": "颜色与材质",
+      "weight": 0.021,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "carrot_crown（dried leaf-base collar）呈皱褶垫状。",
+      "no": "carrot_crown（dried leaf-base collar）未呈皱褶垫状（例如平整、光滑或不呈垫状），或没有形成该领环。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "carrot skin 表面有大大小小的色调变化。",
+      "no": "carrot skin 表面没有大大小小的色调变化，颜色均匀单一。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

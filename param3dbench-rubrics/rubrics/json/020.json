@@ -1,0 +1,168 @@
+{
+  "case_id": "020",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看起来是一片黄色的盲道导向砖，方形底板上带有五根平行凸起的导向条。",
+      "no": "整体无法识别为黄色盲道导向砖（例如不是黄色，或顶面没有五根平行凸起的导向条）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "存在一块扁平的板状体作为整块砖的基体。",
+      "no": "没有形成板状基体（例如整块砖只剩下凸条或不成片）。",
+      "dimension": "部件与数量",
+      "weight": 0.076923,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "板顶面有五根平行凸起的导向条。",
+      "no": "板顶面的凸起导向条不为五根（多于五根、少于五根或没有）。",
+      "dimension": "部件与数量",
+      "weight": 0.076923,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "板的平面轮廓为方形。",
+      "no": "板的平面轮廓不为方形（例如长方形、圆角过大近似圆形或其他不规则形状）。",
+      "dimension": "形状与比例",
+      "weight": 0.010825,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "板的侧面与顶面交接的边缘平直、棱角锐利。",
+      "no": "板的侧面与顶面交接的边缘不为平直锐利（例如被大倒角、圆钝或波浪状起伏取代）。",
+      "dimension": "形状与比例",
+      "weight": 0.010825,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "各导向条均凸出于砖板表面之上，条顶部明显高于周围板面。",
+      "no": "砖板上的导向条没有凸出于板面（与板面齐平或凹陷），或砖板上没有形成任何凸起的导向条。",
+      "dimension": "形状与比例",
+      "weight": 0.010825,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "各导向条均位于砖板的顶面（朝上的一面）上。",
+      "no": "至少一条导向条未位于砖板顶面（例如出现在侧面或底面上），或砖板上没有可见的导向条。",
+      "dimension": "布局与连接",
+      "weight": 0.023729,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "最外侧两条导向条贴近砖块两侧边，其条中心与砖侧边之间只留一条很窄的平板边带。",
+      "no": "最外侧导向条的中心与砖侧边之间未留出这条窄边带（例如紧贴砖侧面毫无边距，或内缩过多使侧边空白明显过宽），或砖板上没有导向条。",
+      "dimension": "布局与连接",
+      "weight": 0.023729,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "导向条与板在视觉上合并为一个连续封闭的整体，外表面没有开放性断口或分离边。",
+      "no": "导向条与板未在视觉上合并成一个连续封闭的整体（可见分离边、开放断口或分件拼接），或缺少导向条或板。",
+      "dimension": "布局与连接",
+      "weight": 0.023729,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "板看起来呈铸造外观（表面有浇筑成型的细砂颗粒与微小气孔质感）。",
+      "no": "板看起来不呈铸造外观（例如表面光洁如塑料、玻璃或纯平整色块，没有颗粒与气孔质感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.064615,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "material 呈现着色的浇筑混凝土外观。",
+      "no": "material 不呈现着色浇筑混凝土外观（如显得像光滑塑料、金属、上釉陶瓷或未着色灰混凝土）。",
+      "dimension": "颜色与材质",
+      "weight": 0.027692,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "material 表面完全哑光，看不到镜面高光或清晰反射。",
+      "no": "material 表面不为完全哑光（可见明显高光、光泽或环境反射）。",
+      "dimension": "表面与细节",
+      "weight": 0.006,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "五根条的顶面颜色比板面主体略浅，呈被踩踏磨损的外观。",
+      "no": "条的顶面颜色与板面主体相同或更深，没有略浅的磨损外观。",
+      "dimension": "表面与细节",
+      "weight": 0.006,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

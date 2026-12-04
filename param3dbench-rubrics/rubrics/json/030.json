@@ -1,0 +1,168 @@
+{
+  "case_id": "030",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外观可识别为一个实木橡木带盖储物箱（blanket chest / toy box）：低矮的长方箱体、上面平盖、木质框架嵌板侧面。",
+      "no": "整体外观不能识别为实木橡木带盖储物箱，例如看起来像抽屉柜、书架、坐凳或没有盖子的开敞筐。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "chest 可见四个角柱，分别位于箱体的四个角部。",
+      "no": "chest 的角柱数量不为四个（多于或少于四个），或完全没有角柱。",
+      "dimension": "部件与数量",
+      "weight": 0.032258,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "存在由四根角柱、上下横档和面板围合而成的箱体主体（carcass）。",
+      "no": "没有形成箱体主体（carcass），例如缺少围合的角柱、上下横档或面板。",
+      "dimension": "部件与数量",
+      "weight": 0.032258,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "chest 的整体高度相对其宽度明显偏低，呈低矮的长条箱体形态。",
+      "no": "chest 的整体高度并不低矮，例如接近立方体比例或像高柜一样竖向发展。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "每根角柱的棱边呈柔和圆角，边角不锐利。",
+      "no": "至少一根角柱的棱边为锐利直角，没有柔和圆角。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "各 panel 的外表面为平整的平面。",
+      "no": "至少一个 panel 的外表面不是平整平面（例如明显鼓起、凹陷或带凸起装饰）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "chest 各面呈框架与嵌板结构：上下横档和两侧立柱围合，中间的平板相对框架内凹，形成一圈阴影线。",
+      "no": "chest 各面没有形成框架围合嵌板的结构，例如整面为单一平木板，没有内凹的嵌板与阴影线。",
+      "dimension": "布局与连接",
+      "weight": 0.011765,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "角柱从地面一直延伸到盖板底面。",
+      "no": "角柱未从地面延伸到盖板底面（例如上端停在上横档处，或下端未落地）。",
+      "dimension": "布局与连接",
+      "weight": 0.011765,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "butt hinge 呈钢制金属外观。",
+      "no": "butt hinge 未呈钢制金属外观（例如木色、塑料感或深色涂装）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "oak_solid 的可见表面呈浅色天然实心橡木外观。",
+      "no": "oak_solid 的可见表面没有呈浅色天然实心橡木外观（例如被不透明深色漆覆盖、呈明显非木质外观，或不存在可见的 oak_solid 表面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "木材表面呈缎面油饰外观：柔和半光，不是高光也不是全哑。",
+      "no": "木材表面不呈缎面油饰外观（例如明显高光、全哑或厚漆膜）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "木纹纹理在面板表面跨越接缝处保持连续，没有明显错位或断裂。",
+      "no": "木纹在至少一处接缝处出现可见的错位、断裂或不连续。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

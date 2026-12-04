@@ -1,0 +1,168 @@
+{
+  "case_id": "105",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Built-in Rectangular Acrylic Bathtub with Apron Panels（带四周裙板的矩形亚克力浴缸）。",
+      "no": "资产整体不可识别为 Built-in Rectangular Acrylic Bathtub with Apron Panels（例如缺少浴缸主体或缺少四周裙板，无法形成该产品形态）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "存在 tub shell（承接水体的浴缸外壳）。",
+      "no": "没有 tub shell（图中看不到承接水体的浴缸外壳）。",
+      "dimension": "部件与数量",
+      "weight": 0.033333,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "支撑框架中的 cross rail 数量为 2，两根横梁平行横跨。",
+      "no": "支撑框架中的 cross rail 不为 2 根（例如只有 1 根或出现 3 根以上）。",
+      "dimension": "部件与数量",
+      "weight": 0.033333,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "支撑架共有四个 post（立柱）。",
+      "no": "post 的数量不为四个（多于或少于四个），或没有可见的 post。",
+      "dimension": "部件与数量",
+      "weight": 0.033333,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "缸沿为宽而平的边。",
+      "no": "缸沿不为宽而平的边（例如呈窄边、圆管状或明显倾斜）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "deck（台面）上表面为平坦面。",
+      "no": "deck（台面）上表面不是平坦面（存在明显起伏、整体倾斜或非平面造型）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "缸沿坐落在裙板上。",
+      "no": "缸沿未坐落在裙板上（例如缸沿与裙板脱开、悬空，或没有裙板承托）。",
+      "dimension": "布局与连接",
+      "weight": 0.018667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "各 apron panel 均竖直设置。",
+      "no": "至少一个 apron panel 未竖直设置（例如明显倾斜或水平放置），或没有 apron panel。",
+      "dimension": "布局与连接",
+      "weight": 0.018667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "台面内缘的斜面台阶以圆滑过渡滚入盆体，台阶与盆壁之间没有生硬折角。",
+      "no": "台面内缘的台阶与盆体之间为生硬折角或断开的分界，未圆滑过渡进入盆体。",
+      "dimension": "布局与连接",
+      "weight": 0.018667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "浴缸为白色。",
+      "no": "浴缸不为白色（例如整体呈其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.022105,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "tub shell 呈亚克力外观（表面光滑亮泽，有塑料或树脂质感）。",
+      "no": "tub shell 未呈亚克力外观（看起来不像光滑亮泽的塑料或树脂表面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.022105,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "tub shell 的盆底低处有一层轻微缎面雾感，局部光泽低于盆壁且反射更柔和。",
+      "no": "tub shell 的盆底低处没有轻微缎面雾感，盆底低处与盆壁一样清亮或更亮。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "浴缸底部的 leveling feet 表面带有细颗粒纹理。",
+      "no": "浴缸底部的 leveling feet 表面没有细颗粒纹理，呈光滑或明显粗纹表面。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

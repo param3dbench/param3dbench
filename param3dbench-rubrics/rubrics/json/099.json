@@ -1,0 +1,168 @@
+{
+  "case_id": "099",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从多角度观察，资产整体可识别为一只带有铆钉装饰的干邑色皮革横带的木质无后跟木屐。",
+      "no": "从多角度观察，资产整体不能识别为带有铆钉装饰的干邑色皮革横带的木质无后跟木屐（例如主体不是木屐、缺少皮革横带或缺少铆钉装饰）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中可见的木屐数量为 1 只。",
+      "no": "画面中可见的木屐数量不为 1 只（例如为 0 只或多于 1 只）。",
+      "dimension": "部件与数量",
+      "weight": 0.022222,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "资产带有雕刻成型的浅色木质底座。",
+      "no": "资产没有形成雕刻成型的浅色木质底座（例如底座缺失、不是浅色木材外观，或不是雕刻成型的底座）。",
+      "dimension": "部件与数量",
+      "weight": 0.022222,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "鞋头拱顶下方带有一个中空的 toe pocket（腔体）。",
+      "no": "没有形成中空的 toe pocket，鞋头拱顶下方为实心木料。",
+      "dimension": "部件与数量",
+      "weight": 0.022222,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "木屐为无后跟款式，脚后跟区域没有后帮或后跟包裹。",
+      "no": "木屐不为无后跟款式（例如脚后跟区域有后帮或后跟包裹）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "鞋头呈圆拱形隆起。",
+      "no": "鞋头不为圆拱形隆起（例如呈平顶、尖头或无明显拱起）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "band 横跨在脚背（instep）上方，两端落在鞋底两侧。",
+      "no": "band 未横跨脚背上方（例如只贴在一侧、位于鞋头前方或沿鞋口边缘），或没有 band。",
+      "dimension": "布局与连接",
+      "weight": 0.027451,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "vamp_band 通过 studs 钉固在 clog_base 的两侧。",
+      "no": "vamp_band 未钉固在 clog_base 两侧（例如 band 两侧没有 studs，或 band 未贴合底座侧壁），或缺少 band/底座。",
+      "dimension": "布局与连接",
+      "weight": 0.027451,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "vamp_band 平贴于边缘下方的底座侧面。",
+      "no": "vamp_band 未平贴于边缘下方的底座侧面。",
+      "dimension": "布局与连接",
+      "weight": 0.027451,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "底座呈浅色木材外观。",
+      "no": "底座未呈浅色木材外观（例如呈深色木材或其他材质外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.020488,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "clog_base 呈实木外观：可见木纹和生长年轮。",
+      "no": "clog_base 未呈实木外观（例如呈均一塑料或金属感、无木纹），或图中没有 clog_base。",
+      "dimension": "颜色与材质",
+      "weight": 0.020488,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "底座表面具有雕刻木作的外观质感（可见木材纹理及成型曲面）。",
+      "no": "底座表面不具有雕刻木作的外观质感（例如为均匀无纹理的平面或非木作表面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "toe cap 表面看起来光滑。",
+      "no": "toe cap 表面看起来不光滑，例如有明显粗糙纹理、刻痕或凹凸。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

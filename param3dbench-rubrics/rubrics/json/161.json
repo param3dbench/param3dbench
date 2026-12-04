@@ -1,0 +1,168 @@
+{
+  "case_id": "161",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 1,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "该资产整体可识别为双领夹麦克风（Dual lavalier microphone）。",
+      "no": "该资产整体不能识别为双领夹麦克风（Dual lavalier microphone）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "图中存在一套领夹麦克风组。",
+      "no": "图中不存在一套领夹麦克风组。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "麦克风数量为 2 支。",
+      "no": "麦克风数量不为 2 支。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "分线器与线圈之间只有一根线缆。",
+      "no": "分线器与线圈之间的线缆不为一根（例如有两条或多条平行线缆连接分线器与线圈）。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "麦克风组为双头形式。",
+      "no": "麦克风组不为双头形式（例如仅有一个话筒头或无法辨认双头结构）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "线缆呈盘绕状。",
+      "no": "线缆未呈盘绕状（例如拉直、松散垂落或非环形收纳）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "foam windscreen 的顶部为圆形。",
+      "no": "foam windscreen 的顶部不为圆形（例如平顶或尖顶）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "麦克风组立在其自身的盘绕线缆上。",
+      "no": "麦克风组未立在其自身的盘绕线缆上（例如线缆未盘绕或麦克风组没有被自身线缆承托站立）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "每个 capsule head 都被 foam windscreen 覆盖。",
+      "no": "至少一个 capsule head 未被 foam windscreen 覆盖，或没有形成覆盖关系。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "下颚从下方夹持在 holder 下方。",
+      "no": "下颚未从下方夹持 holder（如下颚位于 holder 侧方或上方，或没有下颚）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "microphone body、collar、clip、splitter、strap 与 plug housing 均为黑色。",
+      "no": "microphone body、collar、clip、splitter、strap 与 plug housing 中至少一个未呈黑色（例如偏灰、偏亮或异色），或对应部件没有形成可辨认的黑色外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.021538,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "cable 呈黑色。",
+      "no": "cable 未呈黑色（例如偏灰、偏白或透明），或没有形成可辨认的 cable。",
+      "dimension": "颜色与材质",
+      "weight": 0.021538,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "microphone body、collar、clip、splitter、strap 与 plug housing 的表面呈细腻缎面注塑质感。",
+      "no": "microphone body、collar、clip、splitter、strap 与 plug housing 中至少一个表面不为细腻缎面注塑质感（例如明显高光、粗糙或呈金属拉丝），或对应表面没有形成可辨认的缎面注塑质感。",
+      "dimension": "表面与细节",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.019355,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.019355,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

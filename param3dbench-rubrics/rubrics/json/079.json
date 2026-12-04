@@ -1,0 +1,168 @@
+{
+  "case_id": "079",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为带雕刻数字滑块和箱榫（finger joint）托盘的木质 15 滑块拼图。",
+      "no": "整体不能识别为带雕刻数字滑块和箱榫托盘的木质 15 滑块拼图（例如不是 15 滑块拼图、滑块无数字或托盘无箱榫外观）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "图中存在一个用于围合滑块的 tray。",
+      "no": "图中没有用于围合滑块的 tray（没有形成可辨认的托盘框体）。",
+      "dimension": "部件与数量",
+      "weight": 0.04,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "tile 的数量为 15 个。",
+      "no": "tile 的数量不为 15 个（少于或多于 15 个，或没有可辨认的 tile）。",
+      "dimension": "部件与数量",
+      "weight": 0.04,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "托盘内有一块实心底板。",
+      "no": "托盘内没有实心底板（或底板不呈实心板状）。",
+      "dimension": "部件与数量",
+      "weight": 0.04,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "tray 的外轮廓呈方形。",
+      "no": "tray 的外轮廓不呈方形（如明显长方形、圆形或四角非直角），或没有形成可辨认的 tray。",
+      "dimension": "形状与比例",
+      "weight": 0.021875,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "托盘的每段壁均为实心，没有镂空、开口或网格结构。",
+      "no": "至少一段壁不是实心（有镂空、开口或网格结构），或没有形成该段壁。",
+      "dimension": "形状与比例",
+      "weight": 0.021875,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "每块 tile 的四角均呈圆角。",
+      "no": "至少一块 tile 的四角不是圆角（呈尖角），或没有 tile。",
+      "dimension": "形状与比例",
+      "weight": 0.021875,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "tiles 按 4 行 x 4 列的网格格位排列。",
+      "no": "tiles 未按 4 行 x 4 列的网格格位排列（行数或列数不对，或排列散乱）。",
+      "dimension": "布局与连接",
+      "weight": 0.025926,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "在 13、14、15 行为前排的朝向下，前排最右侧格位为空。",
+      "no": "在 13、14、15 行为前排的朝向下，前排最右侧格位不为空（该格有 tile），或无法辨认该格位。",
+      "dimension": "布局与连接",
+      "weight": 0.025926,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "整体呈山毛榉木外观。",
+      "no": "整体未呈山毛榉木外观（例如明显像金属、塑料或非木材表面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.013548,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "各 tile 的颜色为浅蜜色。",
+      "no": "至少一个 tile 的颜色不是浅蜜色（如深棕、灰白或高饱和橙色），或没有 tile。",
+      "dimension": "颜色与材质",
+      "weight": 0.013548,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "每个 tile 表面均带编号。",
+      "no": "至少一个 tile 表面未带编号（空白或编号不可辨），或没有任何带编号的 tile。",
+      "dimension": "表面与细节",
+      "weight": 0.008571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "在左侧面和右侧面上可见前壁指接的端面。",
+      "no": "在左侧面或右侧面没有可见的前壁指接端面（例如被遮盖、与壁面难以区分或未形成指接），或没有形成前壁指接。",
+      "dimension": "表面与细节",
+      "weight": 0.008571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

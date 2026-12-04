@@ -1,0 +1,168 @@
+{
+  "case_id": "159",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 3,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 USB audio interface（2 进 2 出桌面录音接口）。",
+      "no": "资产整体不能识别为 USB audio interface（2 进 2 出桌面录音接口），例如缺少音频接口特征或呈现为其他设备。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "橡胶脚数量为 4 个。",
+      "no": "橡胶脚数量不为 4 个（例如少于 4 个或多于 4 个，或没有橡胶脚）。",
+      "dimension": "部件与数量",
+      "weight": 0.035714,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "front panel 上可见 2 个 combo input socket。",
+      "no": "front panel 上 combo input socket 的数量不为 2 个（例如 1 个、3 个或没有该插座）。",
+      "dimension": "部件与数量",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "desktop box 高度较低，呈扁平桌面设备比例。",
+      "no": "desktop box 未呈高度较低的比例（例如高度接近宽度或明显偏厚）。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "每个 combo input socket 均呈圆形。",
+      "no": "至少一个 combo input socket 不呈圆形（例如方形或椭圆），或没有 combo input socket 而未形成圆形特征。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "盒体由四个橡胶脚支撑。",
+      "no": "盒体未由四个橡胶脚支撑（例如没有脚、脚不为橡胶材质外观或数量不为四个）。",
+      "dimension": "布局与连接",
+      "weight": 0.019718,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "前面由亮面红色边框封闭。",
+      "no": "前面未由亮面红色边框封闭（例如没有红色边框或前面未被边框封闭）。",
+      "dimension": "布局与连接",
+      "weight": 0.019718,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "front frame 环绕 front panel 的外缘。",
+      "no": "front frame 未环绕 front panel（例如只位于一侧或未形成闭合包围），或 front panel 缺失而未形成环绕关系。",
+      "dimension": "布局与连接",
+      "weight": 0.019718,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "脚呈黑色橡胶外观。",
+      "no": "脚未呈黑色橡胶外观（例如呈现为硬塑料或金属外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.022105,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "箱体表面呈金属外观，看起来像阳极氧化铝。",
+      "no": "箱体表面未呈金属外观，或看起来不像阳极氧化铝（例如像高光塑料、镜面金属或喷漆表面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.022105,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "rubber feet 为黑色。",
+      "no": "rubber feet 不为黑色（例如呈灰色或其他颜色），或没有可见的脚垫。",
+      "dimension": "颜色与材质",
+      "weight": 0.022105,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "front frame 呈光泽表面，能看到明显高光反射。",
+      "no": "front frame 未呈光泽表面，看起来为哑光或无高光反射。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "front panel 带印刷图案或文字。",
+      "no": "front panel 未带印刷图案或文字（表面为纯色无印刷）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

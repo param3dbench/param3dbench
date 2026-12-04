@@ -1,0 +1,168 @@
+{
+  "case_id": "033",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外观为一个圆形可变 ND（fader）镜头滤镜，带有滚花环以及一根银色拨杆销。",
+      "no": "整体外观不是圆形可变 ND（fader）镜头滤镜，例如呈方形、片状或其他非旋入式滤镜构型，或缺少滚花环与银色拨杆销。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "存在一个位于前端、承载前玻璃的前镜筒（front_cell）环体。",
+      "no": "没有形成前端的前镜筒（front_cell）环体，前端缺少承载前玻璃的环状结构。",
+      "dimension": "部件与数量",
+      "weight": 0.017857,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "滤镜像中段有一个较宽的调节环（rotating_ring），外圈布满粗直滚花齿，是环形主体中最厚的一节。",
+      "no": "滤镜像中段没有那个布满粗直滚花齿的较宽调节环，环体只有前部环和后面的安装环。",
+      "dimension": "部件与数量",
+      "weight": 0.017857,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "玻璃数量为 2 片。",
+      "no": "玻璃数量不为 2 片（例如只有 1 片或可见 3 片及以上，或没有可见玻璃）。",
+      "dimension": "部件与数量",
+      "weight": 0.017857,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "滤镜外形为圆形。",
+      "no": "滤镜外形不为圆形，例如呈方形、多边形或椭圆形轮廓。",
+      "dimension": "形状与比例",
+      "weight": 0.020588,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "前部环圈带有平的阶梯状压圈，压圈呈平面并向内形成台阶。",
+      "no": "前部环圈没有平的阶梯状压圈，压圈不是平的阶梯状，或没有压圈结构。",
+      "dimension": "形状与比例",
+      "weight": 0.020588,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "玻璃周围的内挡唇较细窄。",
+      "no": "内挡唇并不细窄，例如较宽厚，或玻璃周围没有内挡唇。",
+      "dimension": "形状与比例",
+      "weight": 0.020588,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "滤镜后部带有一圈外螺纹，可通过旋入方式安装到镜头上。",
+      "no": "滤镜没有外螺纹，后部为光滑环面或其他非螺纹结构，不能旋入安装。",
+      "dimension": "布局与连接",
+      "weight": 0.0175,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "玻璃面朝向画面的前方。",
+      "no": "玻璃面未朝向前方，例如朝向后侧或朝向侧面。",
+      "dimension": "布局与连接",
+      "weight": 0.0175,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "环绕玻璃的环体呈黑色。",
+      "no": "环绕玻璃的环体不呈黑色，例如呈银色、灰色或其他浅色。",
+      "dimension": "颜色与材质",
+      "weight": 0.031111,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "三个环均呈黑色阳极氧化铝外观。",
+      "no": "至少一个环不呈黑色阳极氧化铝外观（例如颜色明显偏灰、偏亮或呈其他材质外观），或无法辨认出三个环。",
+      "dimension": "颜色与材质",
+      "weight": 0.031111,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "前缘为细密滚花。",
+      "no": "前缘不是细密滚花，例如为光滑面或粗疏齿。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "fader ring（调节环）的外缘为粗直滚花。",
+      "no": "fader ring（调节环）的外缘不为粗直滚花（例如为光滑面或细密滚花）。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

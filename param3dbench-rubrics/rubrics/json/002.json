@@ -1,0 +1,168 @@
+{
+  "case_id": "002",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 1,
+    "颜色与材质": 3,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可以识别为一座带看守人小屋、坐落于层叠花岗岩小岛上的海岸灯塔。",
+      "no": "资产整体不能识别为一座带看守人小屋、坐落于层叠花岗岩小岛上的海岸灯塔。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "场景中存在 terrain tile。",
+      "no": "场景中没有 terrain tile。",
+      "dimension": "部件与数量",
+      "weight": 0.020408,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "岛屿周围存在一片水体（sea_water），构成场景中的海面。",
+      "no": "岛屿周围没有水体（sea_water），岛体直接暴露在空背景中。",
+      "dimension": "部件与数量",
+      "weight": 0.020408,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "场景中存在 keeper's cottage（守塔人小屋），有独立的墙体与屋顶体量。",
+      "no": "场景中没有 keeper's cottage（守塔人小屋）的独立墙体与屋顶体量。",
+      "dimension": "部件与数量",
+      "weight": 0.020408,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "terrain tile 的轮廓为圆角方形。",
+      "no": "terrain tile 的轮廓不为圆角方形。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "小岛由层叠的水平石板构成。",
+      "no": "小岛不是由层叠的水平石板构成。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "cottage 与 tower 相连，二者墙体或屋顶有可见接触。",
+      "no": "cottage 与 tower 未相连，二者之间存在可见间隙或彼此独立分开。",
+      "dimension": "布局与连接",
+      "weight": 0.2,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "lighthouse_tower 的塔身外表面呈白色（刷白）外观。",
+      "no": "lighthouse_tower 的塔身外表面不呈白色（刷白）外观，而是其他颜色的表面。",
+      "dimension": "颜色与材质",
+      "weight": 0.014483,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "lamp_lens 呈琥珀色。",
+      "no": "lamp_lens 未呈琥珀色（如透明无色、白色、蓝色或其他颜色），或没有 lamp_lens。",
+      "dimension": "颜色与材质",
+      "weight": 0.014483,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "离岸较远的水体呈深青绿色。",
+      "no": "离岸较远的水体不呈深青绿色。",
+      "dimension": "颜色与材质",
+      "weight": 0.014483,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "sea_water 呈半透明，透过水面能看到下方的岩石与浅滩。",
+      "no": "sea_water 不呈半透明，水面为不透明实体，看不到水下岩石或浅滩。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "台阶的踏步与踢面表面可见赭色与锈色的污渍。",
+      "no": "台阶的踏步与踢面表面没有赭色与锈色污渍，色泽均匀干净。",
+      "dimension": "表面与细节",
+      "weight": 0.012,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.011215,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.011215,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.011215,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

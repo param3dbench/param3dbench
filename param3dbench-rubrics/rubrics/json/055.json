@@ -1,0 +1,168 @@
+{
+  "case_id": "055",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为缠绕黑色电力电缆的木质电缆盘（Wooden cable drum wound with black power cable）。",
+      "no": "资产整体不可识别为缠绕黑色电力电缆的木质电缆盘（例如整体是别的物件，或木质盘体与黑色电缆缺一，看不出是绕线的电缆盘）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "图中存在一个电缆盘。",
+      "no": "图中没有电缆盘（看不到由两侧圆形法兰和中间绕线筒身构成的盘状卷线体）。",
+      "dimension": "部件与数量",
+      "weight": 0.022989,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "每个法兰都由两层木板叠合而成，正面看得到外层板，其下还能看到走向不同的内层板。",
+      "no": "至少一个法兰不是由两层木板叠合而成，例如只有单层板或看不出叠合的双层结构。",
+      "dimension": "部件与数量",
+      "weight": 0.022989,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "两个法兰之间有一个木桶（drum_barrel）作为卷筒，透过中心孔可见其桶身内壁。",
+      "no": "两个法兰之间没有木桶，透过中心孔看不到桶身内壁（直接看到另一侧或空腔）。",
+      "dimension": "部件与数量",
+      "weight": 0.022989,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "每个法兰均为圆形。",
+      "no": "至少一个法兰不为圆形（例如呈方形、多边形或轮廓明显非圆）。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "木桶为空心筒状，中心孔贯通，桶壁围成中空内腔。",
+      "no": "木桶不是空心，内部被实心木料填满，中心孔处看不到中空内腔。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "电缆盘竖直立在其两个圆形法兰的轮缘上（法兰外缘触地，盘体立放）。",
+      "no": "电缆盘未竖直立在法兰轮缘上（例如平躺、悬空或由其他部位支撑触地）。",
+      "dimension": "布局与连接",
+      "weight": 0.011765,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "电缆外层螺旋的两端向下转入下一层，端头没入下方绕层中。",
+      "no": "电缆外层螺旋的两端没有向下转入下一层（例如两端停在最外层表面、向外翘起或悬空）。",
+      "dimension": "布局与连接",
+      "weight": 0.011765,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "电缆呈黑色。",
+      "no": "电缆不呈黑色（例如呈灰色、棕色或其他非黑色调）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "法兰的木板呈松木外观，为浅蜜色木材，带有顺板的木纹与少量小深色节子。",
+      "no": "法兰的木板不呈松木外观，例如呈现为纯色无纹理表面、金属或塑料质感，看不出木纹与节子。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "木板沿长度方向有平切年轮条纹与拱形纹。",
+      "no": "木板沿长度方向没有平切年轮条纹与拱形纹（木纹呈直纹、杂乱纹或近乎无纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "木板呈原木哑光表面。",
+      "no": "木板不呈原木哑光表面（例如呈亮光清漆、覆膜或明显反光表面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "074",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带象牙色按钮、镍银色包边和皮质手带的乌木班多钮手风琴。",
+      "no": "资产整体无法识别为带象牙色按钮、镍银色包边和皮质手带的乌木班多钮手风琴，例如整体不是手风琴构型，或缺少这些显著外观特征。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "场景中存在一台班多钮手风琴。",
+      "no": "场景中不存在班多钮手风琴。",
+      "dimension": "部件与数量",
+      "weight": 0.020202,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "端箱数量为 2。",
+      "no": "端箱数量不为 2，例如只有 1 个或多于 2 个。",
+      "dimension": "部件与数量",
+      "weight": 0.020202,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "两个端盒的框架之间设有 bellows。",
+      "no": "两个端盒的框架之间没有形成 bellows 这一连接部件。",
+      "dimension": "部件与数量",
+      "weight": 0.020202,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "端箱的底面为平面。",
+      "no": "端箱的底面不是平面，例如鼓起、倾斜或没有可辨认的底面。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "每块侧板均带斜面（侧板边缘呈斜切或倒角外观）。",
+      "no": "至少一块侧板不带斜面（呈直角边缘或整面平直无斜切）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "手风琴以两个端箱的平底面朝下平放在地面上。",
+      "no": "手风琴未以两个端箱的平底面朝下平放，例如直立、侧翻或悬空。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "风箱沿 X 轴方向展开。",
+      "no": "风箱未沿 X 轴方向展开，例如沿 Y 轴或斜向展开。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "每个端箱的外壳均呈现木质外观，能看出木纹或木质表面。",
+      "no": "至少一个端箱的外壳不呈木质外观（例如像纯黑塑料或金属壳），或没有可识别的端箱外壳。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "cases、frames 和 end boards 的颜色为近黑色。",
+      "no": "cases、frames 或 end boards 的颜色不为近黑色（例如为中棕、红棕或浅木色），或这些部件缺失无法判断颜色。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "cases、frames 和 end boards 表面有红褐色直纹，宽度不一，沿端板向上延伸并绕过箱体侧面。",
+      "no": "cases、frames 或 end boards 表面没有形成宽度不一的红褐色直纹（例如木纹为零散斑块、旋涡纹或完全均匀无纹理），或这些部件缺失。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "木纹、镶嵌边带与 bellows paper 图案在接缝处均未出现拉伸变形。",
+      "no": "木纹、镶嵌边带或 bellows paper 图案中至少一项在接缝处出现明显拉伸变形。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

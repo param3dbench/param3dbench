@@ -1,0 +1,168 @@
+{
+  "case_id": "125",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Polished steel gorget with laminated pauldrons, brass rivets and leather arm straps (asset_B_10_H_085, version 1.0.0)。",
+      "no": "资产整体不可识别为 Polished steel gorget with laminated pauldrons, brass rivets and leather arm straps (asset_B_10_H_085, version 1.0.0)，例如缺少护颈、层叠护肩、铆钉或皮革臂带等关键识别特征。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "图中存在由护颈和连接护肩组成的 neck-and-shoulder harness。",
+      "no": "图中没有形成 neck-and-shoulder harness，例如缺少护颈或缺少两侧护肩主体。",
+      "dimension": "部件与数量",
+      "weight": 0.025641,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "顶部可见一个立领（collar）。",
+      "no": "顶部没有立领（collar）。",
+      "dimension": "部件与数量",
+      "weight": 0.025641,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "有一块 front plate（前胸板）位于颈环下方。",
+      "no": "没有一块 front plate（前胸板）位于颈环下方。",
+      "dimension": "部件与数量",
+      "weight": 0.025641,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "collar 的顶部开口和环体呈圆形或近圆形。",
+      "no": "collar 的顶部开口和环体不呈圆形或近圆形，例如方形、多边形或没有形成立领。",
+      "dimension": "形状与比例",
+      "weight": 0.008824,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "每个 neck ring（颈环）都呈阶梯状叠压外观。",
+      "no": "至少一个 neck ring（颈环）未呈阶梯状叠压外观（例如为单一平直环或排列不成阶梯）。",
+      "dimension": "形状与比例",
+      "weight": 0.008824,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "collar 位于护颈护肩结构的顶部，连接在胸甲板上方。",
+      "no": "collar 未位于护颈护肩结构的顶部，例如偏在侧面、下缘，或没有形成顶部立领。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "左右 pauldron（肩甲）分别悬挂在各侧肩部。",
+      "no": "至少一侧 pauldron（肩甲）未悬挂在该侧肩部（例如位置偏移或没有肩甲）。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "护颈护肩整体呈亮钢材质外观。",
+      "no": "护颈护肩整体不呈亮钢材质外观，例如呈暗色、非金属或塑料质感。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "每片 pauldron（肩甲）呈层压结构外观（由多层甲片叠压组成）。",
+      "no": "每片 pauldron（肩甲）不呈层压结构外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "strap_left 和 strap_right 的皮革边缘都呈现较深的抛光色，比皮带主体更深、更亮。",
+      "no": "至少一条 strap 的边缘没有呈现较深的抛光色，边缘与皮带主体同色或更浅。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "表面凹坑、压痕、边线和皮革纹理在接缝处保持连续，没有明显拉伸或断裂。",
+      "no": "至少一处接缝处的凹坑、压痕、边线或皮革纹理出现拉伸或断裂。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

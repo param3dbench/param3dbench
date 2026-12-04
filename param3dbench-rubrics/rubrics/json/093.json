@@ -1,0 +1,168 @@
+{
+  "case_id": "093",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外观可识别为 Engine-driven chaff cutter (forage chopper) on a four-wheel steel frame（asset 09_H_063，version 1.0.0）。",
+      "no": "整体外观不可识别为 Engine-driven chaff cutter (forage chopper) on a four-wheel steel frame（asset 09_H_063，version 1.0.0）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "图中存在农用铡草机（farm chaff cutter）。",
+      "no": "图中没有农用铡草机（farm chaff cutter）。",
+      "dimension": "部件与数量",
+      "weight": 0.012658,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "整机的车轮数量为四个。",
+      "no": "整机的车轮数量不为四个。",
+      "dimension": "部件与数量",
+      "weight": 0.012658,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "tyres 与 V-belt 均存在。",
+      "no": "tyres 与 V-belt 未均存在（至少一个缺失）。",
+      "dimension": "部件与数量",
+      "weight": 0.012658,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "frame 的梁、腿和横撑由方形或矩形截面的管材构成。",
+      "no": "frame 的梁、腿和横撑未由方形或矩形截面管材构成（例如为圆管、角钢或实心型材）。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "cutter drum housing 的壳体呈箱形。",
+      "no": "cutter drum housing 的壳体未呈现箱形（例如呈圆筒形或开放式框架），或没有形成箱形的 cutter drum housing。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "feed tray 为敞口，顶部没有封闭盖板。",
+      "no": "feed tray 不呈敞口，顶部被盖板或其他结构封闭。",
+      "dimension": "形状与比例",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "farm chaff cutter 安装在带轮支架（wheeled stand）上。",
+      "no": "farm chaff cutter 未安装在带轮支架上（例如直接落地或装在无轮底座上）。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "frame 在左侧切刀下方的一段高度高于右侧发动机下方的一段。",
+      "no": "frame 在左侧切刀下方的一段高度未高于右侧发动机下方的一段（等高或更低）。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "farm chaff cutter 的机身主体呈绿色。",
+      "no": "farm chaff cutter 的机身主体不呈绿色（例如呈红色、蓝色或金属原色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各 wheel rim 呈绿色。",
+      "no": "至少一个 wheel rim 不为绿色，或没有可见的 wheel rim。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "farm chaff cutter 的外表面呈涂漆外观。",
+      "no": "farm chaff cutter 的外表面未呈涂漆外观（例如主要钢制部位呈裸露金属或未处理表面）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "engine 的曲轴箱、气缸散热片与前盖表面有铸造气孔。",
+      "no": "engine 的曲轴箱、气缸散热片与前盖表面没有铸造气孔（看起来平滑无气孔）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 49,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 50,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

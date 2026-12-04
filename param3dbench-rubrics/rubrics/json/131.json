@@ -1,0 +1,168 @@
+{
+  "case_id": "131",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Aged-silver penannular brooch with a trumpet-headed pin and five chain drops with figure plaques and coins（做旧银色开口环胸针，带喇叭头长针和五条链坠，链坠含人物饰牌与钱币）。",
+      "no": "资产整体不可识别为 Aged-silver penannular brooch with a trumpet-headed pin and five chain drops with figure plaques and coins（例如缺少开口环、喇叭头长针、五条链坠、人物饰牌或钱币等关键特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "brooch_ring 上可区分的 band 数量为三条。",
+      "no": "brooch_ring 上可区分的 band 数量不为三条。",
+      "dimension": "部件与数量",
+      "weight": 0.020619,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "该 brooch 带有一根 pin（brooch_pin）。",
+      "no": "该 brooch 没有 pin（brooch_pin）。",
+      "dimension": "部件与数量",
+      "weight": 0.020619,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "brooch_ring 的同心带中有一条内圈带（inner band），位于最靠近中央孔的位置。",
+      "no": "没有形成内圈带：靠近中央孔处缺少第三条同心带（只有外圈和中圈两条带）。",
+      "dimension": "部件与数量",
+      "weight": 0.020619,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "penannular ring 为扁平形状，呈扁平环带而不是粗圆环或球状体。",
+      "no": "penannular ring 不为扁平形状，例如呈粗圆环、管状或球状体。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "三条 band 在径向上形成高低或厚薄变化的阶梯状轮廓。",
+      "no": "三条 band 的轮廓未形成阶梯状（例如齐平或平滑连续），或没有可辨的三条 band。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "penannular ring 的开口位于右上方。",
+      "no": "penannular ring 的开口未位于右上方，例如位于上方、右侧、左上方或其他方位，或环没有开口。",
+      "dimension": "布局与连接",
+      "weight": 0.014894,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "长针斜向横跨环的正面。",
+      "no": "长针未斜向横跨环的正面，例如平行于某条轴线、从背面穿过或未横跨环面。",
+      "dimension": "布局与连接",
+      "weight": 0.014894,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "每条链均从吊眼垂直向下悬挂。",
+      "no": "至少一条链未从吊眼垂直向下悬挂（例如明显斜向一侧或未从吊眼引出）。",
+      "dimension": "布局与连接",
+      "weight": 0.014894,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "整体呈做旧纯银外观。",
+      "no": "整体未呈做旧纯银外观（例如过于光亮均匀，或呈其他金属、非金属外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "轮辋、边缘与销杆均呈冷白银色。",
+      "no": "轮辋、边缘与销杆中至少一处未呈冷白银色（例如偏暖黄、偏灰暗或与凹槽同为深黑）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "轮辋、边缘与销杆均呈抛光磨损光泽，表面有较亮的磨亮高光。",
+      "no": "轮辋、边缘与销杆中至少一处未呈抛光磨损光泽（例如完全哑光、粗糙或与凹槽一样暗）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "内圈带上刻有多行短符文笔画构成的纹样。",
+      "no": "内圈带没有多行短符文笔画纹样（表面为光面或仅有其他几何纹样），或没有内圈带。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

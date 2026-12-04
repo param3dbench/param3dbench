@@ -1,0 +1,168 @@
+{
+  "case_id": "081",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外观可识别为带有中央触摸屏控制单元和 LED 顶棚的智能包裹柜。",
+      "no": "整体外观不能识别为带有中央触摸屏控制单元和 LED 顶棚的智能包裹柜（例如缺少中央触摸屏或顶棚下没有 LED 照明，看起来像普通储物柜或其他设备）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "画面中存在储物柜体。",
+      "no": "画面中没有形成储物柜体。",
+      "dimension": "部件与数量",
+      "weight": 0.014815,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "正面由左到右分为 4 列（左侧一列门、中央控制单元、右侧两列门）。",
+      "no": "正面未分为 4 列（列数不为 4，或无法辨认出 4 列结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.014815,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "宽列包含 7 扇横向格门。",
+      "no": "宽列包含的横向格门不为 7 扇（少于或多于 7 扇）。",
+      "dimension": "部件与数量",
+      "weight": 0.014815,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "顶棚的顶面为平顶。",
+      "no": "顶棚的顶面不为平顶（例如弧面、斜面或没有平顶面）。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "各 compartment door 均呈横向长方形（左右宽度大于上下高度）。",
+      "no": "至少一扇 compartment door 未呈横向长方形（例如上下高度大于左右宽度，或呈正方形/竖向长方形）。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "两条窄门列均比左侧宽门列窄。",
+      "no": "至少一条窄门列不比左侧宽门列窄（宽度与左侧宽门列相近或更宽）。",
+      "dimension": "形状与比例",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "柜体为独立落地放置，底部由支脚支撑在地面上。",
+      "no": "柜体不是独立落地放置（例如悬挂、嵌入墙体或没有落地支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "door_c1_r1 位于其所在门列的顶部。",
+      "no": "door_c1_r1 未位于其所在门列的顶部（例如位于该列中部或底部）。",
+      "dimension": "布局与连接",
+      "weight": 0.015385,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "柜体左右两侧的 side panel 呈钢材外观（灰色金属钣金质感）。",
+      "no": "柜体左右两侧的 side panel 未呈钢材外观（例如呈木质、塑料或非金属涂装外观），或根本没有 side panel。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "back panel 呈钢材外观，具有灰色金属质感。",
+      "no": "back panel 未呈钢材外观（例如呈非金属或木质外观），或没有 back panel。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "carcass、side panels、canopy、plinth、mullions、back panel 与 rails 的表面为缎面光泽。",
+      "no": "至少一个所列部件的表面不为缎面光泽，或所列部件整体没有形成缎面光泽。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "touch_screen 的屏幕表面覆有光泽涂层，看上去是光滑、带高光反射的亮面。",
+      "no": "touch_screen 的屏幕表面没有光泽涂层外观，看上去是哑光、无反光的平面。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.015789,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.015789,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "137",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为 External gear pump training rig with cutaway pump, electric motor, stainless tank and instrumented pipe circuit。",
+      "no": "整体不可识别为该 External gear pump training rig with cutaway pump, electric motor, stainless tank and instrumented pipe circuit（例如缺少可见的 cutaway 泵、电机、不锈钢 tank 或带仪表管路等关键组合）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "图中存在一块 base plate。",
+      "no": "图中没有形成 base plate。",
+      "dimension": "部件与数量",
+      "weight": 0.019048,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "tank 下方的 stand-offs 数量为 4 个。",
+      "no": "tank 下方的 stand-offs 数量不为 4 个（多于或少于四个），或完全没有 stand-offs。",
+      "dimension": "部件与数量",
+      "weight": 0.019048,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "齿轮腔内共有两个 spur gear。",
+      "no": "齿轮腔内 spur gear 的数量不为两个（例如只有一个、三个或更多），或没有可见的 spur gear。",
+      "dimension": "部件与数量",
+      "weight": 0.019048,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "该泵试验台呈台式尺寸。",
+      "no": "该泵试验台不为台式尺寸（整体比例明显为大型落地机组，不能作为台面设备）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "tank 的顶部呈敞开式结构（罐口敞开，顶部由可移开的 lid 覆盖而非一体封闭）。",
+      "no": "tank 的顶部未呈敞开式结构（罐口被一体封闭，或没有可开启的敞开开口）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "base plate 坐落在四个 levelling feet 上。",
+      "no": "base plate 未坐落在四个 levelling feet 上（例如调平脚数量不是四个，或底板没有由这些脚支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "从正面看，tank 位于整套装置的左侧。",
+      "no": "从正面看，tank 未位于整套装置的左侧（例如在右侧或中部）。",
+      "dimension": "布局与连接",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "base plate 呈不锈钢外观。",
+      "no": "base plate 未呈不锈钢外观（例如看起来像涂漆碳钢、塑料或木材），或没有可见的 base plate。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "调平脚呈黑色。",
+      "no": "调平脚未呈黑色（例如为灰色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "base plate 表面呈拉丝纹理。",
+      "no": "base plate 表面未呈拉丝纹理（表面为镜面、均匀哑光或无明显方向性纹理），或没有可见的 base plate 表面。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "rotameter tube 与 gauge glass 为透明。",
+      "no": "rotameter tube 或 gauge glass 不为透明（例如不透明、半透明或缺失），或两者没有形成透明效果。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.008889,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.008889,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.008889,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

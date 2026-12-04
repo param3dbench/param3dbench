@@ -1,0 +1,168 @@
+{
+  "case_id": "058",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带椭圆形主环、上端软眼、下端带 thimble 的眼环、压接 ferrule 和黄色带 latch 眼钩的四腿钢丝绳吊具（Four-leg steel wire rope sling）。",
+      "no": "资产整体不能识别为带椭圆形主环、上端软眼、下端带 thimble 的眼环、压接 ferrule 和黄色带 latch 眼钩的四腿钢丝绳吊具，例如缺少钢丝绳腿、ferrule 或带 latch 的眼钩，或整体构型是其他吊具。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "顶部主环（master link）的数量为 1 个。",
+      "no": "顶部主环的数量不为 1 个（例如没有主环，或有两个及以上并排的主环）。",
+      "dimension": "部件与数量",
+      "weight": 0.022989,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "存在 rope leg 部件：从上方环件向下延伸的钢丝绳腿。",
+      "no": "没有形成 rope leg 部件，看不到从上方环件向下延伸的钢丝绳腿。",
+      "dimension": "部件与数量",
+      "weight": 0.022989,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "每个 hook 都有一个深碗状部分（bowl）。",
+      "no": "至少一个 hook 没有形成碗状部分（bowl 缺失或仅为平板/直线段）。",
+      "dimension": "部件与数量",
+      "weight": 0.022989,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "主环（master link）呈椭圆形（长圆形）。",
+      "no": "主环（master link）不呈椭圆形（例如为圆环形、方形或三角形）。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "每条 rope leg 为一根连续的六股右捻钢丝绳，表面可见多股螺旋缠绕的纹路。",
+      "no": "至少一条 rope leg 不是连续单根的六股右捻绳（如由多段拼接、平行钢丝束或辫状编织构成，或螺旋方向明显为左捻），或表面看不出分股螺旋纹路。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "整个吊具悬挂在主环（master link）上，四条绳腿均由主环承载下垂。",
+      "no": "吊具没有悬挂在主环上，例如绳腿未与主环连接，或主环未处于承载吊具的位置。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "每个 eye hook 的钩碗最低处刚好接触地面，既不悬空也不陷入地面以下。",
+      "no": "至少一个 eye hook 的钩碗没有刚好接触地面（例如明显悬在地面之上，或陷到地面平面以下），或根本没有 eye hook。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "主环（master link）呈黄色。",
+      "no": "主环（master link）不呈黄色（例如为银色金属色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "绳腿呈钢丝绳材料外观，可见多股钢丝捻绕的纹理。",
+      "no": "绳腿不呈钢丝绳材料外观（例如看起来像光滑圆杆、链条或织带），或看不到捻股纹理。",
+      "dimension": "颜色与材质",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "master link、rings、hooks 的黄色表面带有极薄缎面清漆的柔和半哑光泽。",
+      "no": "master link、rings、hooks 的黄色表面没有极薄缎面清漆的柔和半哑光泽（例如呈高光镜面或完全哑光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "绳索股线、漆面磨损边缘与合模线等图案保持一致的尺寸，并在表面连续延伸，跨接缝处没有可见的断跳。",
+      "no": "绳索股线、漆面磨损边缘或合模线等图案在表面出现可见的尺寸突变或错位断跳（例如股线纹路突然变粗、错开半格或中途中断）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

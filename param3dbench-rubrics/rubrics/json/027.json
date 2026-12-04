@@ -1,0 +1,168 @@
+{
+  "case_id": "027",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "该资产整体可识别为带折叠桌的竖式壁床（Single wall bed with fold-out desk），并呈半打开状态。",
+      "no": "该资产整体不能识别为带折叠桌的竖式壁床，或未呈半打开状态（例如完全闭合、完全展开或看不到折叠桌）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "cabinet 的 side panel 数量为 2。",
+      "no": "side panel 数量不为 2（例如只有一块、三块或更多，或看不到成对的侧板）。",
+      "dimension": "部件与数量",
+      "weight": 0.02381,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "柜体底部存在基座箱体（base box）。",
+      "no": "柜体底部没有形成基座箱体（base box 缺失）。",
+      "dimension": "部件与数量",
+      "weight": 0.02381,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "床架上带有一张床垫。",
+      "no": "床架上没有床垫。",
+      "dimension": "部件与数量",
+      "weight": 0.02381,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "cabinet 整体呈偏高、窄而高的竖向柜体形态。",
+      "no": "cabinet 整体不呈偏高形态（例如高度与宽度接近或看起来偏矮）。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "基座箱体前板为无装饰的平板。",
+      "no": "基座箱体前板不是无装饰的平板（带有装饰或凹凸造型），或没有形成该前板。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "top panel 搭放在两侧 side panel 之上，顶板覆盖两块侧板的顶端，侧板顶面不高于顶板顶面。",
+      "no": "top panel 未搭放在两侧 side panel 之上，例如顶板夹在两块侧板之间、被侧板顶端包住，或外侧看不见顶板盖过侧板的搭接关系。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "柜内搁板上方形成一个开放格间。",
+      "no": "柜内搁板上方没有形成开放格间，或开放格间不在搁板上方。",
+      "dimension": "布局与连接",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "cabinet 呈浅色橡木外观。",
+      "no": "cabinet 未呈浅色橡木外观（例如颜色明显偏深、偏白或纹理不像浅色橡木）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "床的床架（frame）呈钢材外观。",
+      "no": "床的床架不呈钢材外观（例如呈木质或塑料外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "oak_veneer 的饰面呈平切木纹外观。",
+      "no": "oak_veneer 的饰面未呈平切木纹外观（木纹不是平切特征）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "各 side panel 与 back panel 的 oak 木纹均呈竖向。",
+      "no": "至少一个 side panel 或 back panel 的 oak 木纹未呈竖向，或这些板件未形成竖向木纹特征。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

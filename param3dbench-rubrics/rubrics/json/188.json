@@ -1,0 +1,168 @@
+{
+  "case_id": "188",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Rotary Indexing Hand Punch：一台带手扳杠杆、立柱冲头和圆形分度工作台的台式冲压机。",
+      "no": "资产整体无法识别为 Rotary Indexing Hand Punch（例如看不到手扳杠杆与立柱冲头，或看不到圆形分度工作台，整体呈其他类型设备的形态）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "支腿数量为四个。",
+      "no": "支腿数量不为四个（多于或少于四个，或整机没有支腿）。",
+      "dimension": "部件与数量",
+      "weight": 0.014085,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "底座后部立有一根 C 形 column。",
+      "no": "底座后部没有立起 C 形 column。",
+      "dimension": "部件与数量",
+      "weight": 0.014085,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "机器带有一个分度台（index table）。",
+      "no": "机器没有分度台（index table）。",
+      "dimension": "部件与数量",
+      "weight": 0.014085,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "base 的主体轮廓呈梯形，上窄下宽、两侧边向外张开。",
+      "no": "base 的主体轮廓不为梯形（例如上下等宽的方正矩形块、圆形或不规则轮廓）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "各 foot pad 均为扁平状。",
+      "no": "至少一个 foot pad 不为扁平状，或没有 foot pad。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "该 punch press 为台面式放置：底座小巧并带四个平脚垫，整机可直接置于工作台面上使用。",
+      "no": "该 punch press 并非台面式放置（例如为落地式大机座、无台面支撑结构，或缺少可直接放于台面的底座与脚垫）。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "clevis head 位于 column 的顶部前端。",
+      "no": "clevis head 未位于 column 的顶部前端（例如位于立柱中部、后方，或没有 clevis head）。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "base 呈铸铁材质外观，具有厚重铸造件的体量感与坚实表面。",
+      "no": "base 不呈铸铁材质外观（例如呈薄板钣金或塑料的轻薄外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "column 呈铸造外观。",
+      "no": "column 不呈铸造外观（例如看起来像光滑钣金或机加工金属），或没有 column。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "clevis head 表面呈亮面光泽。",
+      "no": "clevis head 表面未呈亮面光泽（例如呈哑光、暗色，或没有 clevis head）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "thumb knob 与 index knob 的握持表面均可见滚花纹理（细密直纹或网纹）。",
+      "no": "至少一个 thumb knob 或 index knob 的握持表面未见滚花纹理，呈光滑或普通圆柱面；或相应旋钮不存在。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.027273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

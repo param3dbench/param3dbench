@@ -1,0 +1,168 @@
+{
+  "case_id": "098",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Bikepacking full-frame bag：黑色 ripstop 织物、带 velcro 绑带、侧板已拉开并向外翻开，内部为灰色内衬并有两个隔板。",
+      "no": "资产整体不能识别为该 Bikepacking full-frame bag（例如缺少翻开侧板、灰色内衬或两个隔板等关键识别特征，或看起来是另一类包）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "bag_shell 由后侧板与绕整圈延伸的侧围（gusset）构成，前侧敞开。",
+      "no": "bag_shell 没有形成后侧板加整圈侧围的结构（例如只有单层板、或侧围未绕成一圈、或前侧也封闭）。",
+      "dimension": "部件与数量",
+      "weight": 0.022222,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "图中存在 bag body（包体主体）。",
+      "no": "图中没有 bag body（包体主体）。",
+      "dimension": "部件与数量",
+      "weight": 0.022222,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "bag 的轮廓呈扁平四边形。",
+      "no": "bag 的轮廓不呈扁平四边形（例如轮廓为三角形、圆形或明显鼓胀非扁平）。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "包体的 down tube 边（前侧斜边）较长。",
+      "no": "包体的 down tube 边（前侧斜边）不较长（例如明显短于后边或顶边）。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "侧板摆开后形成的开口呈楔形。",
+      "no": "侧板摆开后形成的开口未呈楔形，例如呈等宽缝隙或缺少楔形收窄。",
+      "dimension": "形状与比例",
+      "weight": 0.013636,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "bag 以安装朝向呈现（顶边水平、后侧边竖直，前侧斜边较长）。",
+      "no": "bag 未以安装朝向呈现（例如整体倒置、旋转到顶边倾斜或随意斜放）。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "side panel 以座管边为转轴位置向外摆开。",
+      "no": "side panel 未以座管边为转轴位置，例如从其他边缘摆开，或没有形成绕座管边的转轴。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "包体呈织物外观。",
+      "no": "包体不呈织物外观（例如看起来像硬质塑料壳、金属或光滑无纹理的硬表面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "外壳与边缘为近黑色。",
+      "no": "外壳或边缘不为近黑色（例如中灰、浅灰或彩色），或没有形成该颜色。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "外壳与边缘的表面呈哑光外观，反射柔和，没有明显镜面高光。",
+      "no": "外壳与边缘未呈哑光外观（例如出现明显镜面反光或过强高光），或二者没有形成可判断的哑光表面。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "网格、缝线和拉链齿在可见 UV 接缝处保持连续，没有明显错位或断裂。",
+      "no": "至少一处网格、缝线或拉链齿在可见 UV 接缝处出现明显错位、断裂或不连续。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

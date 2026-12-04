@@ -1,0 +1,168 @@
+{
+  "case_id": "006",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带卷起帆布篷的木制市集手推车。",
+      "no": "资产整体不能识别为带卷起帆布篷的木制市集手推车（例如缺少手推车主体、缺少卷起帆布篷，或整体看起来像其他器物）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "辐条轮数量为 2。",
+      "no": "辐条轮数量不为 2（例如只有 1 个、3 个、4 个，或没有可辨认的辐条轮）。",
+      "dimension": "部件与数量",
+      "weight": 0.0125,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "corner post 共有 4 根。",
+      "no": "corner post 不为 4 根（少于 4 根或多于 4 根），或没有 corner post。",
+      "dimension": "部件与数量",
+      "weight": 0.0125,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "cart 上方存在 canopy frame（顶棚框架）。",
+      "no": "cart 上方没有 canopy frame（顶部没有框架结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.0125,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "box 为敞开的矩形板条箱。",
+      "no": "box 未形成敞开的矩形板条箱（例如上口封闭、轮廓不是矩形，或侧壁不是板条构造）。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "每个轮子相对于箱体都显得尺寸较大。",
+      "no": "至少一个轮子相对于箱体显得尺寸不大（偏小）。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "box 由两个大辐条轮承托。",
+      "no": "box 未由两个大辐条轮承托（例如轮子不承托箱体，或承托箱体的不是大辐条轮）。",
+      "dimension": "布局与连接",
+      "weight": 0.009524,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "轮子位于轮端下方。",
+      "no": "轮子未位于轮端下方（例如位于手柄端下方或箱体中部）。",
+      "dimension": "布局与连接",
+      "weight": 0.009524,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "corner posts 向上延伸至 canopy frame 并与之连接。",
+      "no": "至少一根 corner post 未向上延伸至 canopy frame（如止于箱体上沿、与框架脱开），或没有 corner post 与 canopy frame 形成该连接。",
+      "dimension": "布局与连接",
+      "weight": 0.009524,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "车轮的铁质轮箍（tyre）呈黑色。",
+      "no": "车轮的铁质轮箍（tyre）不为黑色（例如呈亮银色、红褐色或与木料相近的浅色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "canopy 的 canvas 呈米色（cream）。",
+      "no": "canopy 的 canvas 不呈米色（例如偏白、偏灰或其他颜色），或没有可见的 canvas。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "每块木板的木纹都沿板长方向延伸。",
+      "no": "至少一块木板的木纹未沿板长方向延伸（如横向或斜向）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "spokes 上可见的木纹沿辐条长度方向（径向）延伸。",
+      "no": "至少一个 spoke 上的木纹未沿径向延伸，或 spokes 上没有形成沿径向的木纹。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 49,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

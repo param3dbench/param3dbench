@@ -1,0 +1,168 @@
+{
+  "case_id": "046",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为成人氧气面罩，带有银色金属外观鼻夹、绿色弹性头带和盘绕的氧气管。",
+      "no": "资产整体不能被识别为成人氧气面罩（例如缺少面罩主体、头带或盘绕氧气管等关键特征，或明显是其他器械）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "氧气管盘成的线圈共有 4 圈。",
+      "no": "氧气管盘成的线圈不为 4 圈（圈数不是 4，或没有形成可辨认的线圈）。",
+      "dimension": "部件与数量",
+      "weight": 0.021212,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "面罩同时包含外壳和通气片（带孔圆盘）。",
+      "no": "面罩没有同时包含外壳和通气片（缺少外壳或缺少通气片）。",
+      "dimension": "部件与数量",
+      "weight": 0.030303,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "face mask 整体呈水滴形轮廓（鼻部较窄、颊部较宽）。",
+      "no": "face mask 未呈水滴形轮廓（例如呈圆形、方形或其他不规则外形，或没有 face mask）。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "接口凸台呈圆柱形。",
+      "no": "接口凸台不为圆柱形（例如呈方柱形、锥形或不规则形状）。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "oxygen_tube 为空心管（管壁围成可见的孔道）。",
+      "no": "oxygen_tube 不为空心管（例如为实心管或实心条），或没有 oxygen_tube。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "face mask 立放，并略微向后倾斜。",
+      "no": "face mask 未略微向后倾斜（例如竖直立放、向前倾斜或未立放）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "port connector 接入氧气管盘成的线圈。",
+      "no": "port connector 未接入氧气管盘成的线圈（例如接口空置，或氧气管与接口分离）。",
+      "dimension": "布局与连接",
+      "weight": 0.013333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "mask_shell 呈 PVC 材料外观（水透、略带蓝绿调的硬质透明塑料感）。",
+      "no": "mask_shell 未呈 PVC 材料外观（例如看起来像不透明塑料、金属或乳白塑料）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "mask_pvc 呈水透 PVC 外观（高透明，可透见后方）。",
+      "no": "mask_pvc 未呈水透 PVC 外观（例如不透明、明显雾化，或看起来像浓色塑料）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "swivel_connector 呈磨砂质感表面（半透、无明显镜面反射）。",
+      "no": "swivel_connector 不为磨砂质感（表面光滑、高光锐利、呈透明玻璃状）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "mask_pvc 为光泽表面。",
+      "no": "mask_pvc 不为光泽表面（例如呈哑光、发雾或高粗糙度外观）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012903,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

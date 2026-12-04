@@ -1,0 +1,168 @@
+{
+  "case_id": "152",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带浮雕地图、玻璃罩、灯架和触摸平板的互动地形沙盘展台。",
+      "no": "资产整体无法识别为带浮雕地图、玻璃罩、灯架和触摸平板的互动地形沙盘展台。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "地图上方设有倒 U 形灯架，灯架横跨地图并由两侧支撑。",
+      "no": "地图上方未设有倒 U 形灯架，未形成该构件。",
+      "dimension": "部件与数量",
+      "weight": 0.013889,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "存在 countertop。",
+      "no": "没有 countertop。",
+      "dimension": "部件与数量",
+      "weight": 0.013889,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "存在 relief map block（抬升的地形模型块）。",
+      "no": "没有 relief map block（地图井内为空，或只有平面图形而没有地形模型块）。",
+      "dimension": "部件与数量",
+      "weight": 0.013889,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "展柜呈矩形轮廓。",
+      "no": "展柜不呈矩形轮廓。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "lamp gantry 呈倒 U 形，横梁由两侧立柱支撑。",
+      "no": "lamp gantry 未呈倒 U 形（例如只有横梁没有两侧立柱、为直线单杆，或没有 lamp gantry）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "展柜承托下沉式浮雕地图，浮雕地图位于展柜台面围合的凹槽内。",
+      "no": "展柜未承托下沉式浮雕地图，未形成该承托关系。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "front rim、side rims 与 back rim 围绕矩形 map well 连续布置。",
+      "no": "front rim、side rims 与 back rim 中至少一个未围绕矩形 map well，或没有形成围绕 map well 的边框。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "玻璃罩呈透明玻璃外观，能透视到下方的浮雕地图。",
+      "no": "玻璃罩不呈透明玻璃外观，未形成透明玻璃观感。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "玻璃罩呈透明玻璃外观，可以透过它看到内部地形。",
+      "no": "玻璃罩不呈透明玻璃外观（例如不透明、严重雾化或有色遮挡）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "countertop 表面呈现缎面光泽（反光柔和，不是镜面高光）。",
+      "no": "countertop 表面未呈现缎面光泽（例如呈镜面高光，或完全哑光而无缎面感）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "countertop 表面颜色有柔和变化（可见轻微深浅或色相过渡）。",
+      "no": "countertop 表面颜色没有柔和变化（呈单一均匀颜色）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

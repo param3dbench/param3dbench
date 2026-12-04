@@ -1,0 +1,168 @@
+{
+  "case_id": "097",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带中心 peg 的开槽木圆盘（Slotted wooden disc with centre peg）。",
+      "no": "资产整体不能识别为带中心 peg 的开槽木圆盘（例如缺少圆盘、缺少中心 peg，或没有沿边缘的开槽结构）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "中心带有一个车削木销（dowel peg）。",
+      "no": "中心没有一个车削木销（dowel peg）。",
+      "dimension": "部件与数量",
+      "weight": 0.066667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "构成 disc 的木板数量为 1。",
+      "no": "构成 disc 的木板数量不为 1（例如可见多块木板拼接）。",
+      "dimension": "部件与数量",
+      "weight": 0.066667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "disc 的俯视轮廓为圆形。",
+      "no": "disc 的俯视轮廓不为圆形（如椭圆、多边形），或没有 disc。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "每个 slot 的两侧边互相平行。",
+      "no": "至少一个 slot 的两侧边不平行（呈楔形收窄或张开），或没有可辨认的 slot。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "各径向槽沿 disc 圆周均匀分布。",
+      "no": "至少一个径向槽与其余槽的角间距明显不同，或没有形成沿圆周分布的径向槽。",
+      "dimension": "布局与连接",
+      "weight": 0.026923,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "各外缘片段在 slot 内端之外仍由实心中心连成一体。",
+      "no": "至少一个外缘片段与实心中心断开/分离，或圆盘没有形成由实心中心连接各外缘片段的结构。",
+      "dimension": "布局与连接",
+      "weight": 0.026923,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "collar 位于圆盘的中心。",
+      "no": "collar 未位于圆盘中心（明显偏置），或没有 collar。",
+      "dimension": "布局与连接",
+      "weight": 0.026923,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "disc 表面呈实木外观，可见木纹和木质色泽。",
+      "no": "disc 表面不呈实木外观（如纯色塑料、金属外观），或没有 disc。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "disc 的颜色为蜜色至金褐色。",
+      "no": "disc 的颜色不为蜜色至金褐色（例如偏红、偏灰或偏深棕）。",
+      "dimension": "颜色与材质",
+      "weight": 0.017143,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "disc 所用木板呈 flat-sawn 弦切纹理。",
+      "no": "disc 所用木板未呈 flat-sawn 弦切纹理（例如纹理呈端面年轮或明显径切窄直纹）。",
+      "dimension": "表面与细节",
+      "weight": 0.005455,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "peg 的木纹沿其长度方向延伸。",
+      "no": "peg 的木纹未沿其长度方向延伸（例如呈横向、环向或杂乱走向），或 peg 上没有可辨认的木纹。",
+      "dimension": "表面与细节",
+      "weight": 0.005455,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

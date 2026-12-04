@@ -1,0 +1,168 @@
+{
+  "case_id": "077",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 3,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Handpan（钢制手鼓）。",
+      "no": "资产整体不能识别为 Handpan（钢制手鼓），例如看起来像其他物体或缺少手鼓的基本形制。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "画面中存在一个手鼓。",
+      "no": "画面中不存在手鼓。",
+      "dimension": "部件与数量",
+      "weight": 0.045455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "手鼓由两个壳体（上壳与下壳）组成。",
+      "no": "手鼓的壳体数量不为两个（例如只有一个壳体或超过两个壳体），或没有可分辨的壳体。",
+      "dimension": "部件与数量",
+      "weight": 0.045455,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "手鼓整体轮廓为飞碟形，上下鼓起且中部外扩。",
+      "no": "手鼓整体轮廓不为飞碟形（例如呈圆柱形、方盒形或单碗形），或没有形成手鼓轮廓。",
+      "dimension": "形状与比例",
+      "weight": 0.009375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "top shell 在靠近接缝处较陡，向顶部 crown 逐渐变平缓。",
+      "no": "top shell 未呈现“接缝上方陡、向顶部渐平”的轮廓（例如整体等斜率、接缝处平缓或顶部继续陡峭）。",
+      "dimension": "形状与比例",
+      "weight": 0.009375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "两个壳体沿边缘对边缘相接，接缝位于手鼓中部外圈。",
+      "no": "两个壳体未沿边缘对边缘相接（例如上下壳套接或以其他方式连接），或没有可分辨的两个壳体。",
+      "dimension": "布局与连接",
+      "weight": 0.019178,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "各音场均环绕 ding 分布。",
+      "no": "至少一个音场未环绕 ding 分布（例如未围绕 ding 布置），或没有音场。",
+      "dimension": "布局与连接",
+      "weight": 0.019178,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各部件（top_shell、bottom_shell、rim_band）之间没有相互穿插，接缝处只是贴合或由护圈覆盖。",
+      "no": "至少一个部件与另一部件发生可见穿插，例如护圈穿入壳体，或上下壳互相穿出。",
+      "dimension": "布局与连接",
+      "weight": 0.019178,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "手鼓的金属壳体呈钢材外观，带有拉丝金属反光。",
+      "no": "手鼓的金属壳体不呈钢材外观（例如看起来像塑料、陶瓷或木材），或没有金属壳体。",
+      "dimension": "颜色与材质",
+      "weight": 0.018667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "壳体金属呈渗氮钢外观：深色调的哑光金属表面，带柔和的缎面反光而非镜面镀铬感。",
+      "no": "壳体金属不呈渗氮钢外观，看起来像亮银镜面不锈钢、镀铬或涂漆的非金属表面。",
+      "dimension": "颜色与材质",
+      "weight": 0.018667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "壳体金属呈暖灰至青铜棕的色调。",
+      "no": "壳体金属的色调不为暖灰至青铜棕，例如偏冷银白、蓝灰或鲜艳彩色。",
+      "dimension": "颜色与材质",
+      "weight": 0.018667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "bottom_shell 外表面为素面，未见音场、凹坑等起伏。",
+      "no": "bottom_shell 外表面不为素面（出现音场、凹坑或类似顶壳的装饰性起伏）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "壳体金属表面有细密的同心拉丝纹理，沿圆周方向形成连续的细线痕。",
+      "no": "壳体金属表面没有细密同心拉丝纹理，例如呈完全光滑无痕或杂乱无序的划痕。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

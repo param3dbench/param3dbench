@@ -1,0 +1,168 @@
+{
+  "case_id": "155",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为一台桶式干湿两用吸尘器（wet and dry canister vacuum cleaner），具有带轮底座、透明桶身、电机头、软管与吸杆。",
+      "no": "资产整体不能识别为桶式干湿两用吸尘器，例如缺少桶身与电机头的组合，或外形属于其他类型的清洁器具。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "场景中存在一台桶式干湿两用吸尘器（wet and dry vacuum cleaner）。",
+      "no": "场景中不存在任何桶式干湿两用吸尘器。",
+      "dimension": "部件与数量",
+      "weight": 0.012579,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "图中可见一个 cartridge filter（滤芯）。",
+      "no": "图中没有 cartridge filter（滤芯）。",
+      "dimension": "部件与数量",
+      "weight": 0.012579,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "rear wheel 的数量为 2。",
+      "no": "rear wheel 的数量不为 2（例如为 0、1、3 或更多）。",
+      "dimension": "部件与数量",
+      "weight": 0.012579,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "吸尘器主体为桶式造型，即机身由较矮的圆筒形桶身和顶盖组成。",
+      "no": "吸尘器主体不为桶式造型，例如为细长立式或手持式机身。",
+      "dimension": "形状与比例",
+      "weight": 0.05,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "带轮底座在俯视方向为圆形轮廓。",
+      "no": "带轮底座在俯视方向不为圆形轮廓，例如为矩形或多边形。",
+      "dimension": "形状与比例",
+      "weight": 0.05,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "软管（hose）和吸杆（wand）已安装连接在吸尘器上，软管一端接机身进气口，另一端接入吸杆手柄，吸杆下端接吸头。",
+      "no": "软管或吸杆未安装连接在吸尘器上，例如软管或吸杆散落放置、与机身脱开，或缺少其中一件。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "轮式底座承托着集尘桶。",
+      "no": "轮式底座未承托集尘桶。",
+      "dimension": "布局与连接",
+      "weight": 0.018182,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "带轮底座呈深灰色外观。",
+      "no": "带轮底座不呈深灰色外观，例如为浅灰色、白色或其他明显不同的颜色。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "集尘桶呈透明外观。",
+      "no": "集尘桶未呈透明外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "hose 的表面呈波纹状（可见连续环状肋）。",
+      "no": "hose 的表面未呈波纹状（没有 hose，或外壁不是连续环状肋）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "canister 为透明。",
+      "no": "canister 不为透明（呈不透明或半透明到看不清内部），或 canister 缺失而未形成该特征。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

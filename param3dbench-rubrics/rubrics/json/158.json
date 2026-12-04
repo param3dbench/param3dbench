@@ -1,0 +1,168 @@
+{
+  "case_id": "158",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体外观可识别为一台照片打印机（Photo printing machine），具备进纸、打印小车和输出托盘等关键特征。",
+      "no": "资产整体外观无法识别为照片打印机，或缺少进纸、打印小车、输出托盘等关键特征，看起来更像其他设备。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "图中存在一台照片打印机。",
+      "no": "图中没有照片打印机，或没有形成可辨认的照片打印机主体。",
+      "dimension": "部件与数量",
+      "weight": 0.014706,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "整机底部共有四个 levelling foot。",
+      "no": "levelling foot 的数量不为四个（少于四个或多于四个）。",
+      "dimension": "部件与数量",
+      "weight": 0.014706,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "存在 corner post（角柱）。",
+      "no": "不存在 corner post（角柱）。",
+      "dimension": "部件与数量",
+      "weight": 0.014706,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "整机体积显得紧凑，占地和高度相对克制，没有明显外扩的大型结构。",
+      "no": "整机体积不紧凑，占地或高度明显偏大，呈现笨重或外扩的大型设备形态。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "框架为两层结构，上下各有一层水平框架/导轨。",
+      "no": "框架不为两层结构，只有单层、层数不明确或呈现其他层数。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "框架由调平脚（levelling feet）支撑站立，底部可见支脚承托框架。",
+      "no": "框架不是由调平脚支撑站立，例如直接落地、由其他底座支撑，或底部没有可见调平脚。",
+      "dimension": "布局与连接",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "front guide rod（前部导杆）位于机身的前侧。",
+      "no": "front guide rod（前部导杆）未位于机身的前侧（例如位于后侧或中部），或没有 front guide rod。",
+      "dimension": "布局与连接",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "框架表面呈不锈钢外观，表现为浅灰金属色和拉丝/抛光金属质感。",
+      "no": "框架表面不呈不锈钢外观，例如呈黑色塑料、彩色涂层或明显非金属质感。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "levelling foot 底部的橡胶垫呈黑色。",
+      "no": "levelling foot 底部的橡胶垫未呈黑色（颜色不是黑色，或没有可见的橡胶垫）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "front guide rod（前部导杆）呈抛光表面。",
+      "no": "front guide rod（前部导杆）不呈抛光表面（例如呈哑光或粗糙表面），或没有 front guide rod。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "guide rod 呈抛光表面（高反光、镜面金属感）。",
+      "no": "guide rod 不呈抛光表面（如呈哑光或拉丝金属外观），或没有可辨认的 guide rod。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

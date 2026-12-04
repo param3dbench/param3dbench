@@ -1,0 +1,168 @@
+{
+  "case_id": "153",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为一个壁挂式红色信箱：红色箱体配拱形黄铜箍边屋顶与橡果形顶饰，门上带 fleur-de-lis 装饰，底部由青铜壁挂支架支撑。",
+      "no": "资产整体不能识别为壁挂式红色信箱（例如不是红色箱体、无拱形黄铜箍边屋顶或橡果顶饰、门上无 fleur-de-lis、或不是由壁挂支架承托的信箱）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "存在一个箱体作为信箱主体。",
+      "no": "没有形成箱体这一主体结构。",
+      "dimension": "部件与数量",
+      "weight": 0.018349,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "箱体顶部带有屋顶。",
+      "no": "箱体顶部没有形成屋顶（例如箱体顶部敞开或直接为平口）。",
+      "dimension": "部件与数量",
+      "weight": 0.018349,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "箱体背面装有一块 bracket_plate（墙面安装板）。",
+      "no": "箱体背面没有 bracket_plate（墙面安装板），背后为空或直接贴着其他部件。",
+      "dimension": "部件与数量",
+      "weight": 0.018349,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "箱体主体轮廓为长方形。",
+      "no": "箱体主体轮廓不为长方形（例如呈圆柱形、球形或不规则外形）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "roof_bands 为较厚的圆弧带条，横截面明显粗壮圆润，沿屋顶前后拱边包覆。",
+      "no": "roof_bands 不为较厚的圆弧带条（例如呈细窄扁薄的条状），或没有 roof_bands。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "箱体立于壁挂支架之上，由支架从下方承托。",
+      "no": "箱体未立于壁挂支架之上（例如箱体悬空、直接贴墙或由其他方式支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "bracket_braces 从 bracket_plate 向上延伸并接入 bracket_arm。",
+      "no": "没有形成从 bracket_plate 向上伸入 bracket_arm 的 bracket_braces。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "壁挂支架呈青铜材质外观（深色带斑驳和金属光泽）。",
+      "no": "壁挂支架不呈青铜材质外观（例如呈鲜亮银色、塑料感或与箱体相同的红色涂装）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "body 为红色。",
+      "no": "body 不为红色，或没有 body。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "gable_fleur 以凸起浮雕形式呈现，高出山墙面。",
+      "no": "gable_fleur 不是凸起浮雕（例如与山墙面齐平的平面贴花，或只是凹刻/镂空图案）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "red_paint 红色涂装表面带一层浅色清漆的光泽或覆盖感。",
+      "no": "red_paint 红色涂装表面没有浅色清漆的光泽或覆盖感，呈哑光或无清漆外观。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

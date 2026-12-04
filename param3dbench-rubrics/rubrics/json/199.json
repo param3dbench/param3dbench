@@ -1,0 +1,168 @@
+{
+  "case_id": "199",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Three jaw gear puller（三爪齿轮/轴承拉马）。",
+      "no": "资产整体不能被识别为 Three jaw gear puller（看起来不像三爪齿轮/轴承拉马）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "整体是一个三爪齿轮与轴承拉马。",
+      "no": "整体不是一个三爪齿轮与轴承拉马（例如缺少三爪结构或不是拉马）。",
+      "dimension": "部件与数量",
+      "weight": 0.019231,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "可见的 jaw 数量为 3。",
+      "no": "可见的 jaw 数量不为 3（少于 3、多于 3，或没有可辨的 jaw）。",
+      "dimension": "部件与数量",
+      "weight": 0.019231,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "中心有一根 forcing screw 贯穿 yoke hub。",
+      "no": "中心没有一根 forcing screw 贯穿 yoke hub（缺少可辨的螺杆，或螺杆未穿过 hub）。",
+      "dimension": "部件与数量",
+      "weight": 0.019231,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "forcing screw 的杆身带有可见螺纹。",
+      "no": "forcing screw 的杆身没有可见螺纹（呈光杆或螺纹不可辨），或没有可辨的 forcing screw 杆身。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "套环（collar）的外形为圆柱形。",
+      "no": "套环（collar）的外形不为圆柱形（例如呈方柱、六角柱或锥台状），或该处没有形成圆柱形套环。",
+      "dimension": "形状与比例",
+      "weight": 0.01875,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "拉马以爪钩着地站立，爪钩接触底面并支撑整体。",
+      "no": "拉马未以爪钩着地站立（例如平放、倒置，或由螺杆尖端/其他部位支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.023729,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "forcing screw 竖直穿过 cast yoke 的中心孔毂。",
+      "no": "forcing screw 未竖直穿过 cast yoke 的中心孔毂（例如未穿过毂、倾斜穿过或不在中心）。",
+      "dimension": "布局与连接",
+      "weight": 0.023729,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "臂从毂（hub）向外辐射连接。",
+      "no": "臂没有从毂向外辐射连接（例如臂与毂分离、臂不从毂伸出，或毂与臂之间没有形成辐射状连接）。",
+      "dimension": "布局与连接",
+      "weight": 0.023729,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "forcing screw 的螺纹杆身呈黑色。",
+      "no": "forcing screw 的螺纹杆身未呈黑色（例如呈银色、浅灰色或其他颜色），或没有可辨的 forcing screw 杆身。",
+      "dimension": "颜色与材质",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "三个 jaw 均呈锻造金属外观：亮银灰色缎面金属，表面带喷丸颗粒感与零星略暗的氧化皮斑块。",
+      "no": "至少一个 jaw 不呈锻造金属外观，例如呈均匀平光的塑料感或喷漆表面，没有金属锻件的颗粒与光泽变化。",
+      "dimension": "颜色与材质",
+      "weight": 0.015,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "yoke 表面呈砂型铸造质感。",
+      "no": "yoke 表面未呈砂型铸造质感（例如表面过于光滑或呈规则机加工纹路）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "jaws、link plates 和 tip collar 的表面均为亮面缎光。",
+      "no": "至少一个 jaws、link plates 或 tip collar 的表面不为亮面缎光（例如呈哑光、粗糙或高光镜面），或相应部件缺失而未形成该特征。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

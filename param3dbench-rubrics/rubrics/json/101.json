@@ -1,0 +1,168 @@
+{
+  "case_id": "101",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为一棵结果的橄榄树（Fruiting olive tree），具有扭曲多节的树干和裸露铺在地面上的表面根系。",
+      "no": "资产整体不能识别为结果的橄榄树，例如没有橄榄果实，或树干不呈扭曲多节状，或根系没有裸露铺在地面上，或根本不是树木。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "树干底部带有向外扩张的基部（flared base / buttress）。",
+      "no": "树干底部没有形成向外扩张的基部，例如树干以近似等粗的形态一直落到地面。",
+      "dimension": "部件与数量",
+      "weight": 0.016529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "主干由 2 股融合的条带构成。",
+      "no": "主干不是由 2 股融合的条带构成（例如为单股或股数不同）。",
+      "dimension": "部件与数量",
+      "weight": 0.016529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "分叉处的主枝数量为两根。",
+      "no": "分叉处的主枝数量不为两根（例如只有一根、三根或更多，或没有分叉主枝）。",
+      "dimension": "部件与数量",
+      "weight": 0.016529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "crown 宽大、通透，并在中央分成左右两瓣。",
+      "no": "crown 未呈宽大通透的双瓣形，例如呈单一圆整实心的团块，或枝叶过密完全看不出两瓣。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "base 向外张开，落地处宽度明显大于其上方树干。",
+      "no": "base 未向外张开，例如落地处宽度与上方树干相当或更窄。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "表面根呈虬曲（gnarled）形态。",
+      "no": "表面根没有形成虬曲形态（例如呈光滑直条），或没有表面根。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "crown 左右两侧下垂至约 0.55 m 的高度，左右两侧都延伸到这一低处。",
+      "no": "crown 左右两侧未下垂至约 0.55 m 高度，例如两侧下部被明显抬高或一侧缺失下端枝叶。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "表面根在地面上向外铺展开。",
+      "no": "表面根未在地面上向外铺展开（例如悬空、收拢在主干下），或没有表面根。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "整棵树呈橄榄树外观：细长灰绿色叶片成对排列，枝干扭曲、树冠通透。",
+      "no": "整棵树不呈橄榄树外观，例如叶片宽大扁平密集，或树形为针叶/阔叶其他树种的样子。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "外冠和上冠的叶片呈受光灰绿色。",
+      "no": "外冠和上冠的叶片未呈受光灰绿色（例如呈其他色调）。",
+      "dimension": "颜色与材质",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "trunk 表面有深而扭曲的沟槽。",
+      "no": "trunk 表面没有深而扭曲的沟槽（沟槽浅、平直或不存在）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "trunk 表面有筋腱状条索。",
+      "no": "trunk 表面没有筋腱状条索。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.026667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "资产中没有与目标无关的额外对象（标尺、参考平面、灯光或相机模型、展示用地面）；原文或参考图里的陈设、底座、地台不算额外对象。",
+      "no": "资产中至少有一个与目标无关的额外对象（如标尺、参考平面、灯光或相机模型、展示用地面），且它不是原文或参考图里的陈设、底座或地台。",
+      "dimension": "结构合理性",
+      "weight": 0.018667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

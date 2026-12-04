@@ -1,0 +1,168 @@
+{
+  "case_id": "172",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为剖切式商用自动扶梯（cutaway commercial escalator）。",
+      "no": "资产整体无法识别为剖切式商用自动扶梯（例如看起来像封闭箱体、普通楼梯或其他设备）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "下平台处设有一块斜坡地板板（ramped floor plate）。",
+      "no": "下平台处没有斜坡地板板。",
+      "dimension": "部件与数量",
+      "weight": 0.00813,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "机身中可见钢桁架结构。",
+      "no": "机身中没有可见的钢桁架结构（桁架缺失，或被完全封闭得看不出桁架）。",
+      "dimension": "部件与数量",
+      "weight": 0.00813,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "存在前向 step band（沿 +X 向上运行的前行梯级带）。",
+      "no": "没有形成可辨认的前向 step band（例如只看到回程段或没有前向梯级）。",
+      "dimension": "部件与数量",
+      "weight": 0.00813,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "梯级的踏板表面带有防滑齿纹（cleated）。",
+      "no": "梯级的踏板表面没有防滑齿纹（未呈 cleated 外观），或没有可辨认的踏板。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "guard railing 由管材构成，可见圆管或方管截面的栏杆和立柱。",
+      "no": "guard railing 未由管材构成，例如为实心板、网片或没有可见护栏。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "自动扶梯为独立落地式，下端落在支脚/地面上，上端由支撑柱支撑。",
+      "no": "自动扶梯不是独立落地式（例如整体嵌入楼板或悬挂安装，没有独立的落地支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.05,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "自动扶梯沿 +X 方向向上运行（低端在 -X 侧，高端在 +X 侧）。",
+      "no": "自动扶梯未沿 +X 方向向上运行（例如低端在 +X 侧、高端在 -X 侧，或沿其他轴上升）。",
+      "dimension": "布局与连接",
+      "weight": 0.05,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "handrail 为黑色。",
+      "no": "handrail 不为黑色（例如呈灰色、银色或其他颜色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "handrail 呈黑色橡胶外观。",
+      "no": "handrail 未呈黑色橡胶外观（例如表面呈刚性金属光泽或硬质塑料外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "outer decking beam 表面呈拉丝质感。",
+      "no": "outer decking beam 表面未呈拉丝质感（例如表面为光面、喷砂或无规则纹理）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "aluminium floor plate 的板面带有肋纹。",
+      "no": "aluminium floor plate 的板面没有可辨识的肋纹（表面平整或为非肋纹面），或图中没有可辨认的 floor plate。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.016667,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

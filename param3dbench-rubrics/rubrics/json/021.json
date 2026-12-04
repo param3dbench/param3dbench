@@ -1,0 +1,168 @@
+{
+  "case_id": "021",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看，该资产可识别为一座带蓝黑相间条纹刷的龙门式洗车架（Car wash gantry with banded blue and black brushes）。",
+      "no": "整体看，该资产不能识别为带蓝黑相间条纹刷的龙门式洗车架（例如没有龙门架体，或没有带蓝黑条纹的洗刷）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "资产中存在一个龙门式洗车架（由两根侧立柱与顶部横梁构成的框架）。",
+      "no": "资产中没有形成龙门式洗车架（例如缺少顶部横梁，或没有由立柱围成的框架）。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "洗刷（wash brush）数量为 3。",
+      "no": "洗刷（wash brush）数量不为 3（例如只有 2 个，或多于 3 个）。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "每根刷子都有七条交替排列的刷丝带。",
+      "no": "至少一根刷子没有七条交替排列的刷丝带（数量不为七，或刷丝带未交替排列）。",
+      "dimension": "部件与数量",
+      "weight": 0.025974,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "横梁呈深箱形截面（高度明显大于板厚的长方体梁）。",
+      "no": "横梁不为深箱形截面（例如为薄板条、细圆管或开口型材）。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "每个侧刷的上下两端均呈圆头收口，端部轮廓圆钝无平切面。",
+      "no": "至少一个侧刷的端部不为圆头（例如为平切端或方形端面）。",
+      "dimension": "形状与比例",
+      "weight": 0.025,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "每根立柱均竖直放置。",
+      "no": "至少一根立柱未竖直放置（明显倾斜或横躺），或资产中没有立柱。",
+      "dimension": "布局与连接",
+      "weight": 0.008333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "每条 leg 的底部都坐落在一块 base plate 上，二者直接接触。",
+      "no": "至少一条 leg 的底部没有 base plate（立柱直接落地或与底板分离悬空），或没有 leg。",
+      "dimension": "布局与连接",
+      "weight": 0.008333,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "两根立柱均为米白色。",
+      "no": "至少一根立柱不为米白色（呈其他颜色），或没有立柱。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "两条立柱的表面均呈钢材外观（涂装钢板/钢柱的金属质感）。",
+      "no": "至少一条立柱不呈钢材外观（例如看起来像塑料、木材或明显非金属材质），或整台设备没有立柱。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "beam 上沿长度方向可见重复等间距的板缝。",
+      "no": "beam 上未出现沿长度方向重复等间距的板缝（完全没有板缝，或板缝不呈规律重复）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "brush_filament 的蓝色段与黑色段沿刷子轴向交替呈条带状分布。",
+      "no": "brush_filament 的蓝色与黑色未沿轴向交替呈条带状分布（例如通体单色或蓝黑混杂无规律）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.032432,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.032432,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 49,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.032432,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "166",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Crawler well drilling rig（履带式水井钻机）。",
+      "no": "资产整体不能识别为 Crawler well drilling rig（履带式水井钻机）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "钻机带有顶部驱动装置（top drive）。",
+      "no": "钻机未带有顶部驱动装置（top drive）。",
+      "dimension": "部件与数量",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "整机可见的 crawler track 数量为 2 条。",
+      "no": "整机可见的 crawler track 数量不为 2 条（例如只有 1 条、有 3 条或更多，或完全没有 crawler track）。",
+      "dimension": "部件与数量",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "mast 上存在 rotary head。",
+      "no": "mast 上没有形成 rotary head。",
+      "dimension": "部件与数量",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "每根 outrigger beam 均呈箱形（矩形截面）。",
+      "no": "至少一根 outrigger beam 不呈箱形（例如圆管或桁架式），或没有 outrigger beam。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "box mast 明显高耸。",
+      "no": "box mast 不显得高耸（高度较低或未形成高耸比例），或没有 box mast。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "钻机主体安装在履带底盘上。",
+      "no": "钻机主体未安装在履带底盘上（例如直接置于地面，或底盘不是履带式）。",
+      "dimension": "布局与连接",
+      "weight": 0.1,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "底盘甲板坐落在履带上。",
+      "no": "底盘甲板未坐落在履带上（例如直接置于地面、悬空，或连接在其他非履带结构上）。",
+      "dimension": "布局与连接",
+      "weight": 0.1,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "底盘甲板（chassis deck）呈深灰色。",
+      "no": "底盘甲板（chassis deck）未呈深灰色（呈其他颜色），或没有形成可识别的深灰色底盘甲板。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 18,
+      "yes": "box mast 呈深灰色。",
+      "no": "box mast 不呈深灰色（例如呈黄色、浅灰色或其他颜色），或没有 box mast。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "上述 safety yellow 部件表面呈 semi-gloss 外观，即柔和反光而非全哑光或镜面高光。",
+      "no": "上述部件表面未呈 semi-gloss 外观（明显全哑光、镜面高光或未涂该漆），或至少一个部件缺失。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "door 的门缝线呈深色，在黄色门板上可看到深色接缝线。",
+      "no": "door 的门缝线未呈深色，门缝线与黄色门板同色或看不出深色接缝线。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 26,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.006522,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 27,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.006522,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.006522,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

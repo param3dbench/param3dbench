@@ -1,0 +1,168 @@
+{
+  "case_id": "004",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 3,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看上去是一处长满苔藓的中世纪城堡废墟，坐落在带草皮的展示基座上。",
+      "no": "整体看上去不是长满苔藓的城堡废墟加草皮展示基座这一组合（例如只有石墙没有草皮基座，或只有草皮台而无废墟石墙）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "场景中存在一座 tower（圆塔）。",
+      "no": "场景中没有 tower（圆塔）。",
+      "dimension": "部件与数量",
+      "weight": 0.015385,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "存在一道三拱廊墙（arcade wall）。",
+      "no": "不存在一道三拱廊墙（arcade wall）。",
+      "dimension": "部件与数量",
+      "weight": 0.015385,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "存在较低的右墙（right wall）。",
+      "no": "不存在较低的右墙（right wall）。",
+      "dimension": "部件与数量",
+      "weight": 0.015385,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "turf plinth 的平面轮廓呈圆形，边缘圆润、无尖角。",
+      "no": "turf plinth 的平面轮廓不为圆形，带有明显的直角、直线边或尖角。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "tower 上的窗洞为拱形。",
+      "no": "tower 上的窗洞不为拱形（例如矩形、方形，或塔上没有窗洞）。",
+      "dimension": "形状与比例",
+      "weight": 0.021429,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "turf plinth 位于抬高 courtyard 的下方，起承托作用，courtyard 坐落在基座之上。",
+      "no": "turf plinth 未承托 courtyard（例如 courtyard 与其分离、悬空，或根本没有 courtyard 落在基座上）。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 16,
+      "yes": "tower 位于资产的前左角。",
+      "no": "tower 未位于资产的前左角（例如位于后左、后右、前右或中部）。",
+      "dimension": "布局与连接",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "turf plinth 的外表呈草皮外观，可见绿色草面与草叶质感。",
+      "no": "turf plinth 的外表不呈草皮外观（例如为裸露土石、光面或其他非草面材质外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.009767,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "tower 的芯体呈碎石填充外观。",
+      "no": "tower 的芯体未呈碎石填充外观（例如呈平整砌块、均匀实体或没有可见芯体）。",
+      "dimension": "颜色与材质",
+      "weight": 0.009767,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "lime mortar core 呈深灰褐色。",
+      "no": "lime mortar core 未呈深灰褐色（例如偏浅灰、米白或与石材同色），或没有形成该颜色特征。",
+      "dimension": "颜色与材质",
+      "weight": 0.009767,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "walls 呈残破状态：墙顶参差断裂、局部缺失，并伴有塌落的石块。",
+      "no": "walls 不呈残破状态：墙体完整、墙顶平齐连续，没有断裂缺口与塌落痕迹。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "tower 顶部的城垛呈残缺状态。",
+      "no": "tower 顶部的城垛未呈残缺状态（保持完整，或完全没有城垛）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 47,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.035294,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 48,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.035294,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

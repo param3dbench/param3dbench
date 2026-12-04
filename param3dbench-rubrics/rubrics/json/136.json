@@ -1,0 +1,168 @@
+{
+  "case_id": "136",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可被识别为一台光学实验导轨台：有一根长导轨，两端各有一根立柱承载镜筒，中间有一个带棱镜的调平台。",
+      "no": "资产整体无法被识别为光学实验导轨台，例如缺少长导轨，或两端没有立柱承载镜筒，或中间没有带棱镜的调平台，从而看不出这是光学导轨台。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "存在一根 rail，作为承载各部件的基础横梁。",
+      "no": "不存在 rail，资产中没有可辨认的基础横梁。",
+      "dimension": "部件与数量",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "支撑导轨的调平脚数量为四个。",
+      "no": "支撑导轨的调平脚数量不为四个（例如为两个、三个、五个或更多）。",
+      "dimension": "部件与数量",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "两根 post 的顶部各有一个 clamp 块。",
+      "no": "立柱顶部没有形成 clamp 块（缺少该块状夹具部件）。",
+      "dimension": "部件与数量",
+      "weight": 0.011111,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "rail 是横向贯穿该资产的长条构件，其长度明显大于立柱、镜筒和中央棱镜台的尺度。",
+      "no": "rail 不是长条构件，其长度与立柱、镜筒或中央棱镜台的尺度相当，甚至更短，整体不显长。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "每个 clamp 块都开有用于容纳 tube 的孔，tube 从孔中穿过。",
+      "no": "clamp 块上没有形成容纳 tube 的孔（未开孔或 tube 未穿过夹具）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "prism 为立方体。",
+      "no": "prism 不为立方体（例如长方体、三角棱柱或球体）。",
+      "dimension": "形状与比例",
+      "weight": 0.0375,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "rail 由其下方的四个调平脚支撑，梁体与地面之间由这些脚隔开。",
+      "no": "rail 没有由四个调平脚支撑，例如直接落地、由其他构件支撑，或下方没有可辨认的调平脚。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "导轨的两端各立有一根立柱（post）。",
+      "no": "导轨两端没有各立一根立柱（至少一端缺少立柱）。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "rail 呈现黑色。",
+      "no": "rail 没有呈现黑色，而是其他颜色（如银色、灰色或白色）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "feet pads 呈黑色。",
+      "no": "feet pads 未呈黑色（例如呈银色或其他颜色，或没有 feet pads）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "feet 和 levelling studs 上可见切削螺纹。",
+      "no": "feet 或 levelling studs 上没有可见的切削螺纹（至少一处为光滑杆或未加工螺纹）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "lens glass 表面带有紫蓝色减反射薄膜镀层。",
+      "no": "lens glass 表面未带有紫蓝色减反射薄膜镀层（没有紫蓝色镀膜反光或薄膜色），或没有可见的 lens glass。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.017391,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

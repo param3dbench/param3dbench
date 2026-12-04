@@ -1,0 +1,168 @@
+{
+  "case_id": "071",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 3,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为带黑色线缠绕握把、黑色和铜色镶嵌环以及圆顶皮头的一体式木制台球杆。",
+      "no": "资产整体不能识别为带黑色线缠绕握把、黑色和铜色镶嵌环以及圆顶皮头的一体式木制台球杆（如缺少这些特征或明显不是台球杆）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "cue_body 为一整根连续杆身，沿杆长没有断开的接缝或分段拼接。",
+      "no": "cue_body 没有形成一整根连续杆身（出现断开的接缝、分段拼接或缺失）。",
+      "dimension": "部件与数量",
+      "weight": 0.055556,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "butt 上带有一段后套（butt sleeve）。",
+      "no": "butt 上没有形成后套（butt sleeve），或 butt 缺失。",
+      "dimension": "部件与数量",
+      "weight": 0.038889,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "球杆为直杆。",
+      "no": "球杆不为直杆（杆身有明显弯曲或折弯）。",
+      "dimension": "形状与比例",
+      "weight": 0.016154,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "cue_body 的杆身沿长度方向均匀收细。",
+      "no": "cue_body 的杆身未沿长度方向均匀收细（出现明显粗细突变、局部鼓包或直径不减）。",
+      "dimension": "形状与比例",
+      "weight": 0.016154,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "握把以上部分呈直锥形。",
+      "no": "握把以上部分未呈直锥形（明显弯曲、鼓包、台阶或直径不连续）。",
+      "dimension": "形状与比例",
+      "weight": 0.016154,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "球杆平放在地板上。",
+      "no": "球杆未平放在地板上（如悬空、竖立或搁在支架上）。",
+      "dimension": "布局与连接",
+      "weight": 0.016471,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "butt 端朝向场景前方（front）。",
+      "no": "butt 端未朝向场景前方（如朝后或朝侧面）。",
+      "dimension": "布局与连接",
+      "weight": 0.016471,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 21,
+      "yes": "inlay_bands、inlay_rings、grip_wrap 均嵌入主体凹槽内，与相邻木材贴合，没有整体浮在表面之上。",
+      "no": "inlay_bands、inlay_rings、grip_wrap 未嵌入主体凹槽（例如明显浮在木材表面之上、与主体错位或接缝处有明显缝隙），或没有形成镶嵌件。",
+      "dimension": "布局与连接",
+      "weight": 0.016471,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "cue_body 呈木质外观。",
+      "no": "cue_body 不呈木质外观（看起来像金属、塑料等非木质材料，或没有形成该外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.021,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "cue_wood 表面带有蜜色高光。",
+      "no": "cue_wood 表面没有蜜色高光（高光偏白、偏冷或不可见）。",
+      "dimension": "颜色与材质",
+      "weight": 0.021,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "杆身（shaft）表面是裸露的木面，没有缠绕、环带或贴饰等装饰。",
+      "no": "杆身表面不裸露，带有缠绕、环带、贴花或其他装饰。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "木纹、grip_wrap 缠绕线纹与 cue_tip 皮革层纹理在 UV 接缝处保持连续，看不出明显的断线或错位。",
+      "no": "至少一处纹理在 UV 接缝处出现明显的断开、错位或纹路方向突变。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.023529,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

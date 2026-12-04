@@ -1,0 +1,168 @@
+{
+  "case_id": "170",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "从整体外形和构成部件看，该资产可识别为 ADAS calibration frame（ADAS 校准架）。",
+      "no": "从整体外形和构成部件看，该资产不可识别为 ADAS calibration frame（例如缺少目标板、横梁或雷达反射器等关键校准特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "图中存在一个移动式校准支架（calibration stand）。",
+      "no": "图中不存在移动式校准支架（calibration stand），没有形成可识别的校准支架主体。",
+      "dimension": "部件与数量",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "底座具有矩形方管框架。",
+      "no": "底座没有形成矩形方管框架（例如为整块平板或没有框架结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "脚轮数量为 4 个。",
+      "no": "脚轮数量不为 4 个（例如为 3 个、5 个或其他数量）。",
+      "dimension": "部件与数量",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "立柱（column）呈双轨形式（twin-rail），可见并排的轨道/型材结构。",
+      "no": "立柱（column）未呈双轨形式；没有可辨认的并排双轨结构（例如为单柱或实心柱）。",
+      "dimension": "形状与比例",
+      "weight": 0.05,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "框架为矩形。",
+      "no": "框架不为矩形（例如呈三角形、圆形或不规则形状）。",
+      "dimension": "形状与比例",
+      "weight": 0.05,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "calibration stand 的立柱立于底座上，支架整体围绕该立柱构建。",
+      "no": "立柱未立于底座上（例如立柱与底座分离、悬空或直接落地），或支架并非围绕该立柱构建。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "clamp carriage 夹持横杆（crossbar）。",
+      "no": "clamp carriage 未夹持横杆（crossbar）（例如横杆与滑座脱开或没有连接）。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "立柱（column）呈铝材外观，表现为银色/浅灰色金属外观。",
+      "no": "立柱（column）未呈铝材外观，表面看起来不像银色/浅灰色金属。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "底座（base）呈黑色。",
+      "no": "底座（base）未呈黑色（例如呈银色、灰色或其他颜色），或没有底座可供判断。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 24,
+      "yes": "target board 表面印有 5 x 3 黑白棋盘格图案。",
+      "no": "target board 表面未印有 5 x 3 黑白棋盘格图案（棋盘格不是 5 x 3，或没有棋盘格图案）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "target board 的中心方格内印有四分圆图案。",
+      "no": "target board 的中心方格内未印有四分圆图案（没有四分圆或不在中心方格）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 28,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.007059,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.007059,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.007059,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

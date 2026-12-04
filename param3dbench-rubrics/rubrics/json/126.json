@@ -1,0 +1,168 @@
+{
+  "case_id": "126",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为带绒面内衬和金色搭扣的皮革双笔盒。",
+      "no": "整体无法识别为带绒面内衬和金色搭扣的皮革双笔盒。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中存在一个带铰链的箱体。",
+      "no": "画面中不存在带铰链的箱体（没有箱体，或箱体上没有任何铰链结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.027027,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "盒子存在一个底座外壳和一个盖外壳，两者环绕内衬形成盒体与盒盖。",
+      "no": "盒子没有同时形成底座外壳与盖外壳（缺少其中之一，或两者皆无）。",
+      "dimension": "部件与数量",
+      "weight": 0.027027,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "case 上存在 leather shells 与 suede linings。",
+      "no": "case 上没有同时形成 shells 与 linings，缺少外壳或内衬中的至少一项。",
+      "dimension": "部件与数量",
+      "weight": 0.027027,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "箱体整体呈细长且低矮的比例。",
+      "no": "箱体整体不为细长且低矮的比例（显得接近方盒或高挑）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "箱盖与底座两半共享同一圆角矩形轮廓。",
+      "no": "两半未共享同一圆角矩形轮廓（外轮廓形状或圆角不一致）。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "箱盖通过铰链与底座连接。",
+      "no": "箱盖未通过铰链与底座连接（二者分离，或仅搭放、粘合而没有铰链连接）。",
+      "dimension": "布局与连接",
+      "weight": 0.02029,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "箱体呈打开状态。",
+      "no": "箱体未呈打开状态（箱盖闭合或几乎闭合）。",
+      "dimension": "布局与连接",
+      "weight": 0.02029,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 23,
+      "yes": "分隔隔板（divider）沿笔盒内腔全长延伸，并且位于中线稍靠后的位置。",
+      "no": "分隔隔板未沿全长延伸，或未位于中线稍后（例如偏前或位于正中），或没有形成隔板。",
+      "dimension": "布局与连接",
+      "weight": 0.02029,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "底座外壁表面呈深巧克力棕色皮革外观，可见细颗粒纹理与缎面光泽。",
+      "no": "底座外壁表面不呈皮革外观（例如看起来像光面塑料、金属或布面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "底座与盖的外壳呈皮革外观，可见皮革质感。",
+      "no": "底座与盖的外壳不呈皮革外观（看起来像塑料、金属或其他非皮革材质）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "底座内衬底面呈软垫质感。",
+      "no": "底座内衬底面未呈软垫质感（例如看起来硬质、平坦或没有软垫起伏）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "隔板（pen_dividers）呈软垫质感。",
+      "no": "隔板（pen_dividers）未呈软垫质感（例如看起来硬质、平直或缺少软垫起伏）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

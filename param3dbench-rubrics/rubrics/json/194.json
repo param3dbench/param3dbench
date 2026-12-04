@@ -1,0 +1,168 @@
+{
+  "case_id": "194",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体呈现为一个双联的望远镜镜筒抱箍支架：两个带内衬的开口抱箍、带滚花旋钮的螺钉，以及底部的 Vixen 式燕尾导轨底座，可被识别为 Dual telescope tube-ring mount with felt-lined split rings, knurled thumb screws and Vixen-style dovetail bar。",
+      "no": "整体不能被识别为 Dual telescope tube-ring mount with felt-lined split rings, knurled thumb screws and Vixen-style dovetail bar（例如缺少双抱箍、缺少内衬开口结构、缺少滚花旋钮或缺少底部燕尾导轨中的关键特征，看上去不像该产品）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "图中存在一个可用于 80 mm 镜筒的机加工支架主体（抱箍环与鞍座底座构成一体支架）。",
+      "no": "图中没有形成可用于 80 mm 镜筒的机加工支架主体（例如只有零散部件或根本没有抱箍与底座结构）。",
+      "dimension": "部件与数量",
+      "weight": 0.025,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "开口管环（split tube ring）数量为 2。",
+      "no": "开口管环的数量不为 2（例如只有 1 个或多于 2 个）。",
+      "dimension": "部件与数量",
+      "weight": 0.025,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "saddle 杆下方带有燕尾导轨（dovetail rail），作为整体底部的装夹轨道。",
+      "no": "saddle 杆下方没有燕尾导轨，底部为平底或没有轨道结构。",
+      "dimension": "部件与数量",
+      "weight": 0.025,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "两个开口管环外观完全相同（同尺寸、同结构、同夹紧块与旋钮位置）。",
+      "no": "两个开口管环不完全相同（例如尺寸、结构或夹紧块、旋钮位置存在可见差异）。",
+      "dimension": "形状与比例",
+      "weight": 0.012069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "rail 呈燕尾形，两侧具有向外扩展的斜边轮廓。",
+      "no": "rail 未呈燕尾形（例如两侧竖直或为矩形截面），没有形成燕尾轮廓。",
+      "dimension": "形状与比例",
+      "weight": 0.012069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "每个 clamp block 与环带交接处都有可见的倒角过渡。",
+      "no": "至少一个 clamp block 与环带交接处没有倒角过渡（呈直角或尖角相接），或该处没有形成可辨认的倒角特征。",
+      "dimension": "形状与比例",
+      "weight": 0.012069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "两个管环同轴排列，环心连线沿镜筒轴线方向。",
+      "no": "两个管环未同轴排列（例如两环中心明显错开、倾斜或不在同一轴线上）。",
+      "dimension": "布局与连接",
+      "weight": 0.018421,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "saddle bar 坐落在 dovetail rail 上，二者上下相接。",
+      "no": "saddle bar 未坐落在 dovetail rail 上（例如横杆与导轨分离、悬空或没有导轨承托），没有形成导轨承托横杆的上下连接。",
+      "dimension": "布局与连接",
+      "weight": 0.018421,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 36,
+      "yes": "saddle、ring halves 与 dovetail 均呈深灰色缎面金属（阳极氧化铝样）外观。",
+      "no": "saddle、ring halves、dovetail 中至少一个不呈深灰色缎面金属外观（例如亮银色、彩色或塑料感），或这些部件缺失。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "saddle、ring halves 和 dovetail 呈深石板灰颜色。",
+      "no": "至少一个上述部件未呈深石板灰颜色（偏纯黑、偏蓝或明显不同色相）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "支架表面呈机加工外观：整体为平整光滑的金属面，边缘有倒角圆边并带细微加工纹理。",
+      "no": "支架表面未呈机加工外观（例如表面粗糙不平、呈铸件或手工随意成形的痕迹，看不到规整的切削面与倒角边缘）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "手拧螺钉的滚花以凸起的几何棱脊表现，沿旋钮轮廓可见实体起伏。",
+      "no": "手拧螺钉的滚花没有以几何棱脊表现（滚花仅呈平面贴图感或轮廓平滑无起伏）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.01519,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "041",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 3,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体外形可识别为一把 Laboratory cell scraper with swivel blade（细长透明手柄、前端带磨砂刮刀片、后端有圆头端帽）。",
+      "no": "整体外形不能识别为 Laboratory cell scraper with swivel blade（例如各部件组合后不像细胞刮刀，或缺少关键部件导致工具形态不成立）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "资产前端存在一块刮刀片（scraper blade）。",
+      "no": "资产前端没有刮刀片（scraper blade），该部件缺失。",
+      "dimension": "部件与数量",
+      "weight": 0.027027,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "存在刀片。",
+      "no": "没有形成刀片。",
+      "dimension": "部件与数量",
+      "weight": 0.027027,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "图中可辨认出 handle、grip section、end cap 和 web 这几个部件。",
+      "no": "图中未同时形成 handle、grip section、end cap 和 web（至少一个部件缺失或不可辨认）。",
+      "dimension": "部件与数量",
+      "weight": 0.027027,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "手柄（handle）呈细长比例，长度远大于直径。",
+      "no": "手柄（handle）比例不细长，长度与直径接近，整体显得短粗。",
+      "dimension": "形状与比例",
+      "weight": 0.023333,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "端盖呈圆形。",
+      "no": "端盖未呈圆形（如平头、方头或明显尖头），或没有形成圆形端盖。",
+      "dimension": "形状与比例",
+      "weight": 0.023333,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "刀片呈锥形收窄。",
+      "no": "刀片未呈锥形收窄（前后厚度基本一致或反向增厚），或没有形成锥形收窄的刀片。",
+      "dimension": "形状与比例",
+      "weight": 0.023333,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "手柄（handle）长轴保持水平、整体呈平放姿态，未竖立。",
+      "no": "手柄（handle）长轴竖立或明显倾斜，未呈平放姿态。",
+      "dimension": "布局与连接",
+      "weight": 0.018421,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "端盖位于后端。",
+      "no": "端盖未位于后端（例如位于前端或中段），或没有形成后端端盖。",
+      "dimension": "布局与连接",
+      "weight": 0.018421,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "手柄（handle）呈透明玻璃般外观，可透见后方背景或内部结构，并带轻微蓝紫色调。",
+      "no": "手柄（handle）呈不透明或半透明塑料外观，未呈透明玻璃般外观。",
+      "dimension": "颜色与材质",
+      "weight": 0.015273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "handle、grip section、end cap 和 web 带有淡薰衣草蓝色调。",
+      "no": "handle、grip section、end cap 和 web 不带淡薰衣草蓝色调（例如无色透明、偏灰或偏其他颜色），或未同时形成这些部件。",
+      "dimension": "颜色与材质",
+      "weight": 0.015273,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "刮刀片（scraper blade）表面呈磨砂、雾面、乳白半透的外观。",
+      "no": "刮刀片（scraper blade）表面呈光滑透明或高光镜面外观，未呈磨砂效果。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "blade 表面呈缎面喷砂质感。",
+      "no": "blade 表面未呈缎面喷砂质感（例如高光镜面、完全光滑或粗糙颗粒感过强）。",
+      "dimension": "表面与细节",
+      "weight": 0.02,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

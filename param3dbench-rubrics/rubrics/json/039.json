@@ -1,0 +1,168 @@
+{
+  "case_id": "039",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为一台六轴台式机械臂：银色铝质连杆、黑色电机与关节壳体、青铜色齿轮，以及末端的两指连杆夹爪。",
+      "no": "整体不可识别为六轴台式机械臂（例如缺少铝质连杆、黑色关节、青铜齿轮或两指连杆夹爪，或整体不是台式关节机械臂的形态）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "底座最下层为一块平板状板件。",
+      "no": "底座没有形成平板状板件（例如最下层为厚方块或圆柱状底座，没有薄的平板层）。",
+      "dimension": "部件与数量",
+      "weight": 0.019417,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 17,
+      "yes": "图中存在 first link。",
+      "no": "图中不存在可辨认的 first link。",
+      "dimension": "部件与数量",
+      "weight": 0.019417,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "图中存在夹爪本体（gripper body），接在工具转接件下方。",
+      "no": "图中没有形成夹爪本体，工具转接件下方直接是手指或空无一物。",
+      "dimension": "部件与数量",
+      "weight": 0.019417,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "机械臂从底座到末端依次由连杆折转，整体轮廓呈 Z 形。",
+      "no": "机械臂整体轮廓未呈 Z 形（例如连杆近似排成一条直线，或呈 C 形、L 形等其它折线形态）。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "底板四角带有切角倒角。",
+      "no": "底板四角没有切角倒角（例如四角保持尖锐直角）。",
+      "dimension": "形状与比例",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "机械臂立于其方形底座之上，臂体与底座连成一体。",
+      "no": "机械臂未立于方形底座之上（例如没有底座，或臂体与底座脱开、悬空不落在底座上）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 9,
+      "yes": "plinth block 坐落在 base plate 上。",
+      "no": "plinth block 未坐落在 base plate 上（例如与底板之间悬空、明显偏出底板，或没有 plinth block）。",
+      "dimension": "布局与连接",
+      "weight": 0.016667,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "底座呈炮铜（深灰、半金属）外观。",
+      "no": "底座不呈炮铜外观（例如呈浅银色金属、亮黑或其它颜色的外观）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 33,
+      "yes": "link plates、forearm、flange rings 和 fingers 均呈拉丝铝材外观。",
+      "no": "至少其中一个部件未呈拉丝铝材外观（例如呈黑色或光滑无拉丝纹理）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 34,
+      "yes": "link plates、forearm、flange rings、fingers 均呈金属光泽。",
+      "no": "link plates、forearm、flange rings、fingers 中至少一个未呈金属光泽，或这些部件没有形成金属光泽外观。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "pedestal、joint housings、end caps、link cores、forearm cable covers、gearbox、wrist parts、tool adapter、gripper body、finger links、tip pads 的表面带一层薄清漆，呈现轻微覆膜反光。",
+      "no": "pedestal、joint housings、end caps、link cores、forearm cable covers、gearbox、wrist parts、tool adapter、gripper body、finger links、tip pads 的表面未带一层薄清漆，或没有形成薄清漆覆膜反光。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 41,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.013953,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

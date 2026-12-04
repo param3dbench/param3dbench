@@ -1,0 +1,168 @@
+{
+  "case_id": "088",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 2,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体看八视图，该资产可识别为一个有人字形木质衣架主体、顶部带铬色弯钩、两臂上有肩带凹口的榉木上衣衣架。",
+      "no": "整体看八视图，该资产无法识别为有人字形木质主体、顶部铬色弯钩和臂上肩带凹口的榉木上衣衣架（例如缺少挂钩或凹口，或呈其他物品形态）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "衣架的臂端（arm tip）数量为 2 个，左右各一。",
+      "no": "衣架的臂端不为 2 个（例如只有 1 个、多于 2 个或臂端缺失）。",
+      "dimension": "部件与数量",
+      "weight": 0.04878,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "主体有两条 arm。",
+      "no": "arm 数量不为两条（例如只有一条 arm、三条或更多 arm，或没有可辨识的 arm）。",
+      "dimension": "部件与数量",
+      "weight": 0.04878,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "coat hanger body 为扁平板状，厚度远小于其宽度与高度。",
+      "no": "coat hanger body 不为扁平板状（例如呈圆柱杆状或厚度与宽度相近的厚块状）。",
+      "dimension": "形状与比例",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "两条 arm 均呈直线形。",
+      "no": "至少一条 arm 不呈直线形（例如明显弯曲、折弯或扭曲），或没有可辨识的 arm。",
+      "dimension": "形状与比例",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "衣架呈竖直站立姿态，挂钩朝上、两臂向下张开。",
+      "no": "衣架未呈竖直站立姿态（例如整体横躺或倾斜放置，挂钩不朝上）。",
+      "dimension": "布局与连接",
+      "weight": 0.015556,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "hook 位于主体顶部。",
+      "no": "hook 未位于主体顶部（例如装在侧面、底部，或主体顶部没有 hook）。",
+      "dimension": "布局与连接",
+      "weight": 0.015556,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "可见的胶线从中心平顶延伸至倒 V 形底面的顶点。",
+      "no": "可见的胶线未从中心平顶延伸至倒 V 形底面的顶点（例如只出现在局部高度、方向不符，或没有可见胶线）。",
+      "dimension": "布局与连接",
+      "weight": 0.015556,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "coat hanger body 呈实木外观，表面可见顺臂纹理、生长纹与自然木色。",
+      "no": "coat hanger body 不呈实木外观（例如看起来是塑料、金属或没有木纹的均一涂装表面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "两臂整体呈浅蜜色（light honey-coloured）的木色。",
+      "no": "两臂未呈浅蜜色，例如呈深褐色、灰白色、橙红色或明显偏暗的色调，或臂部没有形成该表面。",
+      "dimension": "颜色与材质",
+      "weight": 0.024,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "中心 mitre joint 处呈现为一条细胶线（细窄、颜色略深的接缝线）。",
+      "no": "中心 mitre joint 处未呈现为细胶线（例如接缝不可见、呈宽缝或明显开口）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "每个 arm 的木纹均沿其自身长度方向延伸。",
+      "no": "至少一个 arm 的木纹未沿其自身长度方向延伸（例如横向或斜向穿过臂宽），或该 arm 没有可辨认的沿长轴木纹。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.018462,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

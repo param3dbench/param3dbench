@@ -1,0 +1,168 @@
+{
+  "case_id": "163",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "整体可识别为 Motion racing simulator（带座椅、方向盘、踏板与三屏的赛车模拟器支架）。",
+      "no": "整体不能识别为 Motion racing simulator，例如只是一张座椅、普通桌子或无关设备。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中存在一套赛车模拟器支架。",
+      "no": "画面中不存在一套赛车模拟器支架，例如只有散件、普通座椅或无关设备。",
+      "dimension": "部件与数量",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 8,
+      "yes": "levelling feet 的数量为 6 个。",
+      "no": "levelling feet 的数量不为 6 个（例如少于 6 个或多于 6 个）。",
+      "dimension": "部件与数量",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "底座框架的每个调平脚上端都带有黑色角柱（黑色短柱连接脚垫与框架）。",
+      "no": "调平脚上没有黑色角柱，或至少一个调平脚缺少该角柱（脚垫直接接在框架上）。",
+      "dimension": "部件与数量",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "支架分为上下两层结构，上层承载座椅与操控件，下层为底架。",
+      "no": "支架并非分为上下两层结构，例如只有单层框架或上下层关系不可辨。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "摇臂撑杆呈 A 形分叉。",
+      "no": "摇臂撑杆不呈 A 形（例如单根直杆、平行双杆不合拢），或没有可辨的 A 形撑杆。",
+      "dimension": "形状与比例",
+      "weight": 0.075,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "矩形底架位于支架的下层。",
+      "no": "底架未位于支架的下层，例如底架位于上层、与上层齐平或没有底架。",
+      "dimension": "布局与连接",
+      "weight": 0.1,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 7,
+      "yes": "base frame 由 levelling feet 支撑，底架通过脚垫与螺柱承托离开地面。",
+      "no": "base frame 未由 levelling feet 支撑（例如底架直接落地或由其他构件承托），或没有 levelling feet。",
+      "dimension": "布局与连接",
+      "weight": 0.1,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "底架呈现 T 型槽铝型材外观，可见型材槽口与连接件。",
+      "no": "底架不呈现 T 型槽铝型材外观，例如为光滑方管、木板或其它非型材构造。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "活塞杆呈镀铬外观（光亮银色金属反光）。",
+      "no": "活塞杆不呈镀铬外观（例如黑色、哑光灰或喷漆表面）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 25,
+      "yes": "pedal deck 的表面呈穿孔外观。",
+      "no": "pedal deck 的表面未呈穿孔外观（为实心或无孔表面），或没有 pedal deck。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "frames、brackets、wheel base、shifter、cage 的表面呈缎面清漆光泽（柔和半光泽，不是镜面或全哑光）。",
+      "no": "至少一个上述部件的表面未呈缎面清漆光泽（如高光镜面、完全哑光或粗糙无清漆感），或该类部件没有形成该表面。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.007692,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 31,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.007692,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 32,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.007692,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

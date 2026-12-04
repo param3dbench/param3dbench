@@ -1,0 +1,168 @@
+{
+  "case_id": "184",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Corded desk telephone（有线桌面电话）。",
+      "no": "资产整体不能识别为 Corded desk telephone（看起来不像有线桌面电话）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "存在一个桌面电话底座。",
+      "no": "没有形成桌面电话底座，主体底座缺失。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "底座上方存在一个内嵌的上壳（base_shell），其边缘收在底板轮廓之内。",
+      "no": "没有形成内嵌的上壳：底座顶部没有独立收进的上壳部件，或上壳与底板轮廓完全齐平而无内嵌关系。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "橡胶脚（rubber_feet）共四个。",
+      "no": "橡胶脚不为四个（少于四个或多于四个，包括完全没有橡胶脚）。",
+      "dimension": "部件与数量",
+      "weight": 0.021739,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "desk telephone base 高度较低，呈低矮台面比例。",
+      "no": "desk telephone base 高度不低，整体显得高厚，不符合低矮台面比例。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "每个橡胶脚从底部看都呈圆形。",
+      "no": "至少一个橡胶脚不呈圆形（例如方形或长条形），或没有橡胶脚。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "handset 纵向放置在底座左半部分。",
+      "no": "handset 未纵向放置在底座左半部分，例如不在左半部分或未纵向放置。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 15,
+      "yes": "四个橡胶脚均位于底板四角的下方。",
+      "no": "至少一个橡胶脚未位于底板四角下方（例如位于边中部或底板中央），或没有橡胶脚。",
+      "dimension": "布局与连接",
+      "weight": 0.014286,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 14,
+      "yes": "每个橡胶脚看起来呈哑光橡胶外观。",
+      "no": "至少一个橡胶脚不呈橡胶外观（看起来像硬塑料或金属光泽），或没有橡胶脚。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "base、cradle、handset 与 function keys 呈硬质塑料（ABS 塑料）外观。",
+      "no": "base、cradle、handset 与 function keys 不为硬质塑料（ABS 塑料）外观（例如呈金属、橡胶或玻璃质感）。",
+      "dimension": "颜色与材质",
+      "weight": 0.04,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 42,
+      "yes": "base、cradle、handset 与 function keys 的表面为缎面光泽（半哑光、柔和高光）。",
+      "no": "base、cradle、handset 与 function keys 的表面不为缎面光泽（例如呈镜面高光或完全哑光无反光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 43,
+      "yes": "label window 的表面比周围 base_shell 更有光泽、更亮。",
+      "no": "label window 的表面没有比周围 base_shell 更有光泽、更亮（与周围相同或更哑光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 46,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

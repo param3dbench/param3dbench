@@ -1,0 +1,168 @@
+{
+  "case_id": "108",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 3,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 2
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体可识别为 Fresh shiitake mushroom (Lentinula edodes)，呈侧躺、菌柄带刀切面的形态。",
+      "no": "资产整体不能识别为 Fresh shiitake mushroom (Lentinula edodes) 侧躺且菌柄带刀切面的形态（如看起来像其他蘑菇或非蘑菇物品，或缺少侧躺/刀切柄特征）。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "画面中香菇子实体数量为 1 个。",
+      "no": "画面中香菇子实体数量不为 1 个（如没有香菇子实体或不止一个）。",
+      "dimension": "部件与数量",
+      "weight": 0.060606,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "菌体与桌面恰好有两处接触区。",
+      "no": "菌体与桌面的接触区不为两处（只有一处、超过两处或没有接触）。",
+      "dimension": "部件与数量",
+      "weight": 0.060606,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 22,
+      "yes": "存在菌柄（stem）部件。",
+      "no": "没有形成可辨识的菌柄（stem）部件。",
+      "dimension": "部件与数量",
+      "weight": 0.060606,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "可见的香菇子实体为完整形态（菌盖、菌褶、菌柄齐全，无明显缺失）。",
+      "no": "可见的香菇子实体不是完整形态（如菌盖、菌褶或菌柄有明显缺失或破损，不能视为完整子实体）。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 20,
+      "yes": "其余较短菌褶的长度约为贯通长菌褶的三分之二或三分之一。",
+      "no": "其余较短菌褶并非呈三分之二或三分之一长短：至少一片短菌褶的长度比例明显不符合这两级，例如与长菌褶几乎等长或短得不成比例。",
+      "dimension": "形状与比例",
+      "weight": 0.011538,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "香菇子实体放置在桌面上（有与桌面接触的支撑点）。",
+      "no": "香菇子实体未放置在桌面上（如悬空、离开桌面或由其他物体支撑）。",
+      "dimension": "布局与连接",
+      "weight": 0.019178,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "菌褶面朝向前方。",
+      "no": "菌褶面未朝向前方（如朝向侧面、后方或下方）。",
+      "dimension": "布局与连接",
+      "weight": 0.019178,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "菌柄朝前下方伸出。",
+      "no": "菌柄未朝前下方伸出（如朝上、朝后或水平向侧面伸出）。",
+      "dimension": "布局与连接",
+      "weight": 0.019178,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 30,
+      "yes": "菌盖表皮呈栗棕色。",
+      "no": "菌盖表皮未呈栗棕色（例如偏灰、偏黑或偏红），或菌盖表皮不可见。",
+      "dimension": "颜色与材质",
+      "weight": 0.021,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "菌褶游离边缘的颜色比菌褶内部更亮。",
+      "no": "菌褶游离边缘的颜色没有比内部更亮（例如与内部同色，或边缘更暗）。",
+      "dimension": "颜色与材质",
+      "weight": 0.021,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 29,
+      "yes": "菌盖表皮呈哑光外观。",
+      "no": "菌盖表皮未呈哑光外观（例如有明显镜面高光或油亮反光）。",
+      "dimension": "表面与细节",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 35,
+      "yes": "菌盖表皮上有乳白色纤维状斑片（菌幕残余）。",
+      "no": "菌盖表皮上没有乳白色纤维状斑片。",
+      "dimension": "表面与细节",
+      "weight": 0.01,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 44,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 45,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.02069,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}

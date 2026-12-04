@@ -1,0 +1,168 @@
+{
+  "case_id": "154",
+  "sample_only": true,
+  "importance_method": "within-dimension-distinct-weight-tiers-v1",
+  "rule_count": 15,
+  "dimension_counts": {
+    "整体识别": 1,
+    "部件与数量": 3,
+    "形状与比例": 2,
+    "布局与连接": 2,
+    "颜色与材质": 2,
+    "表面与细节": 2,
+    "结构合理性": 3
+  },
+  "rubrics": [
+    {
+      "id": 1,
+      "yes": "资产整体看起来是一面带脚轮的剧院式穿衣镜（theatre cheval mirror on castors），镜面上方有红色天鹅绒帷幔与收拢系带的侧帘、金色流苏以及带鎏金星形饰的顶冠。",
+      "no": "资产整体不呈现为带脚轮的剧院式穿衣镜形象：缺少红色天鹅绒帷幔、收拢系带的侧帘、金色流苏或鎏金星形顶冠中的至少一项，或整体并非落地镜形态。",
+      "dimension": "整体识别",
+      "weight": 0.15,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 6,
+      "yes": "资产中存在一个镜面外框（frame），围合镜面并支撑整体结构。",
+      "no": "资产中没有形成一个镜面外框（frame），镜面四周没有可辨识的框体结构。",
+      "dimension": "部件与数量",
+      "weight": 0.016949,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 11,
+      "yes": "框架内装有一面镜子。",
+      "no": "框架内没有镜子，开口处为空，或只露出背板。",
+      "dimension": "部件与数量",
+      "weight": 0.016949,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 19,
+      "yes": "存在四个脚轮（castor_front_left、castor_back_left、castor_front_right、castor_back_right）。",
+      "no": "脚轮不为四个（少于四个、多于四个，或无法辨认出四个独立脚轮）。",
+      "dimension": "部件与数量",
+      "weight": 0.016949,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 2,
+      "yes": "frame 整体高挑，其高度明显大于宽度与深度，呈竖向细长的比例。",
+      "no": "frame 不高挑，其高度未明显大于宽度与深度，整体不呈竖向细长的比例。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 13,
+      "yes": "镜子被布置成小舞台样式：镜面上缘有帷幔垂帘，两侧有收拢系起的帘幕，形成舞台台口的观感。",
+      "no": "镜子未被布置成小舞台样式，例如镜面周围没有帷幔与两侧垂帘等舞台式装饰。",
+      "dimension": "形状与比例",
+      "weight": 0.0125,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 3,
+      "yes": "frame 为独立站立式，靠自身的 A 形脚与脚轮撑在地面上，不依附墙面或其他结构。",
+      "no": "frame 未形成独立站立的结构，例如缺少自立支撑、需要依附墙面或其他结构才能立起。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 12,
+      "yes": "镜子位于框架内部，嵌在立柱与上下横档围合的开口中。",
+      "no": "镜子未位于框架内部，例如镜子装在框架外侧，或框架内部没有镜子。",
+      "dimension": "布局与连接",
+      "weight": 0.028571,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 4,
+      "yes": "frame 的框体呈黑色。",
+      "no": "frame 的框体不呈黑色（例如为白色、棕色、银色等其他颜色，或完全没有可见框体）。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 10,
+      "yes": "镜面呈镀银外观，显示明亮、偏冷的银灰色反射。",
+      "no": "镜面未呈镀银外观，例如呈深色、黑色或带颜色的反光面，或根本不反光。",
+      "dimension": "颜色与材质",
+      "weight": 0.06,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 5,
+      "yes": "frame 的表面呈漆面外观，带有较平滑、略带光泽的涂装质感。",
+      "no": "frame 的表面未形成漆面外观，例如呈裸露木纹、生木或明显粗糙无涂装的质感。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 37,
+      "yes": "red_velvet 的褶皱脊部呈现光泽，褶皱凸起的脊线上有明亮的红色高光。",
+      "no": "red_velvet 的褶皱脊部未呈现光泽，褶皱凸起处没有可见的明亮高光（表面整体呈均匀哑光）。",
+      "dimension": "表面与细节",
+      "weight": 0.03,
+      "importance_weight": 2,
+      "importance_label": "重要",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 38,
+      "yes": "除原文或参考图明确设定为漂浮的元素外，所有可见部件都与主体或其他部件相连，或由明确的支撑物承托。",
+      "no": "至少有一个可见部件既不与主体或其他部件相连，也没有支撑物承托，且不属于原文或参考图明确设定的漂浮元素。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 39,
+      "yes": "实体部件之间没有明显的相互穿插。",
+      "no": "至少有一处实体部件的可见部分穿出另一实体部件的表面。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    },
+    {
+      "id": 40,
+      "yes": "各视角下，资产表面没有破洞或缺面（设计上的开口，以及渲染背面剔除、低模棱面造成的视觉差异除外）。",
+      "no": "至少一个视角下可见资产表面有破洞或缺面，且不是设计上的开口，也不是背面剔除或低模棱面造成的视觉差异。",
+      "dimension": "结构合理性",
+      "weight": 0.012,
+      "importance_weight": 3,
+      "importance_label": "核心",
+      "importance_source": "within-dimension-distinct-weight-tiers-v1"
+    }
+  ],
+  "selection_method": "balanced-max15-from-public-samples-v1"
+}
